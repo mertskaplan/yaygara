@@ -40,4 +40,6 @@ export function hexToHsl(hex: string, lightness: number = 95): string {
   s = Math.round(s * 100);
   // Return HSL string for the dynamic background tint
   return `${h} ${s}% ${lightness}%`;
-}
+}// Team colors (red/purple) fall to ~2:1 as text on dark surfaces; lift lightness there
+export const teamTextColor = (hex: string, theme: string) =>
+  theme === 'dark' ? `hsl(${hexToHsl(hex, 65)})` : hex;

@@ -34,7 +34,7 @@ export const TimerCircle: React.FC<TimerCircleProps> = ({
     >
       <svg className="absolute w-full h-full" viewBox="0 0 120 120">
         <circle
-          className="text-slate-200 dark:text-slate-700/50"
+          className="text-slate-200 dark:text-slate-600"
           strokeWidth="10"
           stroke="currentColor"
           fill="transparent"

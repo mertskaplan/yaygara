@@ -9,7 +9,7 @@ import { useGameStore, TEAM_COLORS } from '@/stores/useGameStore';
 import { useShallow } from 'zustand/react/shallow';
 import type { Deck } from '@/types';
 import { useTranslations } from '@/hooks/useTranslations';
-import { cn } from '@/lib/utils';
+import { cn, teamTextColor } from '@/lib/utils';
 import { AIDeckConstructorModal } from '@/components/AIDeckConstructorModal';
 import { DeckButton } from '@/components/DeckButton';
 import { fetchDecksManifest, fetchFullDeck } from '@/lib/decks';
@@ -43,6 +43,7 @@ const TeamCustomization = () => {
   const updateTeam = useGameStore((state) => state.updateTeam);
   const setSetupStep = useGameStore((state) => state.setSetupStep);
   const regenerateTeamName = useGameStore((state) => state.regenerateTeamName);
+  const theme = useGameStore((state) => state.theme);
   const { t, language, translations } = useTranslations();
   const [rotations, setRotations] = useState<Record<number, number>>({});
   // Ref to track the language names were last generated for to avoid loops
@@ -96,8 +97,8 @@ const TeamCustomization = () => {
                   onChange={(e) => updateTeam(team.id, e.target.value, team.color)}
                   className="w-full h-14 text-xl font-bold border-2 focus:ring-2 focus:ring-offset-2 rounded-xl px-4 pr-12 transition-all"
                   style={{
-                    color: team.color,
-                    borderColor: team.color,
+                    color: teamTextColor(team.color, theme),
+                    borderColor: teamTextColor(team.color, theme),
                     boxShadow: `0 0 0 2px transparent`
                   }}
                   onFocus={(e) => (e.currentTarget.style.boxShadow = `0 0 0 2px ${team.color}44`)}
@@ -106,12 +107,12 @@ const TeamCustomization = () => {
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="absolute right-1 top-1/2 -translate-y-1/2 h-11 w-11 rounded-lg hover:bg-slate-50"
+                  className="absolute right-1 top-1/2 -translate-y-1/2 h-11 w-11 rounded-lg hover:bg-slate-50 dark:hover:bg-muted"
                   onClick={() => handleRegenerateName(team.id)}
                   aria-label="Generate new random name"
                 >
                   <m.div animate={{ rotate: rotations[team.id] || 0 }} transition={{ duration: 0.5 }}>
-                    <RefreshCw className="w-5 h-5" style={{ color: team.color }} />
+                    <RefreshCw className="w-5 h-5" style={{ color: teamTextColor(team.color, theme) }} />
                   </m.div>
                 </Button>
               </div>

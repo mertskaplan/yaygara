@@ -12,12 +12,13 @@ import { useTranslations } from '@/hooks/useTranslations';
 import { TurnSummaryScreen } from '@/components/TurnSummaryScreen';
 import { EndGameModal } from '@/components/EndGameModal';
 import { VisibilityPauseModal } from '@/components/VisibilityPauseModal';
-import { hexToHsl } from '@/lib/utils';
+import { hexToHsl, teamTextColor } from '@/lib/utils';
 const GetReadyScreen = ({ onStart }: { onStart?: () => void }) => {
   const teams = useGameStore(useShallow((state) => state.teams));
   const currentTeamIndex = useGameStore(useShallow((state) => state.currentTeamIndex));
   const round = useGameStore(useShallow((state) => state.round));
   const startTurn = useGameStore(useShallow((state) => state.startTurn));
+  const theme = useGameStore((state) => state.theme);
   const [initialRound] = useState(round);
   const [initialTeam] = useState(teams[currentTeamIndex]);
 
@@ -33,7 +34,7 @@ const GetReadyScreen = ({ onStart }: { onStart?: () => void }) => {
       exit={{ opacity: 0, scale: 0.8 }}
       className="flex flex-col items-center justify-center text-center p-8 bg-card rounded-3xl shadow-xl w-full max-w-md"
     >
-      <h1 className="text-4xl font-extrabold font-display drop-shadow-lg text-balance" style={{ color: initialTeam.color }}>
+      <h1 className="text-4xl font-extrabold font-display drop-shadow-lg text-balance" style={{ color: teamTextColor(initialTeam.color, theme) }}>
         {t('game.getReadyTitle', { teamName: initialTeam.name })}
       </h1>
       <p className="text-2xl font-bold text-slate-700 dark:text-slate-100 mt-4 drop-shadow-md text-balance">{roundTitles[initialRound - 1]}</p>
@@ -180,7 +181,7 @@ const PlayingScreen = () => {
       <TimerCircle
         timeLeft={timeLeft}
         duration={turnDuration}
-        color={currentTeam.color}
+        color={teamTextColor(currentTeam.color, theme)}
         className="w-32 h-32"
         isPaused={isEndGameModalOpen || !!isPaused}
         onClick={handleTimerClick}

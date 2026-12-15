@@ -28,7 +28,7 @@ export const WordCard: React.FC<WordCardProps> = ({ word }) => {
           {[...Array(3)].map((_, i) => (
             <Star
               key={i}
-              className={`w-8 h-8 ${i < word.difficulty ? 'text-amber-400 fill-amber-400' : 'text-slate-300'}`}
+              className={`w-8 h-8 ${i < word.difficulty ? 'text-amber-400 fill-amber-400' : 'text-slate-300 dark:text-slate-600'}`}
             />
           ))}
         </div>
