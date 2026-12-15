@@ -63,6 +63,22 @@ describe('useGameStore', () => {
     expect(store().totalUndos).toBe(1);
   });
 
+  test('reopening the app mid-turn restores progress paused (#8)', async () => {
+    store().handleCorrect();
+    const { round, teams, unseenWords } = store();
+    expect(store().isPaused).toBe(false);
+    await useGameStore.persist.rehydrate();
+    expect(store().gameStatus).toBe('playing');
+    expect(store().isPaused).toBe('visibility');
+    expect(store().round).toBe(round);
+    expect(store().teams).toEqual(teams);
+    expect(store().unseenWords).toEqual(unseenWords);
+
+    store().resetGame(); // "End game" leaves nothing to resume
+    expect(store().gameStatus).toBe('setup');
+    expect(store().teams).toHaveLength(0);
+  });
+
   test('undo with nothing to undo is a no-op', () => {
     store().undoLastAction();
     expect(store().totalUndos).toBe(0);

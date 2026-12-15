@@ -5,6 +5,7 @@
     "howToPlay": "Nasıl Oynanır?",
     "about": "Hakkında",
     "startGame": "Oyunu Kur",
+    "resumeGame": "Oyuna Devam Et ({round}. Tur)",
     "footer": " "
   },
   "setup": {
@@ -50,9 +51,14 @@
     },
     "endGameConfirmation": {
       "title": "Oyunu Bitir?",
-      "description": "Mevcut oyunu bitirmek istediğinden emin misin? Tüm ilerleme kaybolacak.",
+      "description": "Mevcut oyunu bitirmek istediğinden emin misin? Tüm ilerleme kaybolacak. Daha sonra ana sayfadan devam etmek için \"Kaydet ve Çık\"ı seç.",
       "cancel": "Vazgeç",
-      "confirm": "Bitir"
+      "confirm": "Bitir",
+      "saveAndExit": "Kaydet ve Çık"
+    },
+    "resume": {
+      "title": "Tekrar hoş geldiniz!",
+      "description": "Şu ana kadarki puan durumu — {round}. Tur"
     },
     "visibilityPause": {
       "title": "Süre Duraklatıldı",

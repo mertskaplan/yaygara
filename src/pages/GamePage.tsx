@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useMemo } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { m, AnimatePresence } from 'framer-motion';
 import { Check, X, Undo2, LogOut } from 'lucide-react';
 import { useGameStore, gameEventProps } from '@/stores/useGameStore';
@@ -13,7 +13,7 @@ import { TurnSummaryScreen } from '@/components/TurnSummaryScreen';
 import { EndGameModal } from '@/components/EndGameModal';
 import { VisibilityPauseModal } from '@/components/VisibilityPauseModal';
 import { hexToHsl } from '@/lib/utils';
-const GetReadyScreen = () => {
+const GetReadyScreen = ({ onStart }: { onStart?: () => void }) => {
   const teams = useGameStore(useShallow((state) => state.teams));
   const currentTeamIndex = useGameStore(useShallow((state) => state.currentTeamIndex));
   const round = useGameStore(useShallow((state) => state.round));
@@ -39,7 +39,7 @@ const GetReadyScreen = () => {
       <p className="text-2xl font-bold text-slate-700 dark:text-slate-100 mt-4 drop-shadow-md text-balance">{roundTitles[initialRound - 1]}</p>
       <p className="text-lg text-slate-500 dark:text-slate-400 mt-2 max-w-xs text-balance">{roundDescriptions[initialRound - 1]}</p>
       <Button
-        onClick={startTurn}
+        onClick={onStart ?? startTurn}
         className="mt-12 h-20 w-full text-3xl font-bold text-white rounded-2xl shadow-xl transition-transform hover:scale-105 active:scale-95"
         style={{ backgroundColor: initialTeam.color }}
       >
@@ -123,6 +123,12 @@ const PlayingScreen = () => {
     const state = useGameStore.getState();
     track('game_abandon', { ...gameEventProps(state), round: state.round });
     resetGame();
+    navigate(`/${language}`);
+  };
+
+  // Game state is persisted, so leaving without reset lets the home page offer "continue"
+  const handlePauseAndExitToHome = () => {
+    setIsPaused('visibility');
     navigate(`/${language}`);
   };
 
@@ -223,6 +229,7 @@ const PlayingScreen = () => {
         isOpen={isEndGameModalOpen}
         onClose={() => setIsEndGameModalOpen(false)}
         onConfirm={handleConfirmEndGame}
+        onSaveAndExit={handlePauseAndExitToHome}
       />
       <VisibilityPauseModal
         isOpen={!!isPaused}
@@ -236,8 +243,19 @@ export function GamePage() {
   const gameStatus = useGameStore(useShallow((state) => state.gameStatus));
   const teams = useGameStore(useShallow((state) => state.teams));
   const currentTeamIndex = useGameStore(useShallow((state) => state.currentTeamIndex));
+  const setIsPaused = useGameStore((state) => state.setIsPaused);
   const navigate = useNavigate();
+  const location = useLocation();
   const { language, getLocalizedPath } = useTranslations();
+  // Resuming a saved game (from home, or a reload mid-turn): show scores, then whose turn it is, before play continues
+  const [resumeStep, setResumeStep] = useState<'summary' | 'ready' | null>(() =>
+    gameStatus === 'playing' || (location.state?.resume && gameStatus === 'get-ready') ? 'summary' : null
+  );
+  const handleResumeSummaryContinue = () => setResumeStep(gameStatus === 'playing' ? 'ready' : null);
+  const handleResumeStart = () => {
+    setIsPaused(false);
+    setResumeStep(null);
+  };
   useEffect(() => {
     if (gameStatus === 'game-over') {
       navigate(getLocalizedPath('score'));
@@ -258,8 +276,10 @@ export function GamePage() {
       style={dynamicBgStyle}
     >
       <AnimatePresence mode="wait">
-        {gameStatus === 'get-ready' && <GetReadyScreen key="get-ready" />}
-        {gameStatus === 'playing' && <PlayingScreen key="playing" />}
+        {resumeStep === 'summary' && <TurnSummaryScreen key="resume-summary" onContinue={handleResumeSummaryContinue} />}
+        {resumeStep === 'ready' && <GetReadyScreen key="resume-ready" onStart={handleResumeStart} />}
+        {!resumeStep && gameStatus === 'get-ready' && <GetReadyScreen key="get-ready" />}
+        {!resumeStep && gameStatus === 'playing' && <PlayingScreen key="playing" />}
         {gameStatus === 'turn-summary' && <TurnSummaryScreen key="turn-summary" />}
       </AnimatePresence>
     </div>

@@ -5,7 +5,8 @@ import { useShallow } from 'zustand/react/shallow';
 import { Button } from '@/components/ui/button';
 import { useTranslations } from '@/hooks/useTranslations';
 import { CheckCircle, Hourglass, Trophy } from 'lucide-react';
-export const TurnSummaryScreen: React.FC = () => {
+// onContinue set = resume mode: recap of a saved game instead of an end-of-turn summary
+export const TurnSummaryScreen: React.FC<{ onContinue?: () => void }> = ({ onContinue }) => {
   const {
     teams,
     currentTeamIndex,
@@ -15,6 +16,7 @@ export const TurnSummaryScreen: React.FC = () => {
     turnEndReason,
     bonusTime,
     round,
+    gameStatus,
   } = useGameStore(
     useShallow((state) => ({
       teams: state.teams,
@@ -25,6 +27,7 @@ export const TurnSummaryScreen: React.FC = () => {
       turnEndReason: state.turnEndReason,
       bonusTime: state.bonusTime,
       round: state.round,
+      gameStatus: state.gameStatus,
     }))
   );
   const { t } = useTranslations();
@@ -35,6 +38,8 @@ export const TurnSummaryScreen: React.FC = () => {
   if (!initialTeam) return null;
 
   const sortedTeams = [...teams].sort((a, b) => b.score - a.score);
+  // Before a turn starts, wordsGuessedThisTurn still holds the previous turn
+  const showGuessed = !onContinue || gameStatus === 'playing';
   return (
     <m.div
       initial={{ opacity: 0, y: 50 }}
@@ -43,19 +48,21 @@ export const TurnSummaryScreen: React.FC = () => {
       className="flex flex-col items-center justify-center text-center p-6 bg-white dark:bg-card rounded-3xl shadow-xl w-full max-w-md"
     >
       <h1 className="text-4xl font-extrabold text-slate-800 dark:text-slate-100 font-display text-balance">
-        {initialBonusTime ? t('game.bonusTurnTitle') : (
+        {onContinue ? t('game.resume.title') : initialBonusTime ? t('game.bonusTurnTitle') : (
           turnEndReason === 'words-exhausted'
             ? t('game.turnSummary.wordsExhaustedTitle')
             : t('game.turnSummary.subtitle')
         )}
       </h1>
       <p className="text-xl text-slate-500 dark:text-slate-400 mt-1 text-balance">
-        {initialBonusTime
+        {onContinue
+          ? t('game.resume.description', { round: initialRound })
+          : initialBonusTime
           ? t('game.bonusTurnDescription', { round: initialRound + 1, time: initialBonusTime })
           : t('game.turnSummary.title', { teamName: initialTeam.name })}
       </p>
-      <div className="grid grid-cols-2 gap-4 w-full my-3">
-        <div className="flex flex-col items-center p-4 bg-green-100 dark:bg-green-900/40 rounded-2xl">
+      <div className={`grid ${showGuessed ? 'grid-cols-2' : 'grid-cols-1'} gap-4 w-full my-3`}>
+        {showGuessed && <div className="flex flex-col items-center p-4 bg-green-100 dark:bg-green-900/40 rounded-2xl">
           <span className="text-sm font-semibold text-green-800 dark:text-green-300 mb-1">{t('game.turnSummary.guessedThisTurn')}</span>
           <div className="flex items-center gap-3">
             <CheckCircle className="w-8 h-8 text-green-600 dark:text-green-400" />
@@ -63,7 +70,7 @@ export const TurnSummaryScreen: React.FC = () => {
               {wordsGuessedThisTurn.length}
             </span>
           </div>
-        </div>
+        </div>}
         <div className="flex flex-col items-center p-4 bg-sky-100 dark:bg-sky-900/40 rounded-2xl">
           <span className="text-sm font-semibold text-sky-800 dark:text-sky-300 mb-1">{t('game.turnSummary.wordsLeft')}</span>
           <div className="flex items-center gap-3">
@@ -94,7 +101,7 @@ export const TurnSummaryScreen: React.FC = () => {
         ))}
       </div>
       <Button
-        onClick={proceedToNextTurn}
+        onClick={onContinue ?? proceedToNextTurn}
         className="mt-8 h-16 w-full text-xl font-bold bg-sky-500 hover:bg-sky-600 rounded-2xl shadow-lg"
       >
         {t('game.turnSummary.continue')}

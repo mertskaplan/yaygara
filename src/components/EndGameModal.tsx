@@ -14,8 +14,9 @@ interface EndGameModalProps {
   isOpen: boolean;
   onClose: () => void;
   onConfirm: () => void;
+  onSaveAndExit?: () => void;
 }
-export const EndGameModal: React.FC<EndGameModalProps> = ({ isOpen, onClose, onConfirm }) => {
+export const EndGameModal: React.FC<EndGameModalProps> = ({ isOpen, onClose, onConfirm, onSaveAndExit }) => {
   const { t } = useTranslations();
   return (
     <AlertDialog open={isOpen} onOpenChange={onClose}>
@@ -32,6 +33,14 @@ export const EndGameModal: React.FC<EndGameModalProps> = ({ isOpen, onClose, onC
           <AlertDialogCancel className="h-14 text-lg font-bold rounded-2xl bg-white dark:bg-card border-2 border-slate-200 dark:border-border hover:bg-slate-100 dark:hover:bg-accent text-slate-700 dark:text-slate-200">
             {t('game.endGameConfirmation.cancel')}
           </AlertDialogCancel>
+          {onSaveAndExit && (
+            <AlertDialogAction
+              onClick={onSaveAndExit}
+              className="h-14 text-lg font-bold rounded-2xl bg-sky-500 hover:bg-sky-600 text-white"
+            >
+              {t('game.endGameConfirmation.saveAndExit')}
+            </AlertDialogAction>
+          )}
           <AlertDialogAction
             onClick={onConfirm}
             className="h-14 text-lg font-bold rounded-2xl bg-rose-500 hover:bg-rose-600 text-white"

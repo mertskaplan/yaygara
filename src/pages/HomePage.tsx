@@ -61,6 +61,9 @@ const LanguageSelector = () => {
 export function HomePage() {
   const navigate = useNavigate();
   const resetSetup = useGameStore((state) => state.resetSetup);
+  const teams = useGameStore(useShallow((state) => state.teams));
+  const round = useGameStore((state) => state.round);
+  const gameStatus = useGameStore((state) => state.gameStatus);
   const [isHowToPlayOpen, setIsHowToPlayOpen] = useState(false);
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const { t, getLocalizedPath } = useTranslations();
@@ -69,6 +72,10 @@ export function HomePage() {
     resetSetup();
     navigate(getLocalizedPath('setup'));
   };
+
+  // Resume button and score summary by ChillRedX (#8)
+  const hasSavedGame = teams.length > 0 && ['get-ready', 'playing', 'turn-summary'].includes(gameStatus);
+  const scoreSummary = teams.map((team) => `${team.name}: ${team.score}`).join(' • ');
   return (
     <div className="flex flex-col items-center justify-center h-screen-dvh bg-transparent p-6 text-center overflow-hidden relative">
       <ThemeToggle className="!fixed !top-4 !right-4 z-50 shadow-lg" />
@@ -111,12 +118,27 @@ export function HomePage() {
           className="w-full space-y-6"
         >
           <LanguageSelector />
-          <Button
-            onClick={handleStartGame}
-            className="w-full text-xl font-bold h-16 bg-sky-500 hover:bg-sky-600 text-white rounded-2xl shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"
-          >
-            {t('home.startGame')}
-          </Button>
+          <div className="space-y-3">
+            {hasSavedGame && (
+              <div className="space-y-1">
+                <Button
+                  onClick={() => navigate(getLocalizedPath('play'), { state: { resume: true } })}
+                  className="w-full text-xl font-bold h-16 bg-emerald-500 hover:bg-emerald-600 text-white rounded-2xl shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"
+                >
+                  {t('home.resumeGame', { round })}
+                </Button>
+                <p className="text-xs font-medium text-slate-500 dark:text-slate-400 truncate">
+                  {scoreSummary}
+                </p>
+              </div>
+            )}
+            <Button
+              onClick={handleStartGame}
+              className="w-full text-xl font-bold h-16 bg-sky-500 hover:bg-sky-600 text-white rounded-2xl shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"
+            >
+              {t('home.startGame')}
+            </Button>
+          </div>
           <Button
             variant="link"
             className="text-slate-500 dark:text-slate-400 text-base font-semibold"

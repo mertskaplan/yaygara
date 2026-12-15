@@ -450,6 +450,12 @@ export const useGameStore = create<GameState>()(
         const { translations, ...rest } = state;
         return rest;
       },
+      // Reopening the app mid-turn must not let the timer run unattended (idea by ChillRedX, #8)
+      onRehydrateStorage: () => (state) => {
+        if (state && state.gameStatus === 'playing') {
+          state.setIsPaused('visibility');
+        }
+      },
     }
   )
 );

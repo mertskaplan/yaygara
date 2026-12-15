@@ -5,6 +5,7 @@
     "howToPlay": "How to Play?",
     "about": "About",
     "startGame": "Set Up Game",
+    "resumeGame": "Continue Game (Round {round})",
     "footer": " "
   },
   "setup": {
@@ -50,9 +51,14 @@
     },
     "endGameConfirmation": {
       "title": "End Game?",
-      "description": "Are you sure you want to end the current game? All progress will be lost.",
+      "description": "Are you sure you want to end the current game? All progress will be lost. Choose \"Save & Exit\" to continue later from the home page.",
       "cancel": "Cancel",
-      "confirm": "End"
+      "confirm": "End",
+      "saveAndExit": "Save & Exit"
+    },
+    "resume": {
+      "title": "Welcome back!",
+      "description": "Scores so far — Round {round}"
     },
     "visibilityPause": {
       "title": "Timer Paused",
