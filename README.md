@@ -202,12 +202,6 @@ To add a new word deck to the game:
    ```
 2. Add the filename (e.g., `"my-cool-deck.en.json"`) to the array in `public/decks-manifest.json`.
 
-## 🤝 Contributors
-
-Thanks to everyone who helped make Yaygara better:
-
-- [@ChillRedX](https://github.com/ChillRedX): idea and initial implementation of saving a game and resuming it later ([#8](https://github.com/mertskaplan/yaygara/issues/8))
-
 ## 📄 License
 
 Yaygara is free software, and its source code is licensed under the [**GNU General Public License v3.0 (GPLv3)**](https://github.com/mertskaplan/yaygara/blob/main/LICENSE), while its game content and assets are licensed under [**Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**](https://creativecommons.org/licenses/by-sa/4.0/).
