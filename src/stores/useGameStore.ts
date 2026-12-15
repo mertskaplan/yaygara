@@ -40,7 +40,7 @@ export const isSameRoot = (adjective: string, noun: string) => {
   while (i < a.length && a[i] === n[i]) i++;
   return i === a.length || i >= 5;
 };
-const randomTeamName = (nameParts: { adjectives: string[], nouns: string[] }, usedNames: Set<string>) => {
+export const randomTeamName = (nameParts: { adjectives: string[], nouns: string[] }, usedNames: Set<string>) => {
   const pick = (list: string[]) => list[Math.floor(Math.random() * list.length)];
   let name = '';
   for (let attempts = 0; attempts < 50; attempts++) {

@@ -5,7 +5,7 @@ import { ArrowLeft, Users, Palette, BookOpen, Upload, Check, Loader2, RefreshCw,
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Slider } from '@/components/ui/slider';
-import { useGameStore, TEAM_COLORS } from '@/stores/useGameStore';
+import { useGameStore, TEAM_COLORS, randomTeamName } from '@/stores/useGameStore';
 import { useShallow } from 'zustand/react/shallow';
 import type { Deck } from '@/types';
 import { useTranslations } from '@/hooks/useTranslations';
@@ -60,12 +60,7 @@ const TeamCustomization = () => {
 
     currentTeams.forEach(team => {
       if (!team.isNameCustomized) {
-        let name = '';
-        do {
-          const adj = nameParts.adjectives[Math.floor(Math.random() * nameParts.adjectives.length)];
-          const noun = nameParts.nouns[Math.floor(Math.random() * nameParts.nouns.length)];
-          name = `${adj} ${noun}`;
-        } while (usedNames.has(name));
+        const name = randomTeamName(nameParts, usedNames);
         usedNames.add(name);
         updateTeam(team.id, name, team.color);
       }

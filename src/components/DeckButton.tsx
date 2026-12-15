@@ -24,6 +24,8 @@ export const DeckButton: React.FC<DeckButtonProps> = ({ deck, icon: Icon, isSele
   }[deck.difficulty] || 5;
   
   const estimatedTime = Math.round((wordCount * 3) / difficultyFactor);
+  const segmentColor = (filled: boolean) =>
+    filled ? (isSelected ? 'bg-white' : 'bg-sky-400') : (isSelected ? 'bg-black/10' : 'bg-slate-100 dark:bg-border');
   
   return (
     <Button
@@ -58,9 +60,9 @@ export const DeckButton: React.FC<DeckButtonProps> = ({ deck, icon: Icon, isSele
       {/* Progress Bar Container */}
       {progress > 0 && (
         <div className="absolute bottom-1 left-0 right-0 h-1 flex px-4">
-          <div className={cn("h-full rounded-l-full flex-1 mx-[1px]", progress >= 1 ? (isSelected ? 'bg-white' : 'bg-sky-400') : (isSelected ? 'bg-black/10' : 'bg-slate-100 dark:bg-border'))} />
-          <div className={cn("h-full flex-1 mx-[1px]", progress >= 2 ? (isSelected ? 'bg-white' : 'bg-sky-400') : (isSelected ? 'bg-black/10' : 'bg-slate-100 dark:bg-border'))} />
-          <div className={cn("h-full rounded-r-full flex-1 mx-[1px]", progress >= 3 ? (isSelected ? 'bg-white' : 'bg-sky-400') : (isSelected ? 'bg-black/10' : 'bg-slate-100 dark:bg-border'))} />
+          {['rounded-l-full', '', 'rounded-r-full'].map((rounded, i) => (
+            <div key={i} className={cn("h-full flex-1 mx-[1px]", rounded, segmentColor(progress > i))} />
+          ))}
         </div>
       )}
     </Button>
