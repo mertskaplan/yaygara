@@ -112,6 +112,11 @@ interface GameState {
   resetGame: () => void;
   setDeckPlayedStatus: (deckId: string, played: boolean) => void;
 }
+// randomUUID only exists in secure contexts (HTTPS/localhost); phones on a LAN http:// address lack it
+const randomId = (): string =>
+  crypto.randomUUID?.() ??
+  Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0'))
+    .join('').replace(/^(.{8})(.{4})(.{4})(.{4})/, '$1-$2-$3-$4-');
 export const useGameStore = create<GameState>()(
   persist(
     immer((set, get) => ({
@@ -210,7 +215,7 @@ export const useGameStore = create<GameState>()(
           state.lastGuessedWord = null;
           state.lastPassedWord = null;
           state.isPaused = false;
-          state.gameId = `ygr-${crypto.randomUUID()}`;
+          state.gameId = `ygr-${randomId()}`;
           state.gameStartTime = Date.now();
           state.gameEndTime = null;
           state.activePlaySeconds = 0;

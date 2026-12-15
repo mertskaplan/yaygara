@@ -119,6 +119,19 @@ describe('useGameStore', () => {
     expect(props).toMatchObject({ team_count: 2, word_count: 3, custom_deck: false });
     expect(JSON.stringify(props)).not.toContain('Red Fox');
   });
+
+  test('startGame works without crypto.randomUUID (http:// on a LAN)', () => {
+    const original = crypto.randomUUID;
+    // @ts-expect-error simulate an insecure context
+    crypto.randomUUID = undefined;
+    try {
+      store().startGame(words);
+    } finally {
+      crypto.randomUUID = original;
+    }
+    expect(store().gameStatus).toBe('get-ready');
+    expect(store().gameId).toMatch(/^ygr-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/);
+  });
 });
 
 test('shuffle is a permutation and does not mutate its input', () => {
