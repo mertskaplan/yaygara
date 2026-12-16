@@ -129,6 +129,8 @@ const PlayingScreen = () => {
 
   // Game state is persisted, so leaving without reset lets the home page offer "continue"
   const handlePauseAndExitToHome = () => {
+    const state = useGameStore.getState();
+    track('game_save_exit', { ...gameEventProps(state), round: state.round });
     setIsPaused('visibility');
     navigate(`/${language}`);
   };

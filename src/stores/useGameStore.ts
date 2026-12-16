@@ -261,7 +261,6 @@ export const useGameStore = create<GameState>()(
         });
       },
       proceedToNextTurn: () => {
-        const wasOver = get().gameStatus === 'game-over';
         set((state) => {
           const { teams, round, unseenWords, words, currentTeamIndex } = state;
           const nextTeamIndex = (currentTeamIndex + 1) % teams.length;
@@ -270,10 +269,6 @@ export const useGameStore = create<GameState>()(
           if (unseenWords.length === 0) {
             if (round === 3) {
               state.gameStatus = 'game-over';
-              state.gameEndTime = Date.now();
-              if (state.selectedDeck) {
-                state.playedDeckProgress[state.selectedDeck.id] = 4;
-              }
               soundManager.playGameOver();
               return;
             }
@@ -295,17 +290,9 @@ export const useGameStore = create<GameState>()(
           }
           state.isPaused = false;
         });
-        const state = get();
-        if (!wasOver && state.gameStatus === 'game-over') {
-          sendTelemetry(state);
-          track('game_complete', {
-            ...gameEventProps(state),
-            winner_team: winnerTeam(state.teams),
-            duration_min: Math.max(1, Math.round((state.gameEndTime! - state.gameStartTime!) / 60000)),
-          });
-        }
       },
       handleCorrect: () => {
+        const wasEnded = get().gameEndTime !== null;
         set((state) => {
           if (state.currentWord) {
             const team = state.teams[state.currentTeamIndex];
@@ -322,6 +309,13 @@ export const useGameStore = create<GameState>()(
             state.currentWord = null;
             state.lastGuessedWord = null;
             state.lastPassedWord = null;
+            // Last word of round 3: the game is over now, even if nobody taps through to the scoreboard
+            if (state.round === 3 && state.gameEndTime === null) {
+              state.gameEndTime = Date.now();
+              if (state.selectedDeck) {
+                state.playedDeckProgress[state.selectedDeck.id] = 4;
+              }
+            }
             if (state.timeLeft > 3 && state.round < 3) {
               state.bonusTime = state.timeLeft;
               state.gameStatus = 'turn-summary';
@@ -334,6 +328,15 @@ export const useGameStore = create<GameState>()(
             }
           }
         });
+        const state = get();
+        if (!wasEnded && state.gameEndTime !== null) {
+          sendTelemetry(state);
+          track('game_complete', {
+            ...gameEventProps(state),
+            winner_team: winnerTeam(state.teams),
+            duration_min: Math.max(1, Math.round((state.gameEndTime - state.gameStartTime!) / 60000)),
+          });
+        }
       },
       handlePass: () => {
         set((state) => {

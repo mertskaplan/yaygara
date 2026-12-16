@@ -94,9 +94,15 @@ describe('useGameStore', () => {
   test('game ends after round 3', () => {
     for (let round = 1; round <= 3; round++) {
       while (store().currentWord) store().handleCorrect();
-      store().proceedToNextTurn();
-      if (round < 3) store().startTurn();
+      if (round < 3) {
+        store().proceedToNextTurn();
+        store().startTurn();
+      }
     }
+    // Sent as soon as the last word is guessed, before the scoreboard is opened
+    expect(store().gameStatus).toBe('turn-summary');
+    expect(sendTelemetry).toHaveBeenCalledTimes(1);
+    store().proceedToNextTurn();
     expect(store().gameStatus).toBe('game-over');
     expect(store().teams[0].score).toBe(18);
 

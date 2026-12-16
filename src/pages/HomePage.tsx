@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { m } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { useGameStore, Language } from '@/stores/useGameStore';
+import { useGameStore, Language, gameEventProps } from '@/stores/useGameStore';
+import { track } from '@/lib/analytics';
 import { useShallow } from 'zustand/react/shallow';
 import { HowToPlayModal } from '@/components/HowToPlayModal';
 import { useTranslations } from '@/hooks/useTranslations';
@@ -122,7 +123,11 @@ export function HomePage() {
             {hasSavedGame && (
               <div className="space-y-1">
                 <Button
-                  onClick={() => navigate(getLocalizedPath('play'), { state: { resume: true } })}
+                  onClick={() => {
+                    const state = useGameStore.getState();
+                    track('game_resume', { ...gameEventProps(state), round: state.round });
+                    navigate(getLocalizedPath('play'), { state: { resume: true } });
+                  }}
                   className="w-full text-xl font-bold h-16 bg-emerald-500 hover:bg-emerald-600 text-white rounded-2xl shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"
                 >
                   {t('home.resumeGame', { round })}
