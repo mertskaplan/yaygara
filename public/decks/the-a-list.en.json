@@ -1,0 +1,188 @@
+{
+  "id": "the-a-list.en",
+  "name": "The A-list",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Wax museum",
+      "hint": "Where you can hug a fake celebrity at Madame Tussauds.",
+      "difficulty": 2
+    },
+    {
+      "term": "Flaneur",
+      "hint": "A French word for someone who strolls the city just to observe.",
+      "difficulty": 3
+    },
+    {
+      "term": "Retro",
+      "hint": "A style that brings back the look of past decades.",
+      "difficulty": 2
+    },
+    {
+      "term": "Goosebumps",
+      "hint": "Tiny dots that rise on your skin when you are cold or scared.",
+      "difficulty": 1
+    },
+    {
+      "term": "Street vendor",
+      "hint": "He sells hot dogs or fake handbags on the sidewalk.",
+      "difficulty": 2
+    },
+    {
+      "term": "Teleprompter",
+      "hint": "It helps the president read a speech without looking down.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rehab",
+      "hint": "Amy Winehouse said no, no, no to it.",
+      "difficulty": 2
+    },
+    {
+      "term": "Windmill",
+      "hint": "Dutch landmark that Don Quixote mistook for a giant.",
+      "difficulty": 1
+    },
+    {
+      "term": "Cleavage",
+      "hint": "What a low-cut neckline reveals.",
+      "difficulty": 2
+    },
+    {
+      "term": "The wave",
+      "hint": "Stadium fans standing up one section at a time.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rainbow",
+      "hint": "Leprechauns hide their gold at the end of it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Morning star",
+      "hint": "The nickname of Venus when it shines at dawn.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fifteen minutes of fame",
+      "hint": "What Andy Warhol promised everyone would have.",
+      "difficulty": 3
+    },
+    {
+      "term": "Understudy",
+      "hint": "The backup who goes on when the lead gets sick.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pint glass",
+      "hint": "What British pubs serve beer in.",
+      "difficulty": 2
+    },
+    {
+      "term": "Caterpillar",
+      "hint": "It eats leaves now and will have wings later.",
+      "difficulty": 1
+    },
+    {
+      "term": "Swan song",
+      "hint": "The last performance before retirement.",
+      "difficulty": 3
+    },
+    {
+      "term": "Headphones",
+      "hint": "Wear these on a plane so nobody talks to you.",
+      "difficulty": 1
+    },
+    {
+      "term": "Method actor",
+      "hint": "A performer who stays in character even at lunch.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bathroom scale",
+      "hint": "You step on it in January and regret December.",
+      "difficulty": 1
+    },
+    {
+      "term": "Road rage",
+      "hint": "Losing your temper behind the wheel.",
+      "difficulty": 2
+    },
+    {
+      "term": "Paparazzi",
+      "hint": "Photographers hiding in the bushes outside a star's house.",
+      "difficulty": 2
+    },
+    {
+      "term": "Horse and carriage",
+      "hint": "What went together like love and marriage, according to Sinatra.",
+      "difficulty": 2
+    },
+    {
+      "term": "Shipping container",
+      "hint": "A giant steel box stacked on cargo vessels.",
+      "difficulty": 2
+    },
+    {
+      "term": "Peeping Tom",
+      "hint": "A creep who spies through windows.",
+      "difficulty": 2
+    },
+    {
+      "term": "Amputee",
+      "hint": "A person who has lost a limb.",
+      "difficulty": 3
+    },
+    {
+      "term": "Stunt double",
+      "hint": "The one who jumps off the building instead of Tom Cruise.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nepotism",
+      "hint": "Giving the job to your nephew.",
+      "difficulty": 3
+    },
+    {
+      "term": "Typecasting",
+      "hint": "When an actor always gets the same kind of role.",
+      "difficulty": 3
+    },
+    {
+      "term": "Flying saucer",
+      "hint": "Aliens supposedly parked one in Roswell.",
+      "difficulty": 1
+    },
+    {
+      "term": "Red carpet",
+      "hint": "Where stars pose before an award ceremony.",
+      "difficulty": 2
+    },
+    {
+      "term": "Diva",
+      "hint": "A star who demands only blue candies in the dressing room.",
+      "difficulty": 3
+    },
+    {
+      "term": "Marriage proposal",
+      "hint": "Getting down on one knee with a ring.",
+      "difficulty": 1
+    },
+    {
+      "term": "Clone",
+      "hint": "Dolly the sheep was the first famous one.",
+      "difficulty": 1
+    },
+    {
+      "term": "Honeymoon",
+      "hint": "The romantic trip right after the wedding.",
+      "difficulty": 1
+    },
+    {
+      "term": "Tandem bike",
+      "hint": "A two-seater you pedal together.",
+      "difficulty": 1
+    }
+  ]
+}

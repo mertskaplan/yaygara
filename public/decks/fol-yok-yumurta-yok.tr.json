@@ -1,0 +1,218 @@
+{
+  "id": "fol-yok-yumurta-yok.tr",
+  "name": "Fol yok yumurta yok",
+  "language": "tr",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Kumanya",
+      "hint": "Askere ya da yolcuya verilen paketlenmiş yiyecek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cicim ayı",
+      "hint": "Yeni evlilerin henüz kavga etmediği ilk dönem.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bayat ekmek",
+      "hint": "Köfte harcına konan ya da kuşlara ufalanan, günü geçmiş fırın ürünü.",
+      "difficulty": 1
+    },
+    {
+      "term": "Derz",
+      "hint": "Fayansların arasındaki, dolgu yapılan ince boşluk.",
+      "difficulty": 3
+    },
+    {
+      "term": "Nanik yapmak",
+      "hint": "Başparmağını burnuna dayayıp elini sallayarak dalga geçmek.",
+      "difficulty": 1
+    },
+    {
+      "term": "Battal boy",
+      "hint": "En büyük çöp torbalarının ölçüsü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Yasak aşk",
+      "hint": "Bihter ile Behlül'ün yaşadığı gizli ilişki.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ense tokadı",
+      "hint": "Yeni tıraş olana arkadan vurulan şakalı el darbesi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Günebakan",
+      "hint": "Yüzünü hep ışığa çeviren, çekirdekli sarı çiçek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Laktoz",
+      "hint": "Sütün içindeki, kimi insanın sindiremediği şeker.",
+      "difficulty": 2
+    },
+    {
+      "term": "Siber saldırı",
+      "hint": "Hackerların bir siteyi ya da sistemi internet üzerinden çökertmesi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Guguk kuşu",
+      "hint": "Duvar saatinden çıkıp öten, yumurtasını başkasının yuvasına bırakan hayvan.",
+      "difficulty": 1
+    },
+    {
+      "term": "Destur almak",
+      "hint": "Girmeden ya da başlamadan önce büyüğünden izin istemek.",
+      "difficulty": 3
+    },
+    {
+      "term": "Ayşe Kadın",
+      "hint": "İsmi bir hanımdan gelen, kılçıksız taze fasulye çeşidi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pıhtılaşma",
+      "hint": "Kanın koyulaşıp yarayı kapatması.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kıl dönmesi",
+      "hint": "Çok oturanların kuyruk sokumunda çıkan, ameliyatlık dert.",
+      "difficulty": 2
+    },
+    {
+      "term": "Saç ektirmek",
+      "hint": "Kel turistleri İstanbul'a getiren işlem.",
+      "difficulty": 1
+    },
+    {
+      "term": "Balya",
+      "hint": "Tarlada sıkıştırılıp iple bağlanmış ot ya da saman yığını.",
+      "difficulty": 2
+    },
+    {
+      "term": "Raskolnikov",
+      "hint": "Suç ve Ceza'da tefeci kadını baltayla öldüren öğrenci.",
+      "difficulty": 3
+    },
+    {
+      "term": "Define",
+      "hint": "Haritayla aranıp toprak kazılarak bulunan gömülü altınlar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sandık görevlisi",
+      "hint": "Seçim günü oy pusulası dağıtıp imza attıran kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mural",
+      "hint": "Binaların dış duvarına yapılan dev resim.",
+      "difficulty": 3
+    },
+    {
+      "term": "Kundaklama",
+      "hint": "Bir yeri bilerek ateşe verme suçu.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pot kırmak",
+      "hint": "Yanlış yerde yanlış söz söyleyip ortamı buz kestirmek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gırnata",
+      "hint": "Roman havalarının vazgeçilmezi klarnetin halk arasındaki adı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Yatırım tavsiyesi değildir",
+      "hint": "Borsa ve kripto yorumcularının her cümlenin sonuna eklediği sorumluluk reddi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Barışçıl gösteri",
+      "hint": "Şiddete başvurmadan pankart ve sloganla yapılan yürüyüş.",
+      "difficulty": 2
+    },
+    {
+      "term": "Orak çekiç",
+      "hint": "Köylüyle işçinin birliğini anlatan komünizm simgesi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fi tarihi",
+      "hint": "Ne zaman olduğu hatırlanmayacak kadar eski zaman.",
+      "difficulty": 3
+    },
+    {
+      "term": "Trafik canavarı",
+      "hint": "Hız yapıp kural tanımayan sürücülere takılan ad.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kuyruklu yalan",
+      "hint": "İnanması imkansız, kocaman uydurma.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hacı yağı",
+      "hint": "Cuma namazı çıkışında satılan, alkolsüz ve ağır kokulu esans.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tek kaş",
+      "hint": "Gözlerinin üstündeki tüyler ortada birleşmiş kişi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Muhtar kellesi",
+      "hint": "Ankara havasında \"Kaldır kaldır vur yere\" sözünden sonra gelen benzetme.",
+      "difficulty": 3
+    },
+    {
+      "term": "Sivil savunma kolu",
+      "hint": "Okulda deprem ve yangın tatbikatıyla ilgilenen öğrenci grubu.",
+      "difficulty": 2
+    },
+    {
+      "term": "Emanetçi",
+      "hint": "Otogarda bavulları ücret karşılığı saklayan kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Merdiven altı",
+      "hint": "Denetimsiz, sağlıksız ve kaçak üretim yapılan yer.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dil bilgisi",
+      "hint": "Özne, yüklem ve yazım kurallarını öğreten ders konusu.",
+      "difficulty": 1
+    },
+    {
+      "term": "Zülfikar",
+      "hint": "Hz. Ali'nin ucu çatallı kılıcı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Şair",
+      "hint": "Duygularını dizelere döken edebiyatçı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mum duruşu",
+      "hint": "Beden dersinde sırtüstü yatıp bacakları dimdik havaya kaldırma hareketi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fıçı",
+      "hint": "Turşu ya da bira konan, karnı şişkin tahta kap.",
+      "difficulty": 1
+    }
+  ]
+}

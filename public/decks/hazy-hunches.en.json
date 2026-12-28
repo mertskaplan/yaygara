@@ -1,6 +1,6 @@
 {
     "id": "hazy-hunches.en",
-    "name": "Hazy Hunches",
+    "name": "Hazy hunches",
     "language": "en",
     "difficulty": "medium",
     "words": [
@@ -10,12 +10,12 @@
             "difficulty": 3
         },
         {
-            "term": "Stockholm Syndrome",
+            "term": "Stockholm syndrome",
             "hint": "When victims start to develop feelings for their captors",
             "difficulty": 3
         },
         {
-            "term": "Dark Humor",
+            "term": "Dark humor",
             "hint": "A style of comedy that makes light of serious or morbid topics",
             "difficulty": 2
         },
@@ -25,12 +25,12 @@
             "difficulty": 2
         },
         {
-            "term": "Parallel Universe",
+            "term": "Parallel universe",
             "hint": "The idea that another dimension exists alongside our own",
             "difficulty": 2
         },
         {
-            "term": "Trojan Horse",
+            "term": "Trojan horse",
             "hint": "A deceptive device used to infiltrate a secured location",
             "difficulty": 2
         },
@@ -45,7 +45,7 @@
             "difficulty": 2
         },
         {
-            "term": "Dead End",
+            "term": "Dead end",
             "hint": "A street or path that has no way out except to turn back",
             "difficulty": 1
         },
@@ -60,12 +60,12 @@
             "difficulty": 1
         },
         {
-            "term": "Lucky Charm",
+            "term": "Lucky charm",
             "hint": "An object believed to bring good fortune to its owner",
             "difficulty": 1
         },
         {
-            "term": "Wedding Cake",
+            "term": "Wedding cake",
             "hint": "The massive, tiered dessert cut by a newly married pair",
             "difficulty": 1
         },
@@ -80,7 +80,7 @@
             "difficulty": 1
         },
         {
-            "term": "Remote Control",
+            "term": "Remote control",
             "hint": "The hand-held device used to change channels from the sofa",
             "difficulty": 1
         },
@@ -95,17 +95,17 @@
             "difficulty": 1
         },
         {
-            "term": "Magic Wand",
+            "term": "Magic wand",
             "hint": "The stick used by wizards or faeries to perform spells",
             "difficulty": 1
         },
         {
-            "term": "Fortune Teller",
+            "term": "Fortune teller",
             "hint": "Someone who claims they can see what happens in your future",
             "difficulty": 1
         },
         {
-            "term": "Tear Gas",
+            "term": "Tear gas",
             "hint": "A chemical used by authorities that results in stinging eyes",
             "difficulty": 1
         },
@@ -115,12 +115,12 @@
             "difficulty": 1
         },
         {
-            "term": "Bird's Eye View",
+            "term": "Bird's eye view",
             "hint": "Looking at a location from directly above",
             "difficulty": 1
         },
         {
-            "term": "Aha Moment",
+            "term": "Aha moment",
             "hint": "The sudden instant of realization or discovery",
             "difficulty": 2
         },
@@ -135,47 +135,47 @@
             "difficulty": 3
         },
         {
-            "term": "Cold Feet",
+            "term": "Cold feet",
             "hint": "Suddenly getting nervous and wanting to back out of a plan",
             "difficulty": 2
         },
         {
-            "term": "Double Standard",
+            "term": "Double standard",
             "hint": "When different rules apply to different groups unfairly",
             "difficulty": 3
         },
         {
-            "term": "Elephant in the Room",
+            "term": "Elephant in the room",
             "hint": "A massive obvious problem that everyone is ignoring",
             "difficulty": 2
         },
         {
-            "term": "Fifth Wheel",
+            "term": "Fifth wheel",
             "hint": "An extra person who feels like they don't belong in a group",
             "difficulty": 2
         },
         {
-            "term": "Gallows Humor",
+            "term": "Gallows humor",
             "hint": "Joking about very grim or life-threatening situations",
             "difficulty": 3
         },
         {
-            "term": "Glass Half Full",
+            "term": "Glass half full",
             "hint": "A way to describe someone who sees the bright side of things",
             "difficulty": 2
         },
         {
-            "term": "Silver Lining",
+            "term": "Silver lining",
             "hint": "A positive aspect found within a bad or dark situation",
             "difficulty": 2
         },
         {
-            "term": "Thinking Outside the Box",
+            "term": "Thinking outside the box",
             "hint": "Solving problems in a creative and non-traditional way",
             "difficulty": 2
         },
         {
-            "term": "Tip of the Iceberg",
+            "term": "Tip of the iceberg",
             "hint": "Only a tiny visible part of a much larger hidden problem",
             "difficulty": 2
         }

@@ -1,0 +1,188 @@
+{
+  "id": "quick-draw.en",
+  "name": "Quick draw",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Picnic",
+      "hint": "A blanket, a basket and a lot of ants.",
+      "difficulty": 1
+    },
+    {
+      "term": "Lip service",
+      "hint": "Promising support without actually doing anything.",
+      "difficulty": 2
+    },
+    {
+      "term": "Night shift",
+      "hint": "Working while everybody else sleeps.",
+      "difficulty": 2
+    },
+    {
+      "term": "Phosphorus",
+      "hint": "The glowing element found on matchboxes.",
+      "difficulty": 3
+    },
+    {
+      "term": "Circus",
+      "hint": "Clowns, acrobats and a big top tent.",
+      "difficulty": 2
+    },
+    {
+      "term": "Soap opera",
+      "hint": "A daytime drama full of evil twins and comas.",
+      "difficulty": 2
+    },
+    {
+      "term": "Plush toy",
+      "hint": "A soft, huggable thing you win at the fair.",
+      "difficulty": 1
+    },
+    {
+      "term": "Necktie",
+      "hint": "The classic boring Father's Day gift.",
+      "difficulty": 1
+    },
+    {
+      "term": "Lyricist",
+      "hint": "The person who writes the words of a song.",
+      "difficulty": 3
+    },
+    {
+      "term": "Johnny Cash",
+      "hint": "The Man in Black who walked the line.",
+      "difficulty": 3
+    },
+    {
+      "term": "Beer",
+      "hint": "The drink of Oktoberfest and Homer Simpson.",
+      "difficulty": 1
+    },
+    {
+      "term": "Paper cup",
+      "hint": "Baristas misspell your name on it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Reflexology",
+      "hint": "An alternative therapy that presses points on your feet.",
+      "difficulty": 3
+    },
+    {
+      "term": "Scuba diver",
+      "hint": "A person with an air tank who swims with fish.",
+      "difficulty": 2
+    },
+    {
+      "term": "Baked potato",
+      "hint": "A spud cooked whole and loaded with sour cream.",
+      "difficulty": 1
+    },
+    {
+      "term": "Anchors aweigh",
+      "hint": "What sailors shout, or sing, when leaving port.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sundial",
+      "hint": "It tells time without batteries, but not at night.",
+      "difficulty": 2
+    },
+    {
+      "term": "Blanket",
+      "hint": "What your partner steals from you at night.",
+      "difficulty": 1
+    },
+    {
+      "term": "Theme park",
+      "hint": "Rollercoasters, long lines and overpriced churros.",
+      "difficulty": 1
+    },
+    {
+      "term": "Phobia",
+      "hint": "An irrational fear, for example of clowns.",
+      "difficulty": 2
+    },
+    {
+      "term": "Baby chick",
+      "hint": "A fluffy yellow newborn that says peep.",
+      "difficulty": 1
+    },
+    {
+      "term": "Shotgun wedding",
+      "hint": "A rushed marriage because there is a baby on the way.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pavlov's dog",
+      "hint": "It drooled whenever a bell rang.",
+      "difficulty": 3
+    },
+    {
+      "term": "Bouquet toss",
+      "hint": "The bride throws, the bridesmaids fight.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mail-order catalog",
+      "hint": "People shopped from this thick book before the internet.",
+      "difficulty": 2
+    },
+    {
+      "term": "SurveyMonkey",
+      "hint": "A website where companies ask for your opinion.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bra strap",
+      "hint": "The strip that keeps sliding off her shoulder.",
+      "difficulty": 2
+    },
+    {
+      "term": "Wishing well",
+      "hint": "You toss a coin in and hope.",
+      "difficulty": 2
+    },
+    {
+      "term": "IV drip",
+      "hint": "A bag of fluid hanging next to a hospital bed.",
+      "difficulty": 2
+    },
+    {
+      "term": "Picket sign",
+      "hint": "What strikers hold while marching in circles.",
+      "difficulty": 2
+    },
+    {
+      "term": "Telephone pole",
+      "hint": "The tall wooden post where lost cat posters hang.",
+      "difficulty": 2
+    },
+    {
+      "term": "Water lily",
+      "hint": "Monet painted this floating flower about 250 times.",
+      "difficulty": 3
+    },
+    {
+      "term": "Statue",
+      "hint": "A figure made of stone that pigeons love.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fire truck",
+      "hint": "Loud and red, with a ladder on top.",
+      "difficulty": 1
+    },
+    {
+      "term": "Glow stick",
+      "hint": "Snap it, shake it and wave it at a rave.",
+      "difficulty": 2
+    },
+    {
+      "term": "Psychoanalysis",
+      "hint": "Lying on a couch and talking about your mother.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "karman-corman.tr",
+  "name": "Karman çorman",
+  "language": "tr",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "İnek Şaban",
+      "hint": "Hababam Sınıfı'nda Kemal Sunal'ın oynadığı saf öğrenci.",
+      "difficulty": 1
+    },
+    {
+      "term": "Üvey baba",
+      "hint": "Annenin ikinci eşi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Gazman",
+      "hint": "Reyting Hamdi'de kuru fasulyeden güç alan Süpermen parodisi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Kedi merdiveni",
+      "hint": "Renkli kağıtlar katlanarak yapılan, sınıfları süsleyen zikzak şerit.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nur topu",
+      "hint": "Yeni doğan sağlıklı ve güzel bebekler için kullanılan benzetme.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gofret",
+      "hint": "Kat kat ince, kremalı, çıtır bakkal atıştırmalığı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Otobüs",
+      "hint": "Durakta beklenen, kart basıp arkaya doğru ilerlenen toplu taşıma aracı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bangır bangır",
+      "hint": "Müziğin camları titretecek kadar yüksek sesle çalması.",
+      "difficulty": 1
+    },
+    {
+      "term": "Muhabbet kuşu",
+      "hint": "Kafeste beslenen, konuşmayı öğrenebilen minik evcil hayvan.",
+      "difficulty": 1
+    },
+    {
+      "term": "Limon tuzu",
+      "hint": "Çaydanlığın kirecini sökmekte de kullanılan ekşi kristal.",
+      "difficulty": 1
+    },
+    {
+      "term": "Önerge",
+      "hint": "Milletvekillerinin görüşülsün diye Meclis başkanlığına sunduğu yazılı teklif.",
+      "difficulty": 3
+    },
+    {
+      "term": "Kaymakam",
+      "hint": "İlçenin en yüksek mülki amiri.",
+      "difficulty": 2
+    },
+    {
+      "term": "Milattan önce",
+      "hint": "İsa'nın doğumundan evvelki tarihler için kullanılan ifade.",
+      "difficulty": 2
+    },
+    {
+      "term": "Evcimen",
+      "hint": "Dışarı çıkmak yerine yuvasında vakit geçirmeyi seven kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bacanak",
+      "hint": "Karısı, senin karınla kardeş olan adam.",
+      "difficulty": 1
+    },
+    {
+      "term": "Madeni para",
+      "hint": "Yazı tura atarken kullanılan şey.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yevmiye",
+      "hint": "Çalışana her günün sonunda ödenen ücret.",
+      "difficulty": 2
+    },
+    {
+      "term": "Palaska",
+      "hint": "Askerin beline taktığı geniş ve kalın kemer.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dilber dudağı",
+      "hint": "Güzel bir kadının ağzına benzetilen, şerbetli hamur işi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Zeki Müren de bizi görecek mi?",
+      "hint": "Vizontele'de televizyonla ilk kez tanışan kasabalının sorduğu unutulmaz soru.",
+      "difficulty": 3
+    },
+    {
+      "term": "Göğüs kafesi",
+      "hint": "Kaburgalardan oluşan, kalbi ve akciğerleri koruyan yapı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Tuvalet terliği",
+      "hint": "Banyo kapısında duran, salona onunla girilirse kıyamet kopan plastik ayaklık.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sıradan çinko karbon pil",
+      "hint": "Duracell reklamlarında pembe tavşanın rakiplerini yolda bırakan ucuz enerji kaynağı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Barut",
+      "hint": "Mermi ve havai fişeklerin içinde patlayan siyah toz.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fes",
+      "hint": "Şapka Devrimi'yle yasaklanan, püsküllü kırmızı başlık.",
+      "difficulty": 1
+    },
+    {
+      "term": "Cinsel ilişki",
+      "hint": "İki kişinin yatakta yaşadığı en mahrem yakınlaşma.",
+      "difficulty": 1
+    },
+    {
+      "term": "Şarap fıçısı",
+      "hint": "Mahzende üzüm içkisinin yıllandığı büyük meşe kap.",
+      "difficulty": 1
+    },
+    {
+      "term": "Süngü",
+      "hint": "Tüfeğin ucuna takılan sivri bıçak.",
+      "difficulty": 2
+    },
+    {
+      "term": "Beyin cerrahı",
+      "hint": "Kafatasını açıp ameliyat yapan doktor.",
+      "difficulty": 1
+    },
+    {
+      "term": "Göz kararı",
+      "hint": "Annelerin yemek tarifi verirken kullandığı, gramı belli olmayan ölçü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Peştemal",
+      "hint": "Hamamda bele sarılan ince dokuma.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kefenin cebi yok",
+      "hint": "Ölürken malını yanında götüremeyeceğini hatırlatan söz.",
+      "difficulty": 2
+    },
+    {
+      "term": "Takoz",
+      "hint": "Yokuşta park eden kamyonun tekerleğine konan tahta parça.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sınav gözetmeni",
+      "hint": "Kopya çekilmesin diye sıraların arasında dolaşan görevli.",
+      "difficulty": 1
+    },
+    {
+      "term": "Aldatmak",
+      "hint": "Eşini başka biriyle gizlice görüşerek kandırmak.",
+      "difficulty": 1
+    },
+    {
+      "term": "Dibek",
+      "hint": "İçinde tokmakla kahve ya da buğday dövülen, taştan ya da ağaçtan oyma büyük kap.",
+      "difficulty": 3
+    },
+    {
+      "term": "Minare",
+      "hint": "Müezzinin şerefesinden ezan okuduğu ince, uzun kule.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yeniçeri",
+      "hint": "Osmanlı'da devşirmelerden seçilen, isyan ederken kazan kaldıran asker.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dernek",
+      "hint": "Ortak bir amaç için kurulan, üyelerinden aidat toplayan sivil kuruluş.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sabit telefon",
+      "hint": "Eve kabloyla bağlı, çalınca artık kimsenin açmadığı ahizeli cihaz.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kuyruk sokumu",
+      "hint": "Omurganın en altında, üstüne düşünce insanı oturtmayan kemik.",
+      "difficulty": 2
+    }
+  ]
+}

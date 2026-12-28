@@ -1,0 +1,188 @@
+{
+  "id": "happy-accidents.en",
+  "name": "Happy accidents",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Marshmallow",
+      "hint": "Toast it over a campfire for s'mores.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ostrich",
+      "hint": "The big bird that supposedly buries its head in the sand.",
+      "difficulty": 1
+    },
+    {
+      "term": "Gold bar",
+      "hint": "Fort Knox is full of these.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hallucination",
+      "hint": "Seeing pink elephants that aren't there.",
+      "difficulty": 3
+    },
+    {
+      "term": "Treadmill",
+      "hint": "You run on it without getting anywhere.",
+      "difficulty": 1
+    },
+    {
+      "term": "Serendipity",
+      "hint": "Finding something wonderful without looking for it.",
+      "difficulty": 3
+    },
+    {
+      "term": "Lava lamp",
+      "hint": "The groovy bubbling light of the 70s.",
+      "difficulty": 2
+    },
+    {
+      "term": "Amphibian",
+      "hint": "A frog, because it lives both in water and on land.",
+      "difficulty": 3
+    },
+    {
+      "term": "Penicillin",
+      "hint": "Fleming discovered it because he left a dirty dish out.",
+      "difficulty": 2
+    },
+    {
+      "term": "Super glue",
+      "hint": "It sticks your fingers together instantly.",
+      "difficulty": 1
+    },
+    {
+      "term": "Dental floss",
+      "hint": "The string everyone lies about using at their yearly checkup.",
+      "difficulty": 1
+    },
+    {
+      "term": "Goldfish memory",
+      "hint": "Forgetting something three seconds after hearing it.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ad blocker",
+      "hint": "A browser tool that YouTube hates.",
+      "difficulty": 2
+    },
+    {
+      "term": "Keyboard warrior",
+      "hint": "Very brave online, very quiet in person.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lava",
+      "hint": "Hot stuff flowing down a volcano.",
+      "difficulty": 2
+    },
+    {
+      "term": "Banana peel",
+      "hint": "The classic thing to slip on in cartoons.",
+      "difficulty": 1
+    },
+    {
+      "term": "Antidote",
+      "hint": "What you need fast after drinking poison.",
+      "difficulty": 2
+    },
+    {
+      "term": "Diet Coke",
+      "hint": "Mix it with Mentos and run.",
+      "difficulty": 2
+    },
+    {
+      "term": "Love at first sight",
+      "hint": "What Romeo felt at the Capulet ball.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mermaid",
+      "hint": "Half woman, half fish.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hourglass",
+      "hint": "Sand falls through it to measure time.",
+      "difficulty": 2
+    },
+    {
+      "term": "Penguin",
+      "hint": "A bird dressed in a tuxedo.",
+      "difficulty": 1
+    },
+    {
+      "term": "Girl next door",
+      "hint": "The sweet, ordinary beauty you grew up beside.",
+      "difficulty": 2
+    },
+    {
+      "term": "Incubation",
+      "hint": "What a hen does by sitting on her eggs.",
+      "difficulty": 3
+    },
+    {
+      "term": "Renaissance",
+      "hint": "The age of da Vinci, Michelangelo and Raphael.",
+      "difficulty": 3
+    },
+    {
+      "term": "Bachelorette party",
+      "hint": "Pink sashes, tiaras and a male stripper.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hot dog",
+      "hint": "The sausage in a bun sold at baseball games.",
+      "difficulty": 1
+    },
+    {
+      "term": "Checkmate",
+      "hint": "The winning word in chess.",
+      "difficulty": 2
+    },
+    {
+      "term": "Deus ex machina",
+      "hint": "A sudden, unlikely rescue that saves the plot.",
+      "difficulty": 3
+    },
+    {
+      "term": "Garbage truck",
+      "hint": "It wakes you up early to empty the bins.",
+      "difficulty": 1
+    },
+    {
+      "term": "Typewriter",
+      "hint": "Writers used it before computers, and it goes ding.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fireplace",
+      "hint": "Where you hang the stockings.",
+      "difficulty": 1
+    },
+    {
+      "term": "Carpal tunnel",
+      "hint": "The wrist problem of people who type all day.",
+      "difficulty": 3
+    },
+    {
+      "term": "Vinyl record",
+      "hint": "Hipsters say it sounds warmer than Spotify.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mannequin",
+      "hint": "It stands naked in the store window between seasons.",
+      "difficulty": 2
+    },
+    {
+      "term": "Photobomb",
+      "hint": "A stranger making a face behind you in the picture.",
+      "difficulty": 2
+    }
+  ]
+}

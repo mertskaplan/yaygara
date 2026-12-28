@@ -1,0 +1,188 @@
+{
+  "id": "countdown-to-midnight.en",
+  "name": "Countdown to midnight",
+  "language": "en",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Sleigh",
+      "hint": "Santa's vehicle.",
+      "difficulty": 1
+    },
+    {
+      "term": "New year's resolution",
+      "hint": "A promise to join the gym, broken by February.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fireworks",
+      "hint": "Loud colors in the sky that scare dogs.",
+      "difficulty": 1
+    },
+    {
+      "term": "Skiing",
+      "hint": "Going downhill fast on two long boards.",
+      "difficulty": 1
+    },
+    {
+      "term": "Eggnog",
+      "hint": "A creamy festive drink with rum and nutmeg.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cheers",
+      "hint": "What you say when you clink glasses.",
+      "difficulty": 1
+    },
+    {
+      "term": "Midnight kiss",
+      "hint": "Singles panic about finding one at 11:59.",
+      "difficulty": 2
+    },
+    {
+      "term": "See you next year",
+      "hint": "The joke everybody makes on December 31st.",
+      "difficulty": 1
+    },
+    {
+      "term": "Champagne",
+      "hint": "Pop the cork and watch the bubbles.",
+      "difficulty": 1
+    },
+    {
+      "term": "Reindeer",
+      "hint": "Rudolph has a red nose.",
+      "difficulty": 1
+    },
+    {
+      "term": "Secret Santa",
+      "hint": "An office game with a twenty-dollar gift limit.",
+      "difficulty": 2
+    },
+    {
+      "term": "Boxing Day",
+      "hint": "What the British call December 26th.",
+      "difficulty": 3
+    },
+    {
+      "term": "Ribbon",
+      "hint": "The curly decoration on top of a present.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sparkler",
+      "hint": "A handheld stick that you write your name in the air with.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mistletoe",
+      "hint": "Stand under it and you have to kiss.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ebenezer Scrooge",
+      "hint": "Three ghosts taught this miser to be generous.",
+      "difficulty": 3
+    },
+    {
+      "term": "Waltz",
+      "hint": "Vienna's January 1st concert is full of this dance in three-four time.",
+      "difficulty": 3
+    },
+    {
+      "term": "Christmas tree",
+      "hint": "The cat will knock it over.",
+      "difficulty": 1
+    },
+    {
+      "term": "Snow globe",
+      "hint": "Shake it to start a tiny blizzard.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mariah Carey",
+      "hint": "She defrosts every December to sing one song.",
+      "difficulty": 2
+    },
+    {
+      "term": "Party hat",
+      "hint": "A paper cone with elastic under your chin.",
+      "difficulty": 1
+    },
+    {
+      "term": "Auld Lang Syne",
+      "hint": "The Scottish song that everyone sings but nobody knows the words to.",
+      "difficulty": 3
+    },
+    {
+      "term": "Turkey",
+      "hint": "The bird that gets stuffed for the holidays.",
+      "difficulty": 1
+    },
+    {
+      "term": "Snowball",
+      "hint": "Kids throw it on a day off school.",
+      "difficulty": 1
+    },
+    {
+      "term": "Greeting card",
+      "hint": "Hallmark got rich selling these.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ugly sweater",
+      "hint": "Terrible knitwear worn proudly at December parties.",
+      "difficulty": 1
+    },
+    {
+      "term": "Designated driver",
+      "hint": "The only sober one at the party.",
+      "difficulty": 2
+    },
+    {
+      "term": "Snowflake",
+      "hint": "No two of these are alike.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ball drop",
+      "hint": "What a million people watch in Times Square.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gingerbread man",
+      "hint": "Run, run, as fast as you can.",
+      "difficulty": 1
+    },
+    {
+      "term": "Santa Claus",
+      "hint": "He comes down the chimney.",
+      "difficulty": 1
+    },
+    {
+      "term": "Chestnuts",
+      "hint": "They are roasting on an open fire in a song.",
+      "difficulty": 2
+    },
+    {
+      "term": "Wrapping paper",
+      "hint": "You spend an hour folding it and it's torn in seconds.",
+      "difficulty": 1
+    },
+    {
+      "term": "Die Hard",
+      "hint": "Is it a Christmas movie or not?",
+      "difficulty": 2
+    },
+    {
+      "term": "Hangover",
+      "hint": "The headache on the morning of January 1st.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mulled wine",
+      "hint": "A hot, spiced red drink from European winter markets.",
+      "difficulty": 2
+    }
+  ]
+}

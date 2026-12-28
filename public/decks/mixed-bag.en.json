@@ -1,0 +1,188 @@
+{
+  "id": "mixed-bag.en",
+  "name": "Mixed bag",
+  "language": "en",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Credit score",
+      "hint": "A three-digit number that decides if you get the loan.",
+      "difficulty": 2
+    },
+    {
+      "term": "Slam dunk",
+      "hint": "Michael Jordan's way of scoring from above.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nurse",
+      "hint": "She checks your temperature and blood pressure.",
+      "difficulty": 1
+    },
+    {
+      "term": "Opera",
+      "hint": "It ain't over till the fat lady sings.",
+      "difficulty": 2
+    },
+    {
+      "term": "Stakeholder",
+      "hint": "Corporate word for anybody with an interest in the project.",
+      "difficulty": 3
+    },
+    {
+      "term": "Light bulb",
+      "hint": "It appears above your head when you get an idea.",
+      "difficulty": 1
+    },
+    {
+      "term": "Cosplay",
+      "hint": "Dressing up as an anime hero at Comic-Con.",
+      "difficulty": 2
+    },
+    {
+      "term": "Golden goal",
+      "hint": "Football's old sudden-death winner in extra time.",
+      "difficulty": 2
+    },
+    {
+      "term": "Equator",
+      "hint": "The imaginary line around the middle of the Earth.",
+      "difficulty": 2
+    },
+    {
+      "term": "Spam",
+      "hint": "Junk mail, or canned meat.",
+      "difficulty": 1
+    },
+    {
+      "term": "Julienne",
+      "hint": "Cutting vegetables into thin matchsticks.",
+      "difficulty": 3
+    },
+    {
+      "term": "Parrot",
+      "hint": "The pirate's talking pet.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sunscreen",
+      "hint": "Forget it at the beach and you turn into a lobster.",
+      "difficulty": 1
+    },
+    {
+      "term": "Eavesdropping",
+      "hint": "Listening to other people's conversations.",
+      "difficulty": 1
+    },
+    {
+      "term": "Boxing",
+      "hint": "Ali, Tyson and Rocky did this.",
+      "difficulty": 1
+    },
+    {
+      "term": "Silhouette",
+      "hint": "A dark outline of a person against the light.",
+      "difficulty": 3
+    },
+    {
+      "term": "Catharsis",
+      "hint": "The emotional release you feel after a good cry.",
+      "difficulty": 3
+    },
+    {
+      "term": "Dream",
+      "hint": "What you have during deep sleep.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hairdresser",
+      "hint": "She knows all your secrets and your real color.",
+      "difficulty": 1
+    },
+    {
+      "term": "North Star",
+      "hint": "Sailors followed it to find their way.",
+      "difficulty": 2
+    },
+    {
+      "term": "Jury",
+      "hint": "Twelve strangers who decide if you are guilty.",
+      "difficulty": 2
+    },
+    {
+      "term": "Surrogate mother",
+      "hint": "Phoebe did this for her brother in Friends.",
+      "difficulty": 2
+    },
+    {
+      "term": "Vaccine",
+      "hint": "A shot that protects you from disease.",
+      "difficulty": 1
+    },
+    {
+      "term": "Earring",
+      "hint": "Jewelry that needs a pierced lobe.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ladder",
+      "hint": "It is bad luck to walk under one.",
+      "difficulty": 1
+    },
+    {
+      "term": "Jet lag",
+      "hint": "Being wide awake at 4 a.m. after a long flight.",
+      "difficulty": 2
+    },
+    {
+      "term": "Alibi",
+      "hint": "Proof that you were somewhere else during the crime.",
+      "difficulty": 2
+    },
+    {
+      "term": "Strawberry",
+      "hint": "It is dipped in chocolate on Valentine's Day.",
+      "difficulty": 1
+    },
+    {
+      "term": "Grand Canyon",
+      "hint": "A giant hole in Arizona carved by the Colorado River.",
+      "difficulty": 2
+    },
+    {
+      "term": "Property tax",
+      "hint": "What homeowners pay the county every year.",
+      "difficulty": 2
+    },
+    {
+      "term": "Carpet",
+      "hint": "You vacuum it every weekend.",
+      "difficulty": 1
+    },
+    {
+      "term": "Broccoli",
+      "hint": "A little green tree that kids refuse to eat.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yacht",
+      "hint": "A billionaire's favorite toy.",
+      "difficulty": 1
+    },
+    {
+      "term": "X-ray",
+      "hint": "A picture of your bones.",
+      "difficulty": 1
+    },
+    {
+      "term": "Zipper",
+      "hint": "It is embarrassing to leave it open.",
+      "difficulty": 1
+    },
+    {
+      "term": "Noah's Ark",
+      "hint": "The boat where animals boarded two by two.",
+      "difficulty": 2
+    }
+  ]
+}

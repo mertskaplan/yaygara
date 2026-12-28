@@ -1,0 +1,213 @@
+{
+  "id": "cumbur-cemaat.tr",
+  "name": "Cümbür cemaat",
+  "language": "tr",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Seyit Onbaşı",
+      "hint": "Çanakkale'de dev top mermisini sırtladığı anlatılan kahraman asker.",
+      "difficulty": 2
+    },
+    {
+      "term": "20'lik diş",
+      "hint": "Ağzın en arkasında geç çıkan, çoğu zaman çektirilen azı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Dudak",
+      "hint": "Ruj sürülen, öpüşürken kullanılan organ.",
+      "difficulty": 1
+    },
+    {
+      "term": "Gardiyan",
+      "hint": "Cezaevinde mahkumların başında bekleyen görevli.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fotojenik",
+      "hint": "Kamera karşısında hep güzel çıkan kişi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sidik yarışı",
+      "hint": "Boş yere üstünlük kurma çekişmesini anlatan kaba deyim.",
+      "difficulty": 2
+    },
+    {
+      "term": "Organik domates",
+      "hint": "Pazarda hormonsuz diye iki katı fiyata satılan kırmızı sebze.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kadınbudu köfte",
+      "hint": "İçine pirinç katılıp yumurtaya bulanarak kızartılan, adını hanımların bacağından alan yemek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ara gazı",
+      "hint": "Motoru boşta bağırtmak ya da birini kışkırtmak için verilen şey.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tosun Paşa",
+      "hint": "Kemal Sunal'ın Yeşil Vadi için sahte devlet adamı kılığına girdiği film.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dost kazığı",
+      "hint": "En güvendiğin arkadaşından yediğin büyük darbe.",
+      "difficulty": 2
+    },
+    {
+      "term": "Orman kanunu",
+      "hint": "Güçlünün zayıfı ezdiği, kuralsız düzen.",
+      "difficulty": 2
+    },
+    {
+      "term": "Morfin",
+      "hint": "Şiddetli ağrıyı kesmek için verilen, afyondan elde edilen ilaç.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lohusa şerbeti",
+      "hint": "Yeni doğum yapan anneyi ziyarete gelenlere ikram edilen kırmızı, baharatlı içecek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Yaprak sarması",
+      "hint": "Asmadan toplanıp içine pirinç konan, parmak gibi ince zeytinyağlı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Domuz bağı",
+      "hint": "El ve ayakları arkadan boyna kilitleyen, kurbanı kendi kendine boğduran düğüm.",
+      "difficulty": 2
+    },
+    {
+      "term": "Şapel",
+      "hint": "Küçük kilise ya da bir binanın içindeki Hristiyan ibadet odası.",
+      "difficulty": 3
+    },
+    {
+      "term": "Mavi önlük",
+      "hint": "Eskiden ilkokul çocuklarının beyaz yakayla giydiği üniforma.",
+      "difficulty": 1
+    },
+    {
+      "term": "Emzik",
+      "hint": "Ağlayan bebeği susturmak için ağzına verilen şey.",
+      "difficulty": 1
+    },
+    {
+      "term": "Burhan Altıntop",
+      "hint": "Avrupa Yakası dizisinde Engin Günaydın'ın oynadığı, kendine hayran tip.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fihrist",
+      "hint": "Eskiden telefon numaralarının alfabetik yazıldığı defter.",
+      "difficulty": 3
+    },
+    {
+      "term": "Gazete",
+      "hint": "Her sabah bayiden alınan, haberlerin basıldığı sayfalar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kelle koltukta",
+      "hint": "Ölümü göze alarak tehlikenin içinde yaşamak.",
+      "difficulty": 2
+    },
+    {
+      "term": "Meyhane",
+      "hint": "Rakı içilip meze yenen, masasında dertleşilen mekan.",
+      "difficulty": 1
+    },
+    {
+      "term": "Baston",
+      "hint": "Yaşlıların yürürken dayandığı değnek.",
+      "difficulty": 1
+    },
+    {
+      "term": "Zar",
+      "hint": "Tavlada atılan, altı yüzü noktalı küçük küp.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mendil",
+      "hint": "Halay başının salladığı, burun silmeye de yarayan bez.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kaza kırım raporu",
+      "hint": "Düşen uçağın ya da hasarlı aracın başına gelenleri anlatan resmi inceleme belgesi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Beşik kertmesi",
+      "hint": "Daha bebekken aileleri tarafından nişanlanmış sayılan çift.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gün dönümü",
+      "hint": "Yılın en uzun ya da en kısa gecesinin yaşandığı tarih.",
+      "difficulty": 2
+    },
+    {
+      "term": "Evde kalmış",
+      "hint": "Yaşı ilerlediği halde koca bulamamış kişiye mahallelinin yakıştırdığı laf.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pala bıyık",
+      "hint": "Erkeğin burnunun altında iki yana uzayan gür ve kalın kıllar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Öküzgözü",
+      "hint": "Elazığ yöresinin iri taneli siyah üzümü ve ondan yapılan kırmızı şarap.",
+      "difficulty": 3
+    },
+    {
+      "term": "Selektör",
+      "hint": "Sürücünün uzun farları yakıp söndürerek yol istemesi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gıdı",
+      "hint": "Çenenin altında sarkan, fotoğraflarda saklanan yağlı bölge.",
+      "difficulty": 1
+    },
+    {
+      "term": "Düet",
+      "hint": "İki şarkıcının aynı parçayı birlikte söylemesi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bisiklet yaka",
+      "hint": "Boynu saran, yuvarlak kesimli düz tişört modeli.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tığ gibi",
+      "hint": "İnce yapılı ama çevik ve dinç kişileri anlatan benzetme.",
+      "difficulty": 3
+    },
+    {
+      "term": "Ponpon kız",
+      "hint": "Maç aralarında tribünü coşturan, püsküllü gösteri ekibinin üyesi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Saadet zinciri",
+      "hint": "Yeni üye buldukça kazandıran, sonunda çöken dolandırıcılık sistemi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kepek",
+      "hint": "Siyah kazakta hemen belli olan, saç derisinden dökülen beyaz pullar.",
+      "difficulty": 1
+    }
+  ]
+}

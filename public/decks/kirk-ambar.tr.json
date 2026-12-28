@@ -1,0 +1,213 @@
+{
+  "id": "kirk-ambar.tr",
+  "name": "Kırk ambar",
+  "language": "tr",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Minik Serçe",
+      "hint": "Sezen Aksu'ya hayranlarının taktığı, kuş adından gelen lakap.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sünnetçi",
+      "hint": "Erkek çocukların korkulu rüyası olan, işini \"Oldu da bitti maşallah\" diye bitiren kişi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Dadaş",
+      "hint": "Erzurumlu yiğit erkeklere verilen ad.",
+      "difficulty": 2
+    },
+    {
+      "term": "Zürafa",
+      "hint": "Karada yaşayan uzun boynu ile bilinen çift toynaklı memeli hayvan.",
+      "difficulty": 3
+    },
+    {
+      "term": "Seksek",
+      "hint": "Yere çizilen karelerde tek ayakla zıplanan sokak oyunu.",
+      "difficulty": 1
+    },
+    {
+      "term": "Düşman",
+      "hint": "Savaşta karşı cephede duran, dostun zıttı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Külotlu çorap",
+      "hint": "Kadınların eteğin altına giydiği, hemen kaçan ince bacak giysisi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Laiklik",
+      "hint": "Din ile devlet işlerinin birbirinden ayrılması ilkesi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gökçeada",
+      "hint": "Eskiden İmroz denen, Türkiye'nin Ege'de suyla çevrili en büyük toprağı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fayton",
+      "hint": "Eskiden Büyükada'da turist gezdiren atlı araba.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bozuk para",
+      "hint": "Cepte şıngırdayan, minibüs şoförünün hep istediği küçük metal tutar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Robot resim",
+      "hint": "Tanık ifadesine göre polisin çizdirdiği şüpheli yüzü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Meşale",
+      "hint": "Olimpiyatta koşarak taşınan, ucu alevli sopa.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sinek avlamak",
+      "hint": "Dükkanına müşteri gelmeyen esnafın boş boş oturması.",
+      "difficulty": 1
+    },
+    {
+      "term": "Vazo",
+      "hint": "İçine su konup çiçek yerleştirilen süs kabı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Medyum",
+      "hint": "Ruhlarla konuştuğunu ve geleceği gördüğünü iddia eden kişi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bandaj",
+      "hint": "Burkulan bileğe ya da yaraya sarılan şerit.",
+      "difficulty": 1
+    },
+    {
+      "term": "Soğan ekmek",
+      "hint": "Aşkı uğruna fakirliğe razı olanın yemeye hazır olduğu öğün.",
+      "difficulty": 1
+    },
+    {
+      "term": "Şıllık tatlısı",
+      "hint": "Urfa'nın cevizli ve şerbetli, krep benzeri, adı hakaret gibi duran lezzeti.",
+      "difficulty": 3
+    },
+    {
+      "term": "Mehter Marşı",
+      "hint": "\"Ceddin deden\" diye başlayan, Osmanlı askeri bandosunun çaldığı ezgi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dolgun ücret",
+      "hint": "İş ilanlarında vaat edilen, nedense rakamı yazılmayan yüksek maaş.",
+      "difficulty": 2
+    },
+    {
+      "term": "Yumurta topuk",
+      "hint": "Kabadayıların arkasına basarak giydiği, ökçesi oval erkek ayakkabısı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tüyü bitmemiş yetim",
+      "hint": "Siyasetçilerin hakkını yedirmemeye söz verdiği kimsesiz bebek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dış güçler",
+      "hint": "Ülkede ters giden her şeyin faturasının kesildiği yabancı odaklar.",
+      "difficulty": 2
+    },
+    {
+      "term": "Uyku ilacı",
+      "hint": "Gece gözünü kırpamayanlara doktorun yazdığı hap.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yutan eleman",
+      "hint": "Çarpma işleminde sonucu hep sıfır yapan sayı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Evlatlık",
+      "hint": "Biyolojik ailesi dışında bir ailenin yasal olarak büyüttüğü çocuk.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pervane olmak",
+      "hint": "Birinin etrafında dönüp her isteğini yerine getirmek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tüy dikmek",
+      "hint": "Kötü giden bir işi büsbütün berbat eden son hareketi yapmak.",
+      "difficulty": 3
+    },
+    {
+      "term": "Bulaşık süngeri",
+      "hint": "Tabak çanak yıkarken kullanılan, bir yüzü yeşil ve sert temizlik malzemesi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Karga tulumba",
+      "hint": "Birini kollarından ve bacaklarından tutup zorla taşımak.",
+      "difficulty": 2
+    },
+    {
+      "term": "Çift kaşarlı",
+      "hint": "Tostunun içi bol peynirli olsun isteyenin siparişi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Terlik fırlatmak",
+      "hint": "Kızan annenin uzak mesafeden, şaşmaz isabetle yaptığı hamle.",
+      "difficulty": 1
+    },
+    {
+      "term": "Gebelik testi",
+      "hint": "İki çizgi çıkınca hayat değiştiren eczane ürünü.",
+      "difficulty": 1
+    },
+    {
+      "term": "Boynu bükük",
+      "hint": "Kimsesiz, çaresiz ve üzgün duran kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Küçük Prens",
+      "hint": "Gezegenleri dolaşan, gülüne aşık sarışın çocuk kahraman.",
+      "difficulty": 1
+    },
+    {
+      "term": "Oyuncak",
+      "hint": "Çocukların odasını dolduran bebek, araba, lego gibi eşyalar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Can suyu",
+      "hint": "Fidan dikilir dikilmez verilen ilk sıvı, mecazen zordakine maddi destek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kafadan kontak",
+      "hint": "Aklından zoru olan, tahtası eksik kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gecelik",
+      "hint": "Kadınların yatarken giydiği ince, uzun kıyafet.",
+      "difficulty": 1
+    },
+    {
+      "term": "Polisiye",
+      "hint": "Cinayetlerin çözüldüğü, katilin sonda bulunduğu roman türü.",
+      "difficulty": 2
+    }
+  ]
+}

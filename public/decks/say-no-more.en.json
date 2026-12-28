@@ -1,0 +1,188 @@
+{
+  "id": "say-no-more.en",
+  "name": "Say no more",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Penalty shootout",
+      "hint": "How England usually leaves the World Cup.",
+      "difficulty": 2
+    },
+    {
+      "term": "Broken record",
+      "hint": "A person who repeats the same thing over and over.",
+      "difficulty": 3
+    },
+    {
+      "term": "Serial killer",
+      "hint": "Netflix documentaries can't get enough of this criminal.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pennant",
+      "hint": "A triangular flag that baseball fans hang on the wall.",
+      "difficulty": 3
+    },
+    {
+      "term": "Tyler Perry",
+      "hint": "He plays Madea in a wig and dress.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hall pass",
+      "hint": "You need it to go to the bathroom during class.",
+      "difficulty": 1
+    },
+    {
+      "term": "Jack of all trades",
+      "hint": "He is also a master of none.",
+      "difficulty": 2
+    },
+    {
+      "term": "Left hook",
+      "hint": "A bent-arm punch that comes from the side.",
+      "difficulty": 2
+    },
+    {
+      "term": "Beak",
+      "hint": "A bird's hard mouth.",
+      "difficulty": 1
+    },
+    {
+      "term": "Farmer's tan",
+      "hint": "Brown arms, pale shoulders.",
+      "difficulty": 2
+    },
+    {
+      "term": "Water trough",
+      "hint": "Where thirsty horses drink on a ranch.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cold sore",
+      "hint": "A blister on the lip that you shouldn't share.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pit stop",
+      "hint": "Four new tires in two seconds.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sortie",
+      "hint": "A single combat flight by a military plane.",
+      "difficulty": 3
+    },
+    {
+      "term": "Cheekbones",
+      "hint": "Models are praised for having high ones.",
+      "difficulty": 1
+    },
+    {
+      "term": "Divorce",
+      "hint": "The end of a marriage, with lawyers.",
+      "difficulty": 1
+    },
+    {
+      "term": "Staged fight",
+      "hint": "Pro wrestling, though fans hate to hear it.",
+      "difficulty": 3
+    },
+    {
+      "term": "Next-door neighbor",
+      "hint": "Ned Flanders is this to Homer.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bag of bags",
+      "hint": "Every kitchen has one hanging under the sink.",
+      "difficulty": 2
+    },
+    {
+      "term": "Decibel",
+      "hint": "The unit that measures loudness.",
+      "difficulty": 2
+    },
+    {
+      "term": "Party pooper",
+      "hint": "The guest who ruins everyone's fun.",
+      "difficulty": 2
+    },
+    {
+      "term": "Radiohead",
+      "hint": "The British band that felt like a creep.",
+      "difficulty": 3
+    },
+    {
+      "term": "Fido",
+      "hint": "The classic name for a dog.",
+      "difficulty": 2
+    },
+    {
+      "term": "Brunch",
+      "hint": "Mimosas and eggs at noon on Sunday.",
+      "difficulty": 1
+    },
+    {
+      "term": "Lug wrench",
+      "hint": "You need this to change a flat tire.",
+      "difficulty": 2
+    },
+    {
+      "term": "Updo",
+      "hint": "A bridal hairstyle that takes forty pins.",
+      "difficulty": 2
+    },
+    {
+      "term": "Color blind",
+      "hint": "Unable to tell red from green.",
+      "difficulty": 1
+    },
+    {
+      "term": "Doom and gloom",
+      "hint": "The attitude of a person who only predicts bad things.",
+      "difficulty": 3
+    },
+    {
+      "term": "Trophy wife",
+      "hint": "A young and beautiful spouse shown off by a rich old man.",
+      "difficulty": 2
+    },
+    {
+      "term": "Police raid",
+      "hint": "Kicking down the door and shouting \"FBI, open up!\"",
+      "difficulty": 2
+    },
+    {
+      "term": "Windpipe",
+      "hint": "The tube that carries air to your lungs.",
+      "difficulty": 1
+    },
+    {
+      "term": "Alphabet",
+      "hint": "The song that goes from A to Z.",
+      "difficulty": 1
+    },
+    {
+      "term": "Stuffed peppers",
+      "hint": "Bell-shaped vegetables filled with rice and meat.",
+      "difficulty": 1
+    },
+    {
+      "term": "Get out of my sunlight",
+      "hint": "What Diogenes told Alexander the Great when offered anything he wanted.",
+      "difficulty": 3
+    },
+    {
+      "term": "Fugitive",
+      "hint": "Harrison Ford was one, running from Tommy Lee Jones.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hot towel shave",
+      "hint": "A classic luxury at an old-school barber.",
+      "difficulty": 2
+    }
+  ]
+}

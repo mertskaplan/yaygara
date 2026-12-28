@@ -1,0 +1,188 @@
+{
+  "id": "deep-end.en",
+  "name": "Deep end",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Ship of fools",
+      "hint": "An old allegory about a vessel full of passengers with no sane captain.",
+      "difficulty": 3
+    },
+    {
+      "term": "Hookah",
+      "hint": "A water pipe passed around in smoky lounges.",
+      "difficulty": 2
+    },
+    {
+      "term": "Walkie-talkie",
+      "hint": "A handheld radio where you end every sentence with \"over\".",
+      "difficulty": 1
+    },
+    {
+      "term": "Black Friday",
+      "hint": "The day after Thanksgiving when shoppers fight over televisions.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hug",
+      "hint": "Wrapping your arms around someone you love.",
+      "difficulty": 1
+    },
+    {
+      "term": "Simulacrum",
+      "hint": "An imitation that ends up replacing the real thing.",
+      "difficulty": 3
+    },
+    {
+      "term": "Mud",
+      "hint": "What you get when rain meets dirt.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hostage",
+      "hint": "Someone held captive until the demands are met.",
+      "difficulty": 2
+    },
+    {
+      "term": "Silver bullet",
+      "hint": "The only ammunition that kills a werewolf.",
+      "difficulty": 2
+    },
+    {
+      "term": "Carbine",
+      "hint": "A shorter, lighter version of a rifle.",
+      "difficulty": 3
+    },
+    {
+      "term": "Pawn",
+      "hint": "The weakest piece on the chessboard, and the first to be sacrificed.",
+      "difficulty": 2
+    },
+    {
+      "term": "Squad",
+      "hint": "A close-knit team, whether soldiers or besties.",
+      "difficulty": 2
+    },
+    {
+      "term": "Chandelier",
+      "hint": "Fancy hanging light that Sia wanted to swing from.",
+      "difficulty": 2
+    },
+    {
+      "term": "Honk",
+      "hint": "What impatient drivers do the second the light turns green.",
+      "difficulty": 1
+    },
+    {
+      "term": "Shrimp on the barbie",
+      "hint": "What Australians supposedly throw on the grill for guests.",
+      "difficulty": 2
+    },
+    {
+      "term": "Euclid",
+      "hint": "The ancient Greek known as the father of geometry.",
+      "difficulty": 3
+    },
+    {
+      "term": "Mousetrap",
+      "hint": "A spring-loaded snapper baited with cheese.",
+      "difficulty": 1
+    },
+    {
+      "term": "Burrito",
+      "hint": "A Mexican meal of rice, beans and meat rolled in a tortilla.",
+      "difficulty": 1
+    },
+    {
+      "term": "Seesaw",
+      "hint": "Playground plank where one kid goes up as the other comes down.",
+      "difficulty": 2
+    },
+    {
+      "term": "Radar",
+      "hint": "It spots planes and speeding cars using radio waves.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bribe",
+      "hint": "Cash slipped to an official to look the other way.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pickle",
+      "hint": "A cucumber that spent weeks sitting in vinegar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hide and seek",
+      "hint": "One child counts to twenty while the others disappear.",
+      "difficulty": 1
+    },
+    {
+      "term": "Jousting",
+      "hint": "Knights on horseback charging at each other with lances.",
+      "difficulty": 3
+    },
+    {
+      "term": "Clunker",
+      "hint": "A rusty old car that barely runs.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lawn darts",
+      "hint": "A pointy backyard game banned in the US for injuring kids.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mortar and pestle",
+      "hint": "The bowl and club that grind herbs into powder.",
+      "difficulty": 3
+    },
+    {
+      "term": "Shoulder to cry on",
+      "hint": "What a good friend offers after a breakup.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rip Van Winkle",
+      "hint": "He dozed off under a tree and woke up twenty years later.",
+      "difficulty": 3
+    },
+    {
+      "term": "Friendly fire",
+      "hint": "Getting shot by your own side.",
+      "difficulty": 2
+    },
+    {
+      "term": "Emergency exit",
+      "hint": "The door you may only open when something goes wrong.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ashtray",
+      "hint": "A small dish where smokers stub things out.",
+      "difficulty": 1
+    },
+    {
+      "term": "Partner in crime",
+      "hint": "The buddy who is always there when you get into trouble.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tomato",
+      "hint": "People argue whether this red salad staple is a fruit or a vegetable.",
+      "difficulty": 1
+    },
+    {
+      "term": "Gondola",
+      "hint": "A singing man in a striped shirt rows you through Venice in this.",
+      "difficulty": 2
+    },
+    {
+      "term": "Wheel",
+      "hint": "The round invention that got the whole world rolling.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "dark-alley.en",
+  "name": "Dark alley",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Hit the bullseye",
+      "hint": "Landing your dart right in the middle.",
+      "difficulty": 2
+    },
+    {
+      "term": "Chainsaw",
+      "hint": "The favorite tool of a certain Texas killer.",
+      "difficulty": 1
+    },
+    {
+      "term": "Simulation theory",
+      "hint": "The idea that we are all living in a computer game.",
+      "difficulty": 3
+    },
+    {
+      "term": "Deep learning",
+      "hint": "The layered neural technique behind modern AI.",
+      "difficulty": 2
+    },
+    {
+      "term": "Homeless",
+      "hint": "Living on the street without a roof.",
+      "difficulty": 1
+    },
+    {
+      "term": "Rat",
+      "hint": "A sewer rodent that loves pizza in New York.",
+      "difficulty": 1
+    },
+    {
+      "term": "Candy apple",
+      "hint": "A shiny red treat on a stick from the fair.",
+      "difficulty": 1
+    },
+    {
+      "term": "Handcuffs",
+      "hint": "Metal bracelets that come with an arrest.",
+      "difficulty": 1
+    },
+    {
+      "term": "Nihilism",
+      "hint": "The belief that nothing matters at all.",
+      "difficulty": 3
+    },
+    {
+      "term": "Cerberus",
+      "hint": "The three-headed dog guarding the underworld.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fake ID",
+      "hint": "How a nineteen-year-old gets into an American bar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hunger strike",
+      "hint": "Refusing to eat as a form of protest.",
+      "difficulty": 2
+    },
+    {
+      "term": "Streetlight",
+      "hint": "It flickers right before something scary happens.",
+      "difficulty": 1
+    },
+    {
+      "term": "Panopticon",
+      "hint": "A prison design where one guard can see every inmate.",
+      "difficulty": 3
+    },
+    {
+      "term": "Code name",
+      "hint": "007 is one.",
+      "difficulty": 2
+    },
+    {
+      "term": "Memento mori",
+      "hint": "Latin reminder that you will die.",
+      "difficulty": 3
+    },
+    {
+      "term": "River Styx",
+      "hint": "Charon's boat carries dead souls across it.",
+      "difficulty": 3
+    },
+    {
+      "term": "Shovel",
+      "hint": "The tool for digging a hole, or hiding evidence.",
+      "difficulty": 1
+    },
+    {
+      "term": "Demonic possession",
+      "hint": "When a little girl's head spins around and she speaks Latin.",
+      "difficulty": 2
+    },
+    {
+      "term": "Matchmaker",
+      "hint": "A person who sets up single people.",
+      "difficulty": 2
+    },
+    {
+      "term": "Practical joke",
+      "hint": "Putting plastic wrap on the toilet seat.",
+      "difficulty": 2
+    },
+    {
+      "term": "Organized crime",
+      "hint": "The Sopranos' family business.",
+      "difficulty": 2
+    },
+    {
+      "term": "Five-second rule",
+      "hint": "Food dropped on the floor is still fine if you're fast.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hitman",
+      "hint": "A professional who kills for money.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tarot",
+      "hint": "The deck where Death doesn't always mean death.",
+      "difficulty": 2
+    },
+    {
+      "term": "Weather vane",
+      "hint": "The metal rooster that spins on a barn.",
+      "difficulty": 2
+    },
+    {
+      "term": "Crown of thorns",
+      "hint": "What Jesus was forced to wear on his head.",
+      "difficulty": 3
+    },
+    {
+      "term": "Leech",
+      "hint": "A slimy bloodsucker that doctors once used.",
+      "difficulty": 1
+    },
+    {
+      "term": "Slingshot",
+      "hint": "Bart Simpson carries this in his back pocket.",
+      "difficulty": 1
+    },
+    {
+      "term": "Neighborhood watch",
+      "hint": "Residents who peek through curtains to stop burglars.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tombstone",
+      "hint": "It says \"Rest in Peace\" over a grave.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hot-wire",
+      "hint": "Starting a car without the key.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rorschach test",
+      "hint": "Tell the psychologist what you see in the inkblot.",
+      "difficulty": 3
+    },
+    {
+      "term": "Getaway car",
+      "hint": "It waits outside the bank with the engine running.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cold sweat",
+      "hint": "What you wake up in after a nightmare.",
+      "difficulty": 2
+    },
+    {
+      "term": "Military police",
+      "hint": "Officers who arrest soldiers.",
+      "difficulty": 2
+    }
+  ]
+}

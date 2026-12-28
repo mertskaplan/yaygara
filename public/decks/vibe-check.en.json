@@ -1,6 +1,6 @@
 {
     "id": "vibe-check.en",
-    "name": "Vibe Check",
+    "name": "Vibe check",
     "language": "en",
     "difficulty": "medium",
     "words": [
@@ -15,17 +15,17 @@
             "difficulty": 1
         },
         {
-            "term": "Blind Spot",
+            "term": "Blind spot",
             "hint": "An area where a driver or person simply cannot see what is happening",
             "difficulty": 2
         },
         {
-            "term": "Silent Scream",
+            "term": "Silent scream",
             "hint": "A metaphorical cry of agony that no one else can hear",
             "difficulty": 2
         },
         {
-            "term": "Black Box",
+            "term": "Black box",
             "hint": "The flight data recorder experts look for after a plane incident",
             "difficulty": 2
         },
@@ -35,12 +35,12 @@
             "difficulty": 2
         },
         {
-            "term": "Forbidden Fruit",
+            "term": "Forbidden fruit",
             "hint": "Something tempting that you are strictly not allowed to have",
             "difficulty": 2
         },
         {
-            "term": "Devil's Advocate",
+            "term": "Devil's advocate",
             "hint": "Arguing against an idea for the sake of exploring every side",
             "difficulty": 2
         },
@@ -60,7 +60,7 @@
             "difficulty": 2
         },
         {
-            "term": "White Lie",
+            "term": "White lie",
             "hint": "A small, harmless untruth told to spare someone's feelings",
             "difficulty": 2
         },
@@ -70,7 +70,7 @@
             "difficulty": 1
         },
         {
-            "term": "Alarm Clock",
+            "term": "Alarm clock",
             "hint": "The annoying device that forces you to wake up for work",
             "difficulty": 1
         },
@@ -85,7 +85,7 @@
             "difficulty": 1
         },
         {
-            "term": "Traffic Light",
+            "term": "Traffic light",
             "hint": "The street signal that tells you when it is safe to go or stop",
             "difficulty": 1
         },
@@ -105,7 +105,7 @@
             "difficulty": 1
         },
         {
-            "term": "Bucket List",
+            "term": "Bucket list",
             "hint": "All the things you want to achieve before you finally expire",
             "difficulty": 2
         },
@@ -140,17 +140,17 @@
             "difficulty": 2
         },
         {
-            "term": "No Cap",
+            "term": "No cap",
             "hint": "Slang used to insist that you are telling the absolute truth",
             "difficulty": 2
         },
         {
-            "term": "Main Character Energy",
+            "term": "Main character energy",
             "hint": "Acting as if the entire world revolves around your life",
             "difficulty": 2
         },
         {
-            "term": "Side Eye",
+            "term": "Side eye",
             "hint": "A look of judgment or disbelief given to someone nearby",
             "difficulty": 1
         },
@@ -175,7 +175,7 @@
             "difficulty": 2
         },
         {
-            "term": "Rent Free",
+            "term": "Rent free",
             "hint": "When you can't stop thinking about someone who annoyed you",
             "difficulty": 2
         }

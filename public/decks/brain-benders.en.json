@@ -1,11 +1,11 @@
 {
     "id": "brain-benders.en",
-    "name": "Brain Benders",
+    "name": "Brain benders",
     "language": "en",
     "difficulty": "medium",
     "words": [
         {
-            "term": "Crocodile Tears",
+            "term": "Crocodile tears",
             "hint": "A fake display of sadness meant to deceive others",
             "difficulty": 2
         },
@@ -15,7 +15,7 @@
             "difficulty": 1
         },
         {
-            "term": "Tabula Rasa",
+            "term": "Tabula rasa",
             "hint": "The theory that newborns come into the world with a blank slate",
             "difficulty": 3
         },
@@ -25,12 +25,12 @@
             "difficulty": 3
         },
         {
-            "term": "Turing Test",
+            "term": "Turing test",
             "hint": "A way to see if a machine can pass for a human in conversation",
             "difficulty": 3
         },
         {
-            "term": "Umbilical Cord",
+            "term": "Umbilical cord",
             "hint": "The tube connecting a baby to its mother for nutrients",
             "difficulty": 1
         },
@@ -45,7 +45,7 @@
             "difficulty": 2
         },
         {
-            "term": "Primeval Forest",
+            "term": "Primeval forest",
             "hint": "An ancient woodland that has never been touched by an axe",
             "difficulty": 2
         },
@@ -70,7 +70,7 @@
             "difficulty": 3
         },
         {
-            "term": "Natural Selection",
+            "term": "Natural selection",
             "hint": "Survival of the fittest in the wild over generations",
             "difficulty": 3
         },
@@ -95,22 +95,22 @@
             "difficulty": 3
         },
         {
-            "term": "Placebo Effect",
+            "term": "Placebo effect",
             "hint": "When you feel better simply because you believe you took medicine",
             "difficulty": 3
         },
         {
-            "term": "Murphy's Law",
+            "term": "Murphy's law",
             "hint": "The saying that if something can go wrong, it will",
             "difficulty": 2
         },
         {
-            "term": "Occam's Razor",
+            "term": "Occam's razor",
             "hint": "The principle that the simplest explanation is usually the right one",
             "difficulty": 3
         },
         {
-            "term": "Double-Edged Sword",
+            "term": "Double-edged sword",
             "hint": "Something that has both positive and negative consequences",
             "difficulty": 2
         },
@@ -120,17 +120,17 @@
             "difficulty": 3
         },
         {
-            "term": "Stockholm Syndrome",
+            "term": "Stockholm syndrome",
             "hint": "When a captive starts to feel sympathy for their captor",
             "difficulty": 3
         },
         {
-            "term": "Glass Ceiling",
+            "term": "Glass ceiling",
             "hint": "An invisible barrier preventing people from rising to top positions",
             "difficulty": 3
         },
         {
-            "term": "Echo Chamber",
+            "term": "Echo chamber",
             "hint": "A space where you only encounter ideas that match your own",
             "difficulty": 2
         },
@@ -145,7 +145,7 @@
             "difficulty": 2
         },
         {
-            "term": "Grandfather Paradox",
+            "term": "Grandfather paradox",
             "hint": "The classic time-travel problem involving going back to kill an ancestor",
             "difficulty": 3
         },
@@ -155,27 +155,27 @@
             "difficulty": 2
         },
         {
-            "term": "Cognitive Dissonance",
+            "term": "Cognitive dissonance",
             "hint": "The mental stress of holding two conflicting beliefs at once",
             "difficulty": 3
         },
         {
-            "term": "Butterfly Effect",
+            "term": "Butterfly effect",
             "hint": "How small actions can lead to massive global changes later",
             "difficulty": 3
         },
         {
-            "term": "Subliminal Message",
+            "term": "Subliminal message",
             "hint": "A signal designed to pass below the limit of conscious perception",
             "difficulty": 3
         },
         {
-            "term": "Pareto Principle",
+            "term": "Pareto principle",
             "hint": "The rule that 80 percent of results come from 20 percent of efforts",
             "difficulty": 3
         },
         {
-            "term": "Status Quo",
+            "term": "Status quo",
             "hint": "The current state of affairs, often one people resist changing",
             "difficulty": 2
         }

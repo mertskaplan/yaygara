@@ -1,6 +1,6 @@
 {
     "id": "silver-tongue.en",
-    "name": "Silver Tongue",
+    "name": "Silver tongue",
     "language": "en",
     "difficulty": "medium",
     "words": [
@@ -100,7 +100,7 @@
             "difficulty": 2
         },
         {
-            "term": "Mexican Standoff",
+            "term": "Mexican standoff",
             "hint": "A tense situation where no one can move without getting hurt",
             "difficulty": 3
         },
@@ -125,12 +125,12 @@
             "difficulty": 1
         },
         {
-            "term": "Polar Bear",
+            "term": "Polar bear",
             "hint": "The massive white mammal that lives on the Arctic ice",
             "difficulty": 2
         },
         {
-            "term": "Black Box",
+            "term": "Black box",
             "hint": "The device in airplanes that records what went wrong in a crash",
             "difficulty": 1
         },
@@ -150,32 +150,32 @@
             "difficulty": 1
         },
         {
-            "term": "Barking Up the Wrong Tree",
+            "term": "Barking up the wrong tree",
             "hint": "Accusing the wrong person or following the wrong path",
             "difficulty": 3
         },
         {
-            "term": "Piece of Cake",
+            "term": "Piece of cake",
             "hint": "Used to describe a task that is incredibly easy to do",
             "difficulty": 2
         },
         {
-            "term": "Under the Weather",
+            "term": "Under the weather",
             "hint": "Feeling a bit ill or not quite like your usual self",
             "difficulty": 2
         },
         {
-            "term": "Break a Leg",
+            "term": "Break a leg",
             "hint": "What you say to a performer for good luck before a show",
             "difficulty": 2
         },
         {
-            "term": "Bite the Bullet",
+            "term": "Bite the bullet",
             "hint": "Deciding to get something over with even if it's painful",
             "difficulty": 3
         },
         {
-            "term": "Cost an Arm and a Leg",
+            "term": "Cost an arm and a leg",
             "hint": "Something that is extremely expensive and overpriced",
             "difficulty": 2
         }

@@ -1,0 +1,213 @@
+{
+  "id": "dilin-kemigi-yok.tr",
+  "name": "Dilin kemiği yok",
+  "language": "tr",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Robinson Crusoe",
+      "hint": "Gemisi batınca ıssız adada yıllarca yaşayan, Cuma'nın arkadaşı roman kahramanı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Danışıklı dövüş",
+      "hint": "Tarafların önceden gizlice anlaşıp kavga ediyormuş gibi yapması.",
+      "difficulty": 2
+    },
+    {
+      "term": "Maden ocağı",
+      "hint": "Baretli işçilerin yerin altından kömür çıkardığı yer.",
+      "difficulty": 1
+    },
+    {
+      "term": "Patso",
+      "hint": "Ekmek arasına ketçaplı kızartma doldurulan ucuz öğrenci sandviçi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sözleşmeli er",
+      "hint": "Askerliği maaş karşılığında, belirli bir süre meslek olarak yapan rütbesiz kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Geç kağıdı",
+      "hint": "Zili kaçıran öğrencinin sınıfa girebilmek için idareden aldığı izin.",
+      "difficulty": 1
+    },
+    {
+      "term": "Lokavt",
+      "hint": "Greve karşılık patronun fabrikayı kapatıp işçiyi çalıştırmaması.",
+      "difficulty": 3
+    },
+    {
+      "term": "Sertleşme bozukluğu",
+      "hint": "Mavi hapın çare olduğu, erkeklerin konuşmaktan çekindiği yatak sorunu.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dişlek",
+      "hint": "Gülünce ön kesicileri tavşan gibi dışarı fırlayan kişi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mobese",
+      "hint": "Polisin sokakları ve kavşakları izlediği kamera sistemi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Olta",
+      "hint": "Galata Köprüsü'nden denize sarkıtılan, ucunda iğne ve yem bulunan balık avlama aracı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ağda",
+      "hint": "Tüyleri kökünden çekip alan, yapışkan ve can yakan madde.",
+      "difficulty": 1
+    },
+    {
+      "term": "Basın özgürlüğü",
+      "hint": "Gazetecilerin sansürsüz ve korkusuzca haber yapabilmesi.",
+      "difficulty": 2
+    },
+    {
+      "term": "T9",
+      "hint": "Tuşlu telefonlarda mesaj yazarken kelimeyi tahmin eden sistem.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sifon",
+      "hint": "Tuvaletten çıkmadan önce çekilen şey.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yarmagül",
+      "hint": "Reyting Hamdi'de Hamdi Alkan'ın canlandırdığı, kelebek tokalı iri kıyım kadın minibüs şoförü.",
+      "difficulty": 3
+    },
+    {
+      "term": "Bıyık altından gülmek",
+      "hint": "Belli etmemeye çalışarak alaycı biçimde sırıtmak.",
+      "difficulty": 2
+    },
+    {
+      "term": "Uzay istasyonu",
+      "hint": "Dünya'nın yörüngesinde dönen, astronotların aylarca yaşadığı araç.",
+      "difficulty": 1
+    },
+    {
+      "term": "Duş başlığı",
+      "hint": "Banyoda suyu delikli ucundan üstümüze püskürten parça.",
+      "difficulty": 1
+    },
+    {
+      "term": "Biblo",
+      "hint": "Vitrinde ya da dantelin üstünde duran, toz toplayan küçük süs heykeli.",
+      "difficulty": 1
+    },
+    {
+      "term": "Zıpkın",
+      "hint": "Dalgıçların balığa fırlattığı ucu sivri av aleti.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kız kaçıran",
+      "hint": "Çocukların bayramda yakıp sokağa attığı, yerde fırıl fırıl dönen fişek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Şeytan",
+      "hint": "Kötülüğe kışkırtan, boynuzlu ve kuyruklu tasvir edilen varlık.",
+      "difficulty": 1
+    },
+    {
+      "term": "Donanma",
+      "hint": "Bir ülkenin savaş gemilerinin tümü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sanat filmi",
+      "hint": "Gişede tutmayan, uzun sessiz sahneleriyle festivallerde ödül alan yapım.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nafaka",
+      "hint": "Mahkeme kararıyla eski eşe her ay ödenen para.",
+      "difficulty": 2
+    },
+    {
+      "term": "Piç",
+      "hint": "Babası belli olmayan çocuk için söylenen küfür.",
+      "difficulty": 2
+    },
+    {
+      "term": "Eşek sudan gelinceye kadar",
+      "hint": "Birine uzun uzun ve çok fena dayak atmayı anlatan, hayvanlı süre ifadesi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Doktora",
+      "hint": "Yüksek lisanstan sonra tez yazarak tamamlanan akademik derece.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ölü helvası",
+      "hint": "Cenaze evinde un ya da irmik kavrularak yapılıp dağıtılan tatlı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gregor Samsa",
+      "hint": "Kafka'nın bir sabah böceğe dönüşmüş olarak uyanan kahramanı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Mizanpaj",
+      "hint": "Gazete ve dergide yazılarla görsellerin sayfaya yerleştirilme düzeni.",
+      "difficulty": 3
+    },
+    {
+      "term": "Kara tren",
+      "hint": "Türküde gecikip belki hiç gelmeyen, kömürle çalışan taşıt.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gülle atma",
+      "hint": "Ağır metal topu omuzdan iterek en uzağa göndermeye dayalı atletizm dalı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Menzil",
+      "hint": "Bir silahın ya da füzenin ulaşabildiği en uzak mesafe.",
+      "difficulty": 2
+    },
+    {
+      "term": "Facia",
+      "hint": "Çok sayıda insanın öldüğü, büyük üzüntü yaratan olay.",
+      "difficulty": 1
+    },
+    {
+      "term": "Oynaş",
+      "hint": "Evli birinin gizli sevgilisi için kullanılan eski kelime.",
+      "difficulty": 3
+    },
+    {
+      "term": "Tanrı misafiri",
+      "hint": "Kapıyı beklenmedik anda çalan, geri çevrilmeyen davetsiz konuk.",
+      "difficulty": 2
+    },
+    {
+      "term": "Celp",
+      "hint": "Gençlerin askere çağrılma dönemi ya da mahkemenin çağrı yazısı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Kafatasçı",
+      "hint": "İnsanları ırkına ve baş ölçülerine göre ayıran kişi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Güreş",
+      "hint": "Kırkpınar'da yağlanarak yapılan ata sporu.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
     "id": "the-icebreaker.en",
-    "name": "The Icebreaker",
+    "name": "The icebreaker",
     "language": "en",
     "difficulty": "easy",
     "words": [
@@ -10,27 +10,27 @@
             "difficulty": 2
         },
         {
-            "term": "Swiss Army Knife",
+            "term": "Swiss Army knife",
             "hint": "A multi-tool folding gadget with many blades and gadgets",
             "difficulty": 1
         },
         {
-            "term": "Pandora's Box",
+            "term": "Pandora's box",
             "hint": "A mythical container that released all the world's evils",
             "difficulty": 2
         },
         {
-            "term": "Deja Vu",
+            "term": "Deja vu",
             "hint": "The eerie feeling that you've lived through this exact moment before",
             "difficulty": 2
         },
         {
-            "term": "Butterfly Effect",
+            "term": "Butterfly effect",
             "hint": "The idea that a tiny flap of wings can cause a hurricane elsewhere",
             "difficulty": 3
         },
         {
-            "term": "Toxic Relationship",
+            "term": "Toxic relationship",
             "hint": "A bond between people that is emotionally harmful and unhealthy",
             "difficulty": 2
         },
@@ -40,22 +40,22 @@
             "difficulty": 2
         },
         {
-            "term": "Black Plague",
+            "term": "Black plague",
             "hint": "The deadly disease that wiped out millions in the Middle Ages",
             "difficulty": 2
         },
         {
-            "term": "Schrödinger's Cat",
+            "term": "Schrödinger's cat",
             "hint": "A thought experiment where an animal is both alive and dead",
             "difficulty": 3
         },
         {
-            "term": "Memory Palace",
+            "term": "Memory palace",
             "hint": "A mental technique for remembering things by visualizing a room",
             "difficulty": 3
         },
         {
-            "term": "Black Hole",
+            "term": "Black hole",
             "hint": "A cosmic object with gravity so strong even light can't escape",
             "difficulty": 3
         },
@@ -75,7 +75,7 @@
             "difficulty": 2
         },
         {
-            "term": "Time Traveler",
+            "term": "Time traveler",
             "hint": "Someone who visits the past or the future",
             "difficulty": 2
         },
@@ -95,12 +95,12 @@
             "difficulty": 1
         },
         {
-            "term": "Social Media",
+            "term": "Social media",
             "hint": "Websites where people share photos and chase likes",
             "difficulty": 1
         },
         {
-            "term": "Gluten-Free",
+            "term": "Gluten-free",
             "hint": "A diet that avoids wheat products",
             "difficulty": 1
         },
@@ -115,7 +115,7 @@
             "difficulty": 2
         },
         {
-            "term": "Binge-Watch",
+            "term": "Binge-watch",
             "hint": "Sitting down to view an entire season of a show in one go",
             "difficulty": 2
         },
@@ -125,12 +125,12 @@
             "difficulty": 2
         },
         {
-            "term": "Artificial Intelligence",
+            "term": "Artificial intelligence",
             "hint": "Computers capable of tasks that usually require a human brain",
             "difficulty": 2
         },
         {
-            "term": "Bucket List",
+            "term": "Bucket list",
             "hint": "A tally of things you want to do before you pass away",
             "difficulty": 2
         },
@@ -140,17 +140,17 @@
             "difficulty": 2
         },
         {
-            "term": "Side Hustle",
+            "term": "Side hustle",
             "hint": "A small secondary job to earn extra cash",
             "difficulty": 2
         },
         {
-            "term": "Spoiler Alert",
+            "term": "Spoiler alert",
             "hint": "A warning that you're about to reveal the ending of a story",
             "difficulty": 1
         },
         {
-            "term": "Escape Room",
+            "term": "Escape room",
             "hint": "A game where you solve puzzles to get out of a locked area",
             "difficulty": 2
         },
@@ -160,7 +160,7 @@
             "difficulty": 3
         },
         {
-            "term": "Fast Food",
+            "term": "Fast food",
             "hint": "Quick meals served through a window or over a counter",
             "difficulty": 1
         },

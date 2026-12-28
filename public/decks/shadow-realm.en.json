@@ -1,6 +1,6 @@
 {
     "id": "shadow-realm.en",
-    "name": "Shadow Realm",
+    "name": "Shadow realm",
     "language": "en",
     "difficulty": "hard",
     "words": [
@@ -10,7 +10,7 @@
             "difficulty": 3
         },
         {
-            "term": "Skull and Crossbones",
+            "term": "Skull and crossbones",
             "hint": "A symbol showing a head bone over two others, used for poison or pirates",
             "difficulty": 1
         },
@@ -50,7 +50,7 @@
             "difficulty": 3
         },
         {
-            "term": "Film Noir",
+            "term": "Film noir",
             "hint": "A style of cinema featuring cynical heroes and dark, rainy city streets",
             "difficulty": 2
         },
@@ -60,12 +60,12 @@
             "difficulty": 2
         },
         {
-            "term": "Open-Air Prison",
+            "term": "Open-air prison",
             "hint": "A term used for a place where movement is heavily restricted and monitored",
             "difficulty": 3
         },
         {
-            "term": "Passive-Aggressive",
+            "term": "Passive-aggressive",
             "hint": "Indirectly showing anger instead of being open about it",
             "difficulty": 2
         },
@@ -95,7 +95,7 @@
             "difficulty": 2
         },
         {
-            "term": "Enemy of my Enemy",
+            "term": "Enemy of my enemy",
             "hint": "A proverb suggesting that common foes make for natural allies",
             "difficulty": 3
         },
@@ -110,7 +110,7 @@
             "difficulty": 1
         },
         {
-            "term": "Salem Witch Trials",
+            "term": "Salem witch trials",
             "hint": "A dark period in 1690s America where many were accused of magic",
             "difficulty": 3
         },
@@ -125,7 +125,7 @@
             "difficulty": 2
         },
         {
-            "term": "Trojan Horse",
+            "term": "Trojan horse",
             "hint": "A gift that hides a secret group of invaders inside it",
             "difficulty": 2
         },
@@ -140,7 +140,7 @@
             "difficulty": 2
         },
         {
-            "term": "Dark Web",
+            "term": "Dark web",
             "hint": "The hidden part of the internet often used for shady activities",
             "difficulty": 3
         },
@@ -170,7 +170,7 @@
             "difficulty": 1
         },
         {
-            "term": "Black Widow",
+            "term": "Black widow",
             "hint": "A dangerous spider or a woman who kills her partners",
             "difficulty": 2
         },

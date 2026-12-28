@@ -1,0 +1,188 @@
+{
+  "id": "everything-but-the-kitchen-sink.en",
+  "name": "Everything but the kitchen sink",
+  "language": "en",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "The Little Prince",
+      "hint": "A blond boy from an asteroid who loves a rose.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bandage",
+      "hint": "A mummy is wrapped in this.",
+      "difficulty": 1
+    },
+    {
+      "term": "Psychic",
+      "hint": "She reads your palm and charges by the minute.",
+      "difficulty": 1
+    },
+    {
+      "term": "Competitive salary",
+      "hint": "What job ads say instead of giving the number.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nightgown",
+      "hint": "What grandma wears to bed.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fairy godmother",
+      "hint": "She turned a pumpkin into a carriage.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dish sponge",
+      "hint": "It is yellow on one side, green and rough on the other.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pantyhose",
+      "hint": "Bank robbers pull these over their heads.",
+      "difficulty": 1
+    },
+    {
+      "term": "Enemy",
+      "hint": "Batman to the Joker.",
+      "difficulty": 1
+    },
+    {
+      "term": "Torch",
+      "hint": "The Statue of Liberty holds one up.",
+      "difficulty": 1
+    },
+    {
+      "term": "Separation of church and state",
+      "hint": "The principle that keeps religion out of government.",
+      "difficulty": 3
+    },
+    {
+      "term": "Loose change",
+      "hint": "Coins you find under the couch cushions.",
+      "difficulty": 1
+    },
+    {
+      "term": "Twiddling your thumbs",
+      "hint": "What bored people do with their hands.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pregnancy test",
+      "hint": "Two lines and your life changes.",
+      "difficulty": 1
+    },
+    {
+      "term": "Long Island",
+      "hint": "It has the Hamptons and a very strong iced tea.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cowboy boots",
+      "hint": "Pointy leather footwear popular in Texas.",
+      "difficulty": 2
+    },
+    {
+      "term": "Wait on hand and foot",
+      "hint": "Serving someone's every need like a butler.",
+      "difficulty": 2
+    },
+    {
+      "term": "Living on ramen",
+      "hint": "A college student's budget diet.",
+      "difficulty": 1
+    },
+    {
+      "term": "Texan",
+      "hint": "A person with a big hat who says \"y'all\".",
+      "difficulty": 2
+    },
+    {
+      "term": "Calling the teacher Mom",
+      "hint": "The most embarrassing slip of the tongue in first grade.",
+      "difficulty": 1
+    },
+    {
+      "term": "Deep state",
+      "hint": "Conspiracy theorists blame this hidden government for everything.",
+      "difficulty": 2
+    },
+    {
+      "term": "Adopted",
+      "hint": "Raised by parents who chose you.",
+      "difficulty": 1
+    },
+    {
+      "term": "Queen bee",
+      "hint": "The boss of the hive, or of the high school cafeteria.",
+      "difficulty": 2
+    },
+    {
+      "term": "Piggyback ride",
+      "hint": "Carrying a kid on your shoulders.",
+      "difficulty": 2
+    },
+    {
+      "term": "Extra cheese",
+      "hint": "The most popular pizza request.",
+      "difficulty": 1
+    },
+    {
+      "term": "Whodunit",
+      "hint": "A mystery where the butler is always a suspect.",
+      "difficulty": 2
+    },
+    {
+      "term": "Vase",
+      "hint": "Kids playing ball indoors always break it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Dandy",
+      "hint": "An elegant man obsessed with his clothes, like Beau Brummell.",
+      "difficulty": 3
+    },
+    {
+      "term": "Sleeping pill",
+      "hint": "It helps insomniacs drift off.",
+      "difficulty": 1
+    },
+    {
+      "term": "Police sketch",
+      "hint": "A drawing based on what the victim remembers.",
+      "difficulty": 2
+    },
+    {
+      "term": "A few screws loose",
+      "hint": "Said about somebody who is slightly crazy.",
+      "difficulty": 2
+    },
+    {
+      "term": "Multiply by zero",
+      "hint": "The operation that turns any number into nothing.",
+      "difficulty": 3
+    },
+    {
+      "term": "Toy",
+      "hint": "Woody and Buzz are both this.",
+      "difficulty": 1
+    },
+    {
+      "term": "La chancla",
+      "hint": "The sandal that Latina moms throw with perfect aim.",
+      "difficulty": 2
+    },
+    {
+      "term": "Circumcision",
+      "hint": "A baby boy's first and least favorite surgery.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yankee Doodle",
+      "hint": "He stuck a feather in his cap and called it macaroni.",
+      "difficulty": 3
+    }
+  ]
+}

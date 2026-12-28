@@ -1,0 +1,188 @@
+{
+  "id": "tongue-tied.en",
+  "name": "Tongue-tied",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Souffle",
+      "hint": "A fluffy French dish that collapses if you slam the door.",
+      "difficulty": 2
+    },
+    {
+      "term": "Teacher's pet",
+      "hint": "The student who brings an apple and reminds everyone of homework.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lady Justice",
+      "hint": "The blindfolded woman holding scales and a sword.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pancake",
+      "hint": "Flip it in the air and drown it in maple syrup.",
+      "difficulty": 1
+    },
+    {
+      "term": "Viscosity",
+      "hint": "The thickness of a liquid, high in honey.",
+      "difficulty": 3
+    },
+    {
+      "term": "Short attention span",
+      "hint": "Why you can't finish this sentence without checking your phone.",
+      "difficulty": 3
+    },
+    {
+      "term": "Clothespin",
+      "hint": "A small clip that holds laundry on the line.",
+      "difficulty": 1
+    },
+    {
+      "term": "Last will",
+      "hint": "A document read aloud by a lawyer after the funeral.",
+      "difficulty": 2
+    },
+    {
+      "term": "Freudian slip",
+      "hint": "Accidentally calling your girlfriend \"Mom\".",
+      "difficulty": 3
+    },
+    {
+      "term": "Spoonerism",
+      "hint": "Saying \"belly jeans\" instead of \"jelly beans\".",
+      "difficulty": 3
+    },
+    {
+      "term": "Monkey",
+      "hint": "A tree swinger that loves bananas.",
+      "difficulty": 1
+    },
+    {
+      "term": "Palindrome",
+      "hint": "\"Racecar\" is one because it reads the same backwards.",
+      "difficulty": 3
+    },
+    {
+      "term": "Automation",
+      "hint": "Robots taking over factory jobs.",
+      "difficulty": 2
+    },
+    {
+      "term": "Geisha",
+      "hint": "A Japanese hostess with a white painted face.",
+      "difficulty": 2
+    },
+    {
+      "term": "Whirlpool",
+      "hint": "Spinning water that can pull a ship down.",
+      "difficulty": 2
+    },
+    {
+      "term": "Speed dating",
+      "hint": "Meeting twenty singles in five-minute rounds.",
+      "difficulty": 2
+    },
+    {
+      "term": "Orange",
+      "hint": "The fruit that famously rhymes with nothing.",
+      "difficulty": 1
+    },
+    {
+      "term": "Museum",
+      "hint": "Dinosaurs come alive here at night in a Ben Stiller film.",
+      "difficulty": 1
+    },
+    {
+      "term": "Brown-noser",
+      "hint": "An employee who laughs at all the boss's jokes.",
+      "difficulty": 2
+    },
+    {
+      "term": "Laws of robotics",
+      "hint": "Asimov's three rules to stop machines from harming us.",
+      "difficulty": 3
+    },
+    {
+      "term": "Carnation",
+      "hint": "The flower often pinned to a groom's jacket.",
+      "difficulty": 2
+    },
+    {
+      "term": "Puppet",
+      "hint": "A character with someone's hand inside it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Tongue twister",
+      "hint": "She sells seashells by the seashore, for example.",
+      "difficulty": 3
+    },
+    {
+      "term": "Heir",
+      "hint": "The next in line to the throne.",
+      "difficulty": 2
+    },
+    {
+      "term": "Oven",
+      "hint": "You preheat it before baking.",
+      "difficulty": 1
+    },
+    {
+      "term": "Matchstick",
+      "hint": "Strike it once and it lights up.",
+      "difficulty": 1
+    },
+    {
+      "term": "Stage fright",
+      "hint": "Freezing up in front of an audience.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pig Latin",
+      "hint": "A secret kid language that sounds like \"ello-hay\".",
+      "difficulty": 2
+    },
+    {
+      "term": "Barber",
+      "hint": "He gives you a buzz cut and small talk.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hieroglyphics",
+      "hint": "The picture writing on pyramid walls.",
+      "difficulty": 2
+    },
+    {
+      "term": "Libra",
+      "hint": "The zodiac sign represented by scales.",
+      "difficulty": 2
+    },
+    {
+      "term": "Autocorrect",
+      "hint": "The reason you texted \"ducking\" by mistake.",
+      "difficulty": 2
+    },
+    {
+      "term": "Eyewitness",
+      "hint": "The person who saw the whole crime happen.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tornado",
+      "hint": "It carried Dorothy's house to Oz.",
+      "difficulty": 1
+    },
+    {
+      "term": "Naked",
+      "hint": "Wearing nothing but your birthday suit.",
+      "difficulty": 1
+    },
+    {
+      "term": "Day trip",
+      "hint": "A short getaway with no hotel needed.",
+      "difficulty": 2
+    }
+  ]
+}

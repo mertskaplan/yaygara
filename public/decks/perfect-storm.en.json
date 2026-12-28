@@ -1,0 +1,188 @@
+{
+  "id": "perfect-storm.en",
+  "name": "Perfect storm",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Swing",
+      "hint": "A playground seat hanging on two chains.",
+      "difficulty": 1
+    },
+    {
+      "term": "Code breaking",
+      "hint": "Alan Turing's job at Bletchley Park.",
+      "difficulty": 3
+    },
+    {
+      "term": "Rabbit",
+      "hint": "It pops out of a magician's hat.",
+      "difficulty": 1
+    },
+    {
+      "term": "Soup",
+      "hint": "Campbell's put it in a can and Andy Warhol painted it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Confetti",
+      "hint": "Tiny paper bits thrown at parades.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pillow fight",
+      "hint": "Feathers fly everywhere at a sleepover.",
+      "difficulty": 1
+    },
+    {
+      "term": "Snake charmer",
+      "hint": "He plays a flute to a cobra in a basket.",
+      "difficulty": 2
+    },
+    {
+      "term": "Antique",
+      "hint": "Old furniture that experts value on TV roadshows.",
+      "difficulty": 3
+    },
+    {
+      "term": "Hammer",
+      "hint": "Hit the nail with it, not your thumb.",
+      "difficulty": 1
+    },
+    {
+      "term": "Snooze button",
+      "hint": "Five more minutes, please.",
+      "difficulty": 2
+    },
+    {
+      "term": "Yo-yo",
+      "hint": "A toy on a string that can walk the dog.",
+      "difficulty": 2
+    },
+    {
+      "term": "Button",
+      "hint": "It holds your shirt closed.",
+      "difficulty": 1
+    },
+    {
+      "term": "Rubik's cube",
+      "hint": "A colorful puzzle most people solve by peeling the stickers.",
+      "difficulty": 2
+    },
+    {
+      "term": "Werewolf",
+      "hint": "A man who gets very hairy during a full moon.",
+      "difficulty": 2
+    },
+    {
+      "term": "Safe word",
+      "hint": "What you say when things get too kinky.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hoodoo",
+      "hint": "A tall, thin rock spire found in Bryce Canyon.",
+      "difficulty": 3
+    },
+    {
+      "term": "Rumor mill",
+      "hint": "The office gossip network.",
+      "difficulty": 2
+    },
+    {
+      "term": "Jelly beans",
+      "hint": "Small colorful candies that Harry Potter fans fear in earwax flavor.",
+      "difficulty": 2
+    },
+    {
+      "term": "Eye of the hurricane",
+      "hint": "The calm spot in the middle of a violent storm.",
+      "difficulty": 3
+    },
+    {
+      "term": "Polka dots",
+      "hint": "The pattern on Minnie Mouse's dress.",
+      "difficulty": 2
+    },
+    {
+      "term": "Balloon",
+      "hint": "It floats if you fill it with helium.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ghostbusters",
+      "hint": "Who you gonna call?",
+      "difficulty": 2
+    },
+    {
+      "term": "Cain and Abel",
+      "hint": "The Bible's first murder happened between these brothers.",
+      "difficulty": 2
+    },
+    {
+      "term": "Shadow puppet",
+      "hint": "A bunny made with your hands and a flashlight.",
+      "difficulty": 3
+    },
+    {
+      "term": "Ombre",
+      "hint": "A hairstyle that fades from dark roots to light tips.",
+      "difficulty": 3
+    },
+    {
+      "term": "Diaper",
+      "hint": "What new parents change ten times a day.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bicycle kick",
+      "hint": "Hitting a football backwards while upside down in the air.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gravitational pull",
+      "hint": "The force that made Newton's apple fall.",
+      "difficulty": 3
+    },
+    {
+      "term": "Conga line",
+      "hint": "Drunk guests at a wedding holding each other's hips.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lost city of Atlantis",
+      "hint": "The legendary place that sank beneath the ocean.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mudslinging",
+      "hint": "Dirty personal attacks during an election campaign.",
+      "difficulty": 2
+    },
+    {
+      "term": "Iceberg",
+      "hint": "The Titanic met one in 1912.",
+      "difficulty": 2
+    },
+    {
+      "term": "Squirrel",
+      "hint": "It buries nuts and forgets where.",
+      "difficulty": 1
+    },
+    {
+      "term": "Jellyfish",
+      "hint": "SpongeBob loves catching these stingers.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kryptonite",
+      "hint": "The green rock that weakens Superman.",
+      "difficulty": 2
+    },
+    {
+      "term": "Haunted house",
+      "hint": "A creaky old mansion with ghosts inside.",
+      "difficulty": 1
+    }
+  ]
+}

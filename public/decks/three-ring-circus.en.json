@@ -1,0 +1,188 @@
+{
+  "id": "three-ring-circus.en",
+  "name": "Three-ring circus",
+  "language": "en",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Crocodile",
+      "hint": "Steve Irwin loved wrestling this reptile.",
+      "difficulty": 1
+    },
+    {
+      "term": "Deer in the headlights",
+      "hint": "Frozen with fear or surprise.",
+      "difficulty": 2
+    },
+    {
+      "term": "Whetstone",
+      "hint": "Chefs use this block to sharpen their blades.",
+      "difficulty": 3
+    },
+    {
+      "term": "Cotton candy",
+      "hint": "Pink sugar clouds on a stick.",
+      "difficulty": 1
+    },
+    {
+      "term": "Half-mast",
+      "hint": "The flag's position during national mourning.",
+      "difficulty": 2
+    },
+    {
+      "term": "Narc",
+      "hint": "Slang for someone who tells the police about your weed.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tablecloth",
+      "hint": "Magicians pull it without breaking the plates.",
+      "difficulty": 1
+    },
+    {
+      "term": "Wrinkled",
+      "hint": "How your shirt looks if you don't iron it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Clock tower",
+      "hint": "Big Ben is the bell inside one.",
+      "difficulty": 1
+    },
+    {
+      "term": "The Second Coming",
+      "hint": "Christians await this return of Jesus.",
+      "difficulty": 3
+    },
+    {
+      "term": "Shower cap",
+      "hint": "It keeps your hair dry while you wash.",
+      "difficulty": 1
+    },
+    {
+      "term": "Champagne socialist",
+      "hint": "A rich person who preaches equality from a mansion.",
+      "difficulty": 3
+    },
+    {
+      "term": "Timeshare",
+      "hint": "A vacation condo you own for one week a year.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bagpipes",
+      "hint": "The noisy instrument played by men in kilts.",
+      "difficulty": 1
+    },
+    {
+      "term": "Diplomatic immunity",
+      "hint": "The reason an ambassador never pays parking tickets.",
+      "difficulty": 2
+    },
+    {
+      "term": "Tightrope",
+      "hint": "An acrobat walks across it with a long pole.",
+      "difficulty": 1
+    },
+    {
+      "term": "Compost",
+      "hint": "Rotting kitchen scraps that feed the garden.",
+      "difficulty": 1
+    },
+    {
+      "term": "Angel",
+      "hint": "It sits on your right shoulder, opposite the devil.",
+      "difficulty": 1
+    },
+    {
+      "term": "Take the bait",
+      "hint": "Fall for a trick, as a fish would.",
+      "difficulty": 2
+    },
+    {
+      "term": "Silent letter",
+      "hint": "The K in \"knife\" is one.",
+      "difficulty": 2
+    },
+    {
+      "term": "Overweight",
+      "hint": "What the doctor calls you before suggesting salad.",
+      "difficulty": 1
+    },
+    {
+      "term": "Uncle",
+      "hint": "Your cousin's father.",
+      "difficulty": 1
+    },
+    {
+      "term": "Corner store",
+      "hint": "The nearest place for milk at eleven at night.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bidet",
+      "hint": "The European bathroom fixture that confuses Americans.",
+      "difficulty": 2
+    },
+    {
+      "term": "Royal seal",
+      "hint": "The King's stamp pressed into hot wax.",
+      "difficulty": 2
+    },
+    {
+      "term": "Chalk",
+      "hint": "It squeaks on the blackboard.",
+      "difficulty": 1
+    },
+    {
+      "term": "Lie detector",
+      "hint": "A machine that checks your pulse during questions.",
+      "difficulty": 2
+    },
+    {
+      "term": "Whipped",
+      "hint": "How friends tease a man who obeys his girlfriend.",
+      "difficulty": 1
+    },
+    {
+      "term": "Easy A",
+      "hint": "The class everyone takes because nobody fails.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gold digger",
+      "hint": "Kanye sang about this woman who only wants your money.",
+      "difficulty": 2
+    },
+    {
+      "term": "Underwear",
+      "hint": "Boxers or briefs?",
+      "difficulty": 1
+    },
+    {
+      "term": "Karate Kid",
+      "hint": "Wax on, wax off.",
+      "difficulty": 2
+    },
+    {
+      "term": "Seashell",
+      "hint": "Hold it to your ear to hear the ocean.",
+      "difficulty": 1
+    },
+    {
+      "term": "Rain dance",
+      "hint": "A Native American ritual to end a drought.",
+      "difficulty": 2
+    },
+    {
+      "term": "Backflip",
+      "hint": "Gymnasts do this in the air in reverse.",
+      "difficulty": 1
+    },
+    {
+      "term": "Trick knee",
+      "hint": "Grandpa says it aches whenever rain is coming.",
+      "difficulty": 3
+    }
+  ]
+}

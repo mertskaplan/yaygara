@@ -1,6 +1,6 @@
 {
     "id": "steep-descent.en",
-    "name": "Steep Descent",
+    "name": "Steep descent",
     "language": "en",
     "difficulty": "hard",
     "words": [
@@ -15,7 +15,7 @@
             "difficulty": 2
         },
         {
-            "term": "Junk Food",
+            "term": "Junk food",
             "hint": "Salty, sugary, or greasy snacks that are bad for your body",
             "difficulty": 1
         },
@@ -100,7 +100,7 @@
             "difficulty": 1
         },
         {
-            "term": "QR Code",
+            "term": "QR code",
             "hint": "The square grid of black dots you scan with your camera",
             "difficulty": 2
         },
@@ -135,7 +135,7 @@
             "difficulty": 2
         },
         {
-            "term": "Selfie Stick",
+            "term": "Selfie stick",
             "hint": "A pole used to hold your phone further away for a photo",
             "difficulty": 1
         },
@@ -155,7 +155,7 @@
             "difficulty": 2
         },
         {
-            "term": "Cloud Storage",
+            "term": "Cloud storage",
             "hint": "Saving your photos on a remote server instead of your device",
             "difficulty": 2
         },
@@ -165,7 +165,7 @@
             "difficulty": 2
         },
         {
-            "term": "Virtual Reality",
+            "term": "Virtual reality",
             "hint": "Wearing a headset that places you inside a digital world",
             "difficulty": 2
         },
@@ -175,7 +175,7 @@
             "difficulty": 2
         },
         {
-            "term": "Cancel Culture",
+            "term": "Cancel culture",
             "hint": "When the public stops supporting a celeb after a mistake",
             "difficulty": 3
         }

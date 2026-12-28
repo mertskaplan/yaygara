@@ -1,0 +1,183 @@
+{
+  "id": "yilbasi-altligi.tr",
+  "name": "Yılbaşı altlığı",
+  "language": "tr",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Seneye görüşürüz",
+      "hint": "Aralık'ın son gecesi vedalaşırken aslında birkaç saat sonrasını kastederek yapılan klasik espri.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nimet abla",
+      "hint": "Eminönü'ndeki gişesinden pek çok kişiyi zengin ettiğiyle ün salmış efsanevi piyango bayisi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kestane",
+      "hint": "Soğuk kış günlerinde sokak tezgâhlarında közde pişirilerek satılan kabuklu yemiş.",
+      "difficulty": 1
+    },
+    {
+      "term": "Tombala",
+      "hint": "Torbadan çekilen numaraların kartta işaretlendiği, yılbaşı gecelerinin aile oyunu.",
+      "difficulty": 1
+    },
+    {
+      "term": "Şampanya",
+      "hint": "Mantarı gürültüyle patlatılarak açılan, kutlama gecelerinin köpüklü içeceği.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kokina",
+      "hint": "Kırmızı meyveli yeşil dallarıyla evlere uğur ve şans getirmesi için alınan geleneksel kış bitkisi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Dansöz",
+      "hint": "Eski yılbaşı programlarının vazgeçilmezi, oryantal gösterisiyle göbek atan sanatçı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Büyük ikramiye",
+      "hint": "Yılbaşı çekilişinde en yüksek parayı kazandıran talihli numara.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hindi",
+      "hint": "Özel kutlama sofralarının başköşesinde genellikle içi doldurulup fırınlanarak sunulan iri kümes hayvanı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Geri sayım",
+      "hint": "Saat gece yarısına yaklaşırken rakamları ondan sıfıra doğru eksilterek yapılan heyecanlı bekleyiş.",
+      "difficulty": 1
+    },
+    {
+      "term": "Vals",
+      "hint": "Viyana konserleriyle özdeşleşen, üç zamanlı ritmiyle çiftlerin dönerek icra ettiği zarif salon dansı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Şerefe",
+      "hint": "Kadehler tokuşturulurken iyi dilek niyetiyle hep bir ağızdan söylenen kutlama sözü.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kartpostal",
+      "hint": "Eskiden uzaktaki sevdiklere iyi dilekler iletmek için üzerine pul yapıştırılarak gönderilen resimli tebrik kâğıdı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kar küresi",
+      "hint": "Sallandığında içindeki minyatür manzaranın üzerine beyaz taneciklerin yağdığı yuvarlak cam süs eşyası.",
+      "difficulty": 1
+    },
+    {
+      "term": "Akşamdan kalma",
+      "hint": "Gece boyu fazla alkol tükettikten sonra ertesi sabah baş ağrısı ve yorgunlukla uyanma hâli.",
+      "difficulty": 2
+    },
+    {
+      "term": "Noel Baba",
+      "hint": "Kırmızı kıyafetli, beyaz sakallı, çocuklara armağan dağıtan tombul ihtiyar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kırmızı don",
+      "hint": "Yeni yıla şans getirsin diye giyilen al renkli iç çamaşırı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Şişe çevirmece",
+      "hint": "Ortada dönen cam kabın ağzının gösterdiği kişinin bir soru ya da göreve maruz kaldığı oyun.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ren geyiği",
+      "hint": "Noel Baba'nın kızağını çektiğine inanılan, kutup ikliminde yaşayan boynuzlu hayvan.",
+      "difficulty": 1
+    },
+    {
+      "term": "Çeyrek bilet",
+      "hint": "Piyangoda tam talihin dörtte birine ortak olmanızı sağlayan kâğıt parçası.",
+      "difficulty": 2
+    },
+    {
+      "term": "Maytap",
+      "hint": "Elde tutulan, yanarken etrafa kıvılcımlar saçan ince çubuk şeklindeki fişek.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kar tanesi",
+      "hint": "Gökten süzülen, altıgen yapılı ve her biri benzersiz olan buz kristali.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kartopu",
+      "hint": "Avuçla sıkıştırılıp kış oyunlarında birbirine fırlatılan beyaz yuvarlak.",
+      "difficulty": 1
+    },
+    {
+      "term": "Çam ağacı",
+      "hint": "Yeni yılda ışıklar ve süslerle donatılan iğne yapraklı yeşil bitki.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kayak",
+      "hint": "Karla kaplı yamaçlardan ayaklara bağlı iki uzun tahta ve batonlarla inilen kış sporu.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ökse otu",
+      "hint": "Altında karşılaşan çiftlerin öpüşmesi gelenek olan, kapıya asılan beyaz meyveli yarı asalak bitki.",
+      "difficulty": 3
+    },
+    {
+      "term": "Yeni yıl kararı",
+      "hint": "Spora başlamak, sigarayı bırakmak gibi ocakta verilip genelde şubatı görmeyen niyetler.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kurdele",
+      "hint": "Armağan paketlerinin üzerine fiyonk yapılarak bağlanan parlak şerit.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kızak",
+      "hint": "Karlı yokuşlardan kaymak için kullanılan, altı ray gibi uzun parçalardan oluşan araç.",
+      "difficulty": 1
+    },
+    {
+      "term": "Sıcak şarap",
+      "hint": "Tarçın ve karanfille kaynatılan, kış pazarlarında içilen baharatlı üzüm içkisi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nar",
+      "hint": "Yeni yılda bereket getirsin diye kapı önünde kırılan, taneli kırmızı meyve.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hediye paketi",
+      "hint": "Renkli kâğıda sarılıp ağacın altına bırakılan sürpriz kutu.",
+      "difficulty": 1
+    },
+    {
+      "term": "Victoria's Secret",
+      "hint": "Kanatlı mankenlerin podyuma çıktığı ışıltılı defileleriyle ünlü iç çamaşırı markası.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kucak dansı",
+      "hint": "Striptiz kulüplerinde oturan müşterinin üzerinde yapılan baştan çıkarıcı gösteri.",
+      "difficulty": 1
+    },
+    {
+      "term": "Damsız girilmez",
+      "hint": "Yılbaşı partilerinde yalnız gelen erkeklerin mekâna alınmamasını anlatan kapı kuralı.",
+      "difficulty": 2
+    }
+  ]
+}

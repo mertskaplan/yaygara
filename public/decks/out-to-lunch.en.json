@@ -1,0 +1,188 @@
+{
+  "id": "out-to-lunch.en",
+  "name": "Out to lunch",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Tetris",
+      "hint": "Falling blocks that must form complete lines.",
+      "difficulty": 2
+    },
+    {
+      "term": "Charisma",
+      "hint": "The magnetic quality that cult leaders and movie stars share.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bald spot",
+      "hint": "The bare patch men cover with a hat.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fan",
+      "hint": "It spins on the ceiling all summer.",
+      "difficulty": 1
+    },
+    {
+      "term": "Tea bag",
+      "hint": "You dunk it in hot water, unlike Bostonians.",
+      "difficulty": 1
+    },
+    {
+      "term": "Orbit",
+      "hint": "The path a planet follows around the sun.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lost in translation",
+      "hint": "When a joke makes no sense in another language.",
+      "difficulty": 2
+    },
+    {
+      "term": "Anatomy",
+      "hint": "What Grey's hospital drama is named after.",
+      "difficulty": 3
+    },
+    {
+      "term": "Mirror",
+      "hint": "The wicked queen asks it who is the fairest.",
+      "difficulty": 1
+    },
+    {
+      "term": "Great Wall of China",
+      "hint": "People wrongly claim it can be seen from the moon.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hunchback",
+      "hint": "Quasimodo of Notre-Dame had one.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cuckoo's nest",
+      "hint": "One flew over it in a Jack Nicholson film.",
+      "difficulty": 3
+    },
+    {
+      "term": "Internet cafe",
+      "hint": "Where people paid by the hour to go online in the 90s.",
+      "difficulty": 2
+    },
+    {
+      "term": "Butterfly kiss",
+      "hint": "Fluttering your eyelashes against someone's cheek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Oligarch",
+      "hint": "A Russian billionaire with a yacht and a football club.",
+      "difficulty": 3
+    },
+    {
+      "term": "Report card",
+      "hint": "The paper kids hide from their parents twice a year.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hologram",
+      "hint": "Princess Leia asked for help through one.",
+      "difficulty": 2
+    },
+    {
+      "term": "Stock market",
+      "hint": "Bulls and bears fight here on Wall Street.",
+      "difficulty": 2
+    },
+    {
+      "term": "Thermos",
+      "hint": "A flask that keeps your coffee hot for hours.",
+      "difficulty": 1
+    },
+    {
+      "term": "Veto",
+      "hint": "The presidential power to say no.",
+      "difficulty": 2
+    },
+    {
+      "term": "Accordion",
+      "hint": "The squeezebox played by polka bands.",
+      "difficulty": 2
+    },
+    {
+      "term": "Conan the Barbarian",
+      "hint": "A muscular sword-wielding hero played by Schwarzenegger.",
+      "difficulty": 3
+    },
+    {
+      "term": "Space cadet",
+      "hint": "A daydreamer who never pays attention.",
+      "difficulty": 3
+    },
+    {
+      "term": "Teenager",
+      "hint": "A moody person who slams doors and says \"whatever\".",
+      "difficulty": 1
+    },
+    {
+      "term": "Charcoal drawing",
+      "hint": "A sketch that leaves the artist with black fingers.",
+      "difficulty": 3
+    },
+    {
+      "term": "Whoopee cushion",
+      "hint": "A prank balloon that makes your guest fart.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bed head",
+      "hint": "Messy hair you wake up with.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lobbyist",
+      "hint": "A person paid to whisper in politicians' ears.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hypnosis",
+      "hint": "You are getting very sleepy.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rat's nest",
+      "hint": "Hopelessly tangled hair or cables.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fortune cookie",
+      "hint": "A crunchy dessert with advice inside.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cliff",
+      "hint": "Wile E. Coyote keeps running off the edge of one.",
+      "difficulty": 1
+    },
+    {
+      "term": "Lottery ticket",
+      "hint": "Six numbers and a dream of quitting your job.",
+      "difficulty": 1
+    },
+    {
+      "term": "Toilet",
+      "hint": "The throne in every bathroom.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bobby pin",
+      "hint": "A small hair accessory that movie characters use to pick locks.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mandala",
+      "hint": "A circular design that monks make from sand and then destroy.",
+      "difficulty": 3
+    }
+  ]
+}

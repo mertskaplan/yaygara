@@ -2450,11 +2450,6 @@
             "difficulty": 1
         },
         {
-            "term": "Sandalet",
-            "hint": "Sıcak havalarda giyilen açık pabuç.",
-            "difficulty": 1
-        },
-        {
             "term": "Kasatura",
             "hint": "Ateşli silahın namlu ucuna takılan kesici alet.",
             "difficulty": 2
@@ -2492,11 +2487,6 @@
         {
             "term": "Origami",
             "hint": "Kağıdı katlayarak şekil verme sanatı.",
-            "difficulty": 2
-        },
-        {
-            "term": "Bumerang",
-            "hint": "Fırlatıldığında havada kavis çizerek geri gelen tahta.",
             "difficulty": 2
         },
         {
@@ -2543,11 +2533,6 @@
             "term": "Krater",
             "hint": "Gök taşı çarpmasıyla oluşan çukur.",
             "difficulty": 2
-        },
-        {
-            "term": "Karakutu",
-            "hint": "Hava taşıtlarındaki uçuş verilerini kaydeden dayanıklı cihaz.",
-            "difficulty": 1
         },
         {
             "term": "İştah",
@@ -2725,11 +2710,6 @@
             "difficulty": 1
         },
         {
-            "term": "Selfie",
-            "hint": "Bir kişinin kendi fotoğrafını çekmesiyle oluşan kare.",
-            "difficulty": 1
-        },
-        {
             "term": "Çay kaşığı",
             "hint": "Bardaktaki şekeri karıştırmaya yarayan metal alet.",
             "difficulty": 1
@@ -2827,11 +2807,6 @@
         {
             "term": "Kentsel dönüşüm",
             "hint": "Eski binaların yıkılıp yerine depreme dayanıklı yenilerinin yapılması süreci.",
-            "difficulty": 2
-        },
-        {
-            "term": "Nostalji",
-            "hint": "Geçmişe duyulan özlem ve eskinin yad edilmesi.",
             "difficulty": 2
         },
         {
@@ -3075,11 +3050,6 @@
             "difficulty": 1
         },
         {
-            "term": "Borsa",
-            "hint": "Hisselerin alınıp satıldığı finansal piyasa.",
-            "difficulty": 2
-        },
-        {
             "term": "Vira bismillah",
             "hint": "Bir işe başlarken kullanılan denizci kökenli ifade.",
             "difficulty": 2
@@ -3312,11 +3282,6 @@
         {
             "term": "İkinci perde",
             "hint": "Hikâyenin asıl çatışmasının başladığı bölüm.",
-            "difficulty": 2
-        },
-        {
-            "term": "Steteskop",
-            "hint": "Doktorların kalp ve ciğer seslerini dinlediği boyna asılan alet.",
             "difficulty": 2
         },
         {
@@ -3765,11 +3730,6 @@
             "difficulty": 1
         },
         {
-            "term": "Nostalji",
-            "hint": "Geçmişe duyulan özlem ve eski günleri yad etme durumu.",
-            "difficulty": 2
-        },
-        {
             "term": "Kırmızı ışık",
             "hint": "Trafikte araçların durması gerektiğini bildiren uyarı.",
             "difficulty": 1
@@ -4192,6 +4152,2621 @@
         {
             "term": "Bilişim",
             "hint": "Enformasyon ve haberleşme teknolojileri",
+            "difficulty": 2
+        },
+        {
+            "term": "Korna",
+            "hint": "Trafikte araçların sesli uyarı vermesini sağlayan düzenek.",
+            "difficulty": 1
+        },
+        {
+            "term": "Beyaz atlı prens",
+            "hint": "Masallarda genç kızı kurtarmaya gelen, soylu ve yakışıklı kahraman.",
+            "difficulty": 1
+        },
+        {
+            "term": "Hulahop",
+            "hint": "Genellikle plastikten yapılan, belde çevrilerek oynanan halka.",
+            "difficulty": 1
+        },
+        {
+            "term": "Müsvedde kağıt",
+            "hint": "Karalama yapmak veya not almak için kullanılan, temiz olmayan sayfa.",
+            "difficulty": 1
+        },
+        {
+            "term": "Darbuka",
+            "hint": "Orta Doğu müziğinde sıkça ritim tutulan, deriden yapılma vurmalı çalgı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ruj izi",
+            "hint": "Dudak boyasının yanakta veya gömlek yakasında bıraktığı leke.",
+            "difficulty": 1
+        },
+        {
+            "term": "Salyangoz",
+            "hint": "Sırtında sarmal bir kabuk taşıyan, yavaş hareket eden nemli canlı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sokak kedisi",
+            "hint": "Evsiz olan ve genellikle çöplerden beslenen bağımsız evcil hayvan.",
+            "difficulty": 1
+        },
+        {
+            "term": "Palyaço",
+            "hint": "Yüzünü boyayıp komik kıyafetler giyerek insanları eğlendiren şovmen.",
+            "difficulty": 1
+        },
+        {
+            "term": "Spagetti",
+            "hint": "Çatala dolanarak yenen uzun ve ince İtalyan hamur işi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kahve falı",
+            "hint": "Fincanda kalan tortunun şekillerine bakarak geleceği okuma ritüeli.",
+            "difficulty": 1
+        },
+        {
+            "term": "Balık kraker",
+            "hint": "Özellikle çocukların sevdiği, deniz canlısı şeklindeki tuzlu atıştırmalık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Görüldü atmak",
+            "hint": "Mesajlaşma uygulamalarında karşı tarafın yazdıklarını okuyup cevap vermemek.",
+            "difficulty": 1
+        },
+        {
+            "term": "Böcek",
+            "hint": "Karınca, sinek, hamamböceği gibi altı bacaklı küçük canlıların genel adı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dondurma külahı",
+            "hint": "Soğuk tatlıları içine koyup yalamak için kullanılan huni şeklindeki bisküvi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Vampir",
+            "hint": "Geceleri mezarından çıkıp insanların kanını emdiğine inanılan mitolojik varlık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Tek tekerlekli bisiklet",
+            "hint": "Genelde sirklerde akrobatların dengede durarak sürdüğü, sadece selesi ve pedalı olan araç.",
+            "difficulty": 1
+        },
+        {
+            "term": "Telve",
+            "hint": "Türk kahvesi içildikten sonra fincanın dibinde kalan koyu renkli tortu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Aspirin",
+            "hint": "Baş ağrısı ve ateşe karşı en çok bilinen yuvarlak beyaz hap.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kundura",
+            "hint": "Genellikle erkeklerin takım elbise altına giydiği klasik deri ayakkabı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Çakmaktaşı",
+            "hint": "Birbirine sürtüldüğünde kıvılcım çıkaran ve ateş yakmaya yarayan sert maden.",
+            "difficulty": 1
+        },
+        {
+            "term": "Maymunlar Cehennemi",
+            "hint": "İnsanların tutsak, primatların hakim olduğu ünlü bir distopik film serisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Birlikte duş almak",
+            "hint": "İki kişinin aynı anda yıkanma kabinini paylaşması.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mavi ekran",
+            "hint": "Windows işletim sisteminin çöktüğünü gösteren klasik hata uyarısı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kapalıçarşı",
+            "hint": "İstanbul'da bulunan, turistlerin çok ziyaret ettiği tarihi büyük alışveriş merkezi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Değnekçi",
+            "hint": "Otopark alanlarında veya sokaklarda yasadışı yollarla araçlardan ücret talep eden kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Balık istifi",
+            "hint": "Kalabalık bir mekanda veya araçta insanların çok sıkışık durması durumu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sanayi tostu",
+            "hint": "Oto tamircilerinin bulunduğu sitelerde genelde bol malzemeli yapılan doyurucu atıştırmalık.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şeytan tüyü",
+            "hint": "İnsanlara kendini kolayca sevdiren kişilerin sahip olduğuna inanılan çekicilik.",
+            "difficulty": 2
+        },
+        {
+            "term": "Format atmak",
+            "hint": "Bilgisayarın veya telefonun hafızasını tamamen silip sistemi sıfırdan kurmak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kamera arkası",
+            "hint": "Bir filmin veya dizinin çekimleri sırasındaki hazırlıkları ve hataları gösteren kurgusuz görüntüler.",
+            "difficulty": 2
+        },
+        {
+            "term": "Saman nezlesi",
+            "hint": "Bahar aylarında polenlerin neden olduğu alerjik hapşırma ve burun akıntısı durumu.",
+            "difficulty": 2
+        },
+        {
+            "term": "İllüminati",
+            "hint": "Dünyayı gizlice yönettiği ve her şeyi kontrol ettiği iddia edilen popüler komplo teorisi örgütü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Demirbaş",
+            "hint": "Bir kurumda kullanılan, kaydedilmiş ve kalıcı olan eşya veya bu özellikteki emektar kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mehir",
+            "hint": "İslami nikah sırasında erkeğin kadına vermeyi taahhüt ettiği maddi güvence.",
+            "difficulty": 3
+        },
+        {
+            "term": "Sahte orgazm",
+            "hint": "Cinsel birliktelik sırasında aslında doruğa ulaşmamışken öyleymiş gibi davranmak.",
+            "difficulty": 3
+        },
+        {
+            "term": "Sayın Bezmenler",
+            "hint": "Doksanlı yıllarda ünlü bir muhabirin Amerika'daki baskın röportajında kullandığı efsanevi hitap şekli.",
+            "difficulty": 3
+        },
+        {
+            "term": "Aşil tendonu",
+            "hint": "Topuk kemiğini baldır kaslarına bağlayan, mitolojik bir savaşçının zayıf noktasından adını alan bağ.",
+            "difficulty": 3
+        },
+        {
+            "term": "Çekyat",
+            "hint": "Oturma odalarında gündüz koltuk, gece yatak olarak kullanılan mobilya.",
+            "difficulty": 1
+        },
+        {
+            "term": "Poşet",
+            "hint": "Market alışverişlerinde ürünleri taşımak için kullanılan naylon torba.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ev terliği",
+            "hint": "Annelerin bazen sinirlenince fırlattığı, içeride giyilen ayaklık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Zılgıt",
+            "hint": "Düğünlerde kadınların diliyle çıkardığı tiz ve neşeli ses.",
+            "difficulty": 1
+        },
+        {
+            "term": "Göbek deliği",
+            "hint": "Karın bölgesinin tam ortasında bulunan küçük çukur.",
+            "difficulty": 1
+        },
+        {
+            "term": "Vapur",
+            "hint": "İki yaka arasında insan taşıyan deniz taşıtı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kına gecesi",
+            "hint": "Evlenmeden bir gün önce gelin ve arkadaşlarının eğlenip ellerini boyadığı ritüel.",
+            "difficulty": 1
+        },
+        {
+            "term": "Pazar arabası",
+            "hint": "Semt pazarlarından alınan sebze meyveyi taşımak için kullanılan tekerlekli çanta.",
+            "difficulty": 1
+        },
+        {
+            "term": "Çekirdek",
+            "hint": "Parklarda bankta otururken çıtlatılan, siyah ve çizgili tuzlu kabuklu yemiş.",
+            "difficulty": 1
+        },
+        {
+            "term": "Soba",
+            "hint": "Kışın içine odun veya kömür atılarak ısınılan metal ısıtıcı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Düdüklü tencere",
+            "hint": "Yemekleri buhar basıncıyla çok hızlı pişiren kapalı mutfak eşyası.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sıra dayağı",
+            "hint": "Okulda öğretmenin tüm öğrencileri yan yana dizip topluca cezalandırması.",
+            "difficulty": 1
+        },
+        {
+            "term": "Gece lambası",
+            "hint": "Karanlıktan korkan çocukların odasında sabaha kadar hafif ışık veren fişli alet.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kopya",
+            "hint": "Sınavlarda gizlice başka bir kağıttan veya arkadaştan bilgi aktarma eylemi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Tüp",
+            "hint": "Mutfaklarda ocakları yakmak için kullanılan, içi gaz dolu silindir tank.",
+            "difficulty": 1
+        },
+        {
+            "term": "Tavşan kanı",
+            "hint": "İyi demlenmiş sıcak içeceğin kırmızımsı rengini övmek için kullanılan benzetme.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kısır döngü",
+            "hint": "Bir sorunun çözülemeyip sürekli başa dönmesi ve tekrarlaması durumu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gıybet",
+            "hint": "Birinin arkasından, duyduğunda hoşlanmayacağı şekilde dedikodu yapmak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mahalle baskısı",
+            "hint": "Çevredeki insanların beklentileri ve eleştirileri nedeniyle kişinin hissettiği sosyal zorlama.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ekşi Sözlük",
+            "hint": "İnternet kullanıcılarının her konuda başlık açıp yazar olarak yorum yaptığı köklü yerli platform.",
+            "difficulty": 2
+        },
+        {
+            "term": "Beyaz yaka",
+            "hint": "Plazalarda masa başı işlerde çalışan, ofis personeli.",
+            "difficulty": 2
+        },
+        {
+            "term": "Zula",
+            "hint": "Yasaklı veya gizli bir şeyi saklamak için oluşturulan kimsenin bilmediği bölme.",
+            "difficulty": 2
+        },
+        {
+            "term": "Afili",
+            "hint": "Gösterişli, havalı ve dış görünüşüyle dikkat çeken şeyler için söylenen kelime.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kamyon arkası yazısı",
+            "hint": "Uzun yol şoförlerinin araçlarının arkasında yer alan özlü sözler.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ters köşe",
+            "hint": "Filmlerde veya maçlarda, izleyiciyi hiç beklemediği bir sonuçla şaşırtma durumu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Faturasız hat",
+            "hint": "Sabit bir aboneliği olmayan, içine bakiye yüklenerek kullanılan cep telefonu numarası tipi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Plasebo",
+            "hint": "İçinde etken madde bulunmayan bir ilacın, hastanın iyileşeceğine inanması sayesinde işe yaraması.",
+            "difficulty": 2
+        },
+        {
+            "term": "Amigo",
+            "hint": "Maçlarda taraftarları coşturan ve tezahüratları yöneten lider kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Cankurtaran",
+            "hint": "Plajlarda boğulma tehlikesi geçiren insanlara müdahale eden görevli.",
+            "difficulty": 2
+        },
+        {
+            "term": "Makyavelizm",
+            "hint": "Amaca ulaşmak için ahlaki kuralları hiçe sayarak her türlü yolu mübah gören düşünce akımı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Teras",
+            "hint": "Çatı katında ya da bahçede üstü açık oturma alanı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yangın musluğu",
+            "hint": "İtfaiyecilerin hortum bağladığı kaldırım kenarındaki kırmızı donanım.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yaya geçidi",
+            "hint": "Sürücülerin durup yürüyenlere yol verdiği çizgili şerit.",
+            "difficulty": 1
+        },
+        {
+            "term": "Eğri",
+            "hint": "Düz olmayan, bükük hat.",
+            "difficulty": 1
+        },
+        {
+            "term": "Şelale",
+            "hint": "Suyun yüksekten çağlayarak döküldüğü doğa harikası.",
+            "difficulty": 1
+        },
+        {
+            "term": "Köfte ekmek",
+            "hint": "Stadyum çıkışlarının klasiği olan, ızgara kokulu pratik atıştırmalık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Örümcek ağı",
+            "hint": "Sekiz bacaklı canlının avını yakalamak için kurduğu yapışkan tuzak.",
+            "difficulty": 1
+        },
+        {
+            "term": "Epilasyon",
+            "hint": "İstenmeyen tüylerden kalıcı olarak kurtulma işlemi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Binbaşı",
+            "hint": "Orduda tabur komutanlığı yapan subay rütbesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kuduz",
+            "hint": "Isırıkla bulaşan, köpeklerle anılan ölümcül hastalık.",
+            "difficulty": 2
+        },
+        {
+            "term": "Fabl",
+            "hint": "Hayvanların konuşturulduğu ders verici kısa öykü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Rüya tabiri",
+            "hint": "Uykuda görülenlerin anlamlarını yorumlama işi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Möbleli",
+            "hint": "Eşyalarıyla birlikte kiralanan daireler için kullanılan sıfat.",
+            "difficulty": 3
+        },
+        {
+            "term": "Danalar girmiş bostana",
+            "hint": "Dandini dandini dastana diye başlayan ninninin devamı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Pabucu dama atılmak",
+            "hint": "Gözden düşüp değerini yitirmeyi anlatan deyim.",
+            "difficulty": 3
+        },
+        {
+            "term": "Jübile",
+            "hint": "Sporcunun kariyerini özel bir törenle noktalaması.",
+            "difficulty": 3
+        },
+        {
+            "term": "Nihale",
+            "hint": "Sıcak tencerenin altına konan koruyucu altlık.",
+            "difficulty": 3
+        },
+        {
+            "term": "Tapaj hatası",
+            "hint": "Klavyede aceleyle yanlış tuşa basılmasından doğan yazım kusuru.",
+            "difficulty": 3
+        },
+        {
+            "term": "Gamze",
+            "hint": "Gülünce yanakta beliren çukur.",
+            "difficulty": 1
+        },
+        {
+            "term": "Vinç",
+            "hint": "Ağır yükleri kaldıran dev inşaat makinesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Testere",
+            "hint": "Tahtayı dişli ağzıyla kesen alet.",
+            "difficulty": 1
+        },
+        {
+            "term": "Paspas",
+            "hint": "Yerleri ıslak silmeye yarayan saplı temizlik gereci.",
+            "difficulty": 1
+        },
+        {
+            "term": "Posta kutusu",
+            "hint": "Apartman girişinde mektupların bırakıldığı bölme.",
+            "difficulty": 1
+        },
+        {
+            "term": "Paten",
+            "hint": "Ayağa giyilen tekerlekli hızlı gezinme aracı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Uyurgezer",
+            "hint": "Geceleri farkında olmadan kalkıp dolaşan kimse.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kalemtıraş",
+            "hint": "Kurşun uçları sivriltmeye yarayan minik alet.",
+            "difficulty": 1
+        },
+        {
+            "term": "Uyku tulumu",
+            "hint": "Kampta içine girilerek gecelenen fermuarlı örtü.",
+            "difficulty": 1
+        },
+        {
+            "term": "Astral seyahat",
+            "hint": "Ruhun bedenden ayrılıp gezindiği iddia edilen deneyim.",
+            "difficulty": 2
+        },
+        {
+            "term": "Midye dolma",
+            "hint": "İçi baharatlı pirinçle sunulan limonlu deniz kabuklusu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Salep",
+            "hint": "Kışın üzerine tarçın serpilen sıcak sütlü içecek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Naklen yayın",
+            "hint": "Bir olayın gerçekleştiği anda ekrana aktarılması.",
+            "difficulty": 2
+        },
+        {
+            "term": "Cibinlik",
+            "hint": "Sivrisineklerden korunmak için yatağın üstüne kurulan tül.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mesai",
+            "hint": "İşyerinde geçirilen çalışma saatleri.",
+            "difficulty": 2
+        },
+        {
+            "term": "Langırt",
+            "hint": "Kollarla oynanan masa üstü top oyunu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Işın kılıcı",
+            "hint": "Bilim kurgu filmlerinin parlayan efsanevi silahı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Disket",
+            "hint": "Bilgisayarların eski kare veri saklama aracı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ekose",
+            "hint": "Kareli kumaş deseni.",
+            "difficulty": 2
+        },
+        {
+            "term": "Açık artırma",
+            "hint": "En yüksek teklifi verenin ürünü aldığı satış yöntemi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Noter",
+            "hint": "Resmi belgeleri onaylayan hukuk görevlisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sümerler",
+            "hint": "Yazıyı bulan ilk uygarlık.",
+            "difficulty": 2
+        },
+        {
+            "term": "Anagram",
+            "hint": "Harflerin yeri değiştirilerek elde edilen yeni kelime.",
+            "difficulty": 3
+        },
+        {
+            "term": "Kuaför",
+            "hint": "Saç kesimi ve bakımı yapılan salon.",
+            "difficulty": 1
+        },
+        {
+            "term": "Paydaş",
+            "hint": "Bir işte ortak çıkarı bulunan taraf.",
+            "difficulty": 2
+        },
+        {
+            "term": "Eli yüzü düzgün",
+            "hint": "Görünüşü fena olmayan kimseler için kullanılan deyim.",
+            "difficulty": 2
+        },
+        {
+            "term": "Allah vergisi",
+            "hint": "Doğuştan gelen yetenekler için söylenen ifade.",
+            "difficulty": 2
+        },
+        {
+            "term": "Taşıyıcı anne",
+            "hint": "Başkası adına bebeği dokuz ay karnında büyüten kadın.",
+            "difficulty": 2
+        },
+        {
+            "term": "Elips",
+            "hint": "Basık daireyi andıran oval geometrik şekil.",
+            "difficulty": 2
+        },
+        {
+            "term": "Eloğlu",
+            "hint": "Yabancı, dışarıdan kimseler için kullanılan halk deyişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Esans",
+            "hint": "Parfümün yoğun kokulu özü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Abiye",
+            "hint": "Davetlerde giyilen şık gece kıyafeti.",
+            "difficulty": 2
+        },
+        {
+            "term": "Emlak vergisi",
+            "hint": "Ev ve arsa sahiplerinin belediyeye ödediği yıllık bedel.",
+            "difficulty": 2
+        },
+        {
+            "term": "Altın gol",
+            "hint": "Uzatmalarda atılan ve maçı anında bitiren eski futbol kuralı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Bacak omuza",
+            "hint": "Cinsel ilişki sırasında kadının ayaklarının yukarı doğru kaldırıldığı pozisyon.",
+            "difficulty": 3
+        },
+        {
+            "term": "Jülyen",
+            "hint": "Sebzeleri ince uzun çubuklar halinde doğrama tekniği.",
+            "difficulty": 3
+        },
+        {
+            "term": "Oltu taşı",
+            "hint": "Erzurum yöresinden çıkarılan, tespih yapımında kullanılan siyah süs madeni.",
+            "difficulty": 3
+        },
+        {
+            "term": "Merdiven",
+            "hint": "Katlar arasında basamaklarla inip çıkılan yapı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Halı",
+            "hint": "Zemine serilen desenli yaygı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Papağan",
+            "hint": "Konuşmayı taklit edebilen renkli kuş.",
+            "difficulty": 1
+        },
+        {
+            "term": "Çilek",
+            "hint": "Üzeri çekirdekli kırmızı bahçe meyvesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Brokoli",
+            "hint": "Minik ağaca benzeyen yeşil sebze.",
+            "difficulty": 1
+        },
+        {
+            "term": "Hemşire",
+            "hint": "Hastanede iğne yapıp hastayla ilgilenen sağlıkçı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Boks",
+            "hint": "Eldivenle yapılan yumruk sporu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Rüya",
+            "hint": "Uykuda görülen hayali olaylar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Güneş kremi",
+            "hint": "Cildi yanıklardan koruyan losyon.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ampul",
+            "hint": "Vidalanarak takılan aydınlatma elemanı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Fermuar",
+            "hint": "Ceketleri açıp kapamaya yarayan dişli mekanizma.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kulak misafiri",
+            "hint": "Başkalarının konuşmasını istemeden duyma.",
+            "difficulty": 2
+        },
+        {
+            "term": "Keloğlan",
+            "hint": "Masalların saçsız kurnaz kahramanı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Nuh'un gemisi",
+            "hint": "Tufandan canlıları çifter çifter kurtaran efsanevi taşıt.",
+            "difficulty": 2
+        },
+        {
+            "term": "Spam",
+            "hint": "İstenmeyen toplu elektronik iletiler.",
+            "difficulty": 2
+        },
+        {
+            "term": "Opera",
+            "hint": "Şan ağırlıklı sahnelenen klasik müzik eseri.",
+            "difficulty": 2
+        },
+        {
+            "term": "Pamukkale",
+            "hint": "Beyaz travertenleriyle ünlü Denizli harikası.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kapadokya",
+            "hint": "Balonlarıyla ünlü peribacaları diyarı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ekvator",
+            "hint": "Dünyayı ikiye bölen hayali çizgi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kutup Yıldızı",
+            "hint": "Yön bulmada kullanılan sabit gök cismi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Aşı",
+            "hint": "Hastalıklardan korunmak için yapılan iğne.",
+            "difficulty": 2
+        },
+        {
+            "term": "Röntgen",
+            "hint": "Kemikleri görüntüleyen tıbbi ışın.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kefil",
+            "hint": "Borç ödenmezse sorumluluğu üstlenen kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Jet lag",
+            "hint": "Uzun uçuşlarda saat farkından kaynaklanan yorgunluk.",
+            "difficulty": 3
+        },
+        {
+            "term": "Alibi",
+            "hint": "Şüphelinin olay anında başka yerde olduğunu gösteren kanıt.",
+            "difficulty": 3
+        },
+        {
+            "term": "Jüri",
+            "hint": "Yarışmalarda puan veren değerlendirme kurulu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Diplomat",
+            "hint": "Ülkesini yurt dışında temsil eden görevli.",
+            "difficulty": 2
+        },
+        {
+            "term": "Muhtar",
+            "hint": "Mahallenin seçimle gelen yöneticisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kredi notu",
+            "hint": "Bankaların borç verirken baktığı güvenilirlik puanı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Silüet",
+            "hint": "Bir şeyin yalnızca dış hatlarıyla beliren karaltısı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Cosplay",
+            "hint": "Sevilen karakterlerin kostümlerine bürünme hobisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Smaç",
+            "hint": "Filenin üstünden sertçe yere çakılan vuruş.",
+            "difficulty": 2
+        },
+        {
+            "term": "Katarsis",
+            "hint": "Sanat yoluyla duygusal arınma yaşama.",
+            "difficulty": 3
+        },
+        {
+            "term": "Şark kurnazı",
+            "hint": "Kısa yoldan çıkar sağlamaya çalışan uyanık.",
+            "difficulty": 3
+        },
+        {
+            "term": "Seyit Onbaşı",
+            "hint": "Çanakkale'de dev top mermisini sırtladığı anlatılan kahraman asker.",
+            "difficulty": 2
+        },
+        {
+            "term": "20'lik diş",
+            "hint": "Ağzın en arkasında geç çıkan, çoğu zaman çektirilen azı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dudak",
+            "hint": "Ruj sürülen, öpüşürken kullanılan organ.",
+            "difficulty": 1
+        },
+        {
+            "term": "Gardiyan",
+            "hint": "Cezaevinde mahkumların başında bekleyen görevli.",
+            "difficulty": 1
+        },
+        {
+            "term": "Fotojenik",
+            "hint": "Kamera karşısında hep güzel çıkan kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sidik yarışı",
+            "hint": "Boş yere üstünlük kurma çekişmesini anlatan kaba deyim.",
+            "difficulty": 2
+        },
+        {
+            "term": "Organik domates",
+            "hint": "Pazarda hormonsuz diye iki katı fiyata satılan kırmızı sebze.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kadınbudu köfte",
+            "hint": "İçine pirinç katılıp yumurtaya bulanarak kızartılan, adını hanımların bacağından alan yemek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ara gazı",
+            "hint": "Motoru boşta bağırtmak ya da birini kışkırtmak için verilen şey.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tosun Paşa",
+            "hint": "Kemal Sunal'ın Yeşil Vadi için sahte devlet adamı kılığına girdiği film.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dost kazığı",
+            "hint": "En güvendiğin arkadaşından yediğin büyük darbe.",
+            "difficulty": 2
+        },
+        {
+            "term": "Orman kanunu",
+            "hint": "Güçlünün zayıfı ezdiği, kuralsız düzen.",
+            "difficulty": 2
+        },
+        {
+            "term": "Morfin",
+            "hint": "Şiddetli ağrıyı kesmek için verilen, afyondan elde edilen ilaç.",
+            "difficulty": 2
+        },
+        {
+            "term": "Lohusa şerbeti",
+            "hint": "Yeni doğum yapan anneyi ziyarete gelenlere ikram edilen kırmızı, baharatlı içecek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Yaprak sarması",
+            "hint": "Asmadan toplanıp içine pirinç konan, parmak gibi ince zeytinyağlı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Domuz bağı",
+            "hint": "El ve ayakları arkadan boyna kilitleyen, kurbanı kendi kendine boğduran düğüm.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şapel",
+            "hint": "Küçük kilise ya da bir binanın içindeki Hristiyan ibadet odası.",
+            "difficulty": 3
+        },
+        {
+            "term": "Mavi önlük",
+            "hint": "Eskiden ilkokul çocuklarının beyaz yakayla giydiği üniforma.",
+            "difficulty": 1
+        },
+        {
+            "term": "Emzik",
+            "hint": "Ağlayan bebeği susturmak için ağzına verilen şey.",
+            "difficulty": 1
+        },
+        {
+            "term": "Burhan Altıntop",
+            "hint": "Avrupa Yakası dizisinde Engin Günaydın'ın oynadığı, kendine hayran tip.",
+            "difficulty": 2
+        },
+        {
+            "term": "Fihrist",
+            "hint": "Eskiden telefon numaralarının alfabetik yazıldığı defter.",
+            "difficulty": 3
+        },
+        {
+            "term": "Gazete",
+            "hint": "Her sabah bayiden alınan, haberlerin basıldığı sayfalar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kelle koltukta",
+            "hint": "Ölümü göze alarak tehlikenin içinde yaşamak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Meyhane",
+            "hint": "Rakı içilip meze yenen, masasında dertleşilen mekan.",
+            "difficulty": 1
+        },
+        {
+            "term": "Baston",
+            "hint": "Yaşlıların yürürken dayandığı değnek.",
+            "difficulty": 1
+        },
+        {
+            "term": "Zar",
+            "hint": "Tavlada atılan, altı yüzü noktalı küçük küp.",
+            "difficulty": 1
+        },
+        {
+            "term": "Mendil",
+            "hint": "Halay başının salladığı, burun silmeye de yarayan bez.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kaza kırım raporu",
+            "hint": "Düşen uçağın ya da hasarlı aracın başına gelenleri anlatan resmi inceleme belgesi.",
+            "difficulty": 3
+        },
+        {
+            "term": "Beşik kertmesi",
+            "hint": "Daha bebekken aileleri tarafından nişanlanmış sayılan çift.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gün dönümü",
+            "hint": "Yılın en uzun ya da en kısa gecesinin yaşandığı tarih.",
+            "difficulty": 2
+        },
+        {
+            "term": "Evde kalmış",
+            "hint": "Yaşı ilerlediği halde koca bulamamış kişiye mahallelinin yakıştırdığı laf.",
+            "difficulty": 1
+        },
+        {
+            "term": "Pala bıyık",
+            "hint": "Erkeğin burnunun altında iki yana uzayan gür ve kalın kıllar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Öküzgözü",
+            "hint": "Elazığ yöresinin iri taneli siyah üzümü ve ondan yapılan kırmızı şarap.",
+            "difficulty": 3
+        },
+        {
+            "term": "Selektör",
+            "hint": "Sürücünün uzun farları yakıp söndürerek yol istemesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gıdı",
+            "hint": "Çenenin altında sarkan, fotoğraflarda saklanan yağlı bölge.",
+            "difficulty": 1
+        },
+        {
+            "term": "Düet",
+            "hint": "İki şarkıcının aynı parçayı birlikte söylemesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Bisiklet yaka",
+            "hint": "Boynu saran, yuvarlak kesimli düz tişört modeli.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tığ gibi",
+            "hint": "İnce yapılı ama çevik ve dinç kişileri anlatan benzetme.",
+            "difficulty": 3
+        },
+        {
+            "term": "Ponpon kız",
+            "hint": "Maç aralarında tribünü coşturan, püsküllü gösteri ekibinin üyesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Saadet zinciri",
+            "hint": "Yeni üye buldukça kazandıran, sonunda çöken dolandırıcılık sistemi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kepek",
+            "hint": "Siyah kazakta hemen belli olan, saç derisinden dökülen beyaz pullar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Minik Serçe",
+            "hint": "Sezen Aksu'ya hayranlarının taktığı, kuş adından gelen lakap.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sünnetçi",
+            "hint": "Erkek çocukların korkulu rüyası olan, işini \"Oldu da bitti maşallah\" diye bitiren kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dadaş",
+            "hint": "Erzurumlu yiğit erkeklere verilen ad.",
+            "difficulty": 2
+        },
+        {
+            "term": "Zürafa",
+            "hint": "Karada yaşayan uzun boynu ile bilinen çift toynaklı memeli hayvan.",
+            "difficulty": 3
+        },
+        {
+            "term": "Seksek",
+            "hint": "Yere çizilen karelerde tek ayakla zıplanan sokak oyunu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Düşman",
+            "hint": "Savaşta karşı cephede duran, dostun zıttı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Külotlu çorap",
+            "hint": "Kadınların eteğin altına giydiği, hemen kaçan ince bacak giysisi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Laiklik",
+            "hint": "Din ile devlet işlerinin birbirinden ayrılması ilkesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gökçeada",
+            "hint": "Eskiden İmroz denen, Türkiye'nin Ege'de suyla çevrili en büyük toprağı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Fayton",
+            "hint": "Eskiden Büyükada'da turist gezdiren atlı araba.",
+            "difficulty": 1
+        },
+        {
+            "term": "Bozuk para",
+            "hint": "Cepte şıngırdayan, minibüs şoförünün hep istediği küçük metal tutar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Robot resim",
+            "hint": "Tanık ifadesine göre polisin çizdirdiği şüpheli yüzü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Meşale",
+            "hint": "Olimpiyatta koşarak taşınan, ucu alevli sopa.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sinek avlamak",
+            "hint": "Dükkanına müşteri gelmeyen esnafın boş boş oturması.",
+            "difficulty": 1
+        },
+        {
+            "term": "Vazo",
+            "hint": "İçine su konup çiçek yerleştirilen süs kabı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Medyum",
+            "hint": "Ruhlarla konuştuğunu ve geleceği gördüğünü iddia eden kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Bandaj",
+            "hint": "Burkulan bileğe ya da yaraya sarılan şerit.",
+            "difficulty": 1
+        },
+        {
+            "term": "Soğan ekmek",
+            "hint": "Aşkı uğruna fakirliğe razı olanın yemeye hazır olduğu öğün.",
+            "difficulty": 1
+        },
+        {
+            "term": "Şıllık tatlısı",
+            "hint": "Urfa'nın cevizli ve şerbetli, krep benzeri, adı hakaret gibi duran lezzeti.",
+            "difficulty": 3
+        },
+        {
+            "term": "Mehter Marşı",
+            "hint": "\"Ceddin deden\" diye başlayan, Osmanlı askeri bandosunun çaldığı ezgi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dolgun ücret",
+            "hint": "İş ilanlarında vaat edilen, nedense rakamı yazılmayan yüksek maaş.",
+            "difficulty": 2
+        },
+        {
+            "term": "Yumurta topuk",
+            "hint": "Kabadayıların arkasına basarak giydiği, ökçesi oval erkek ayakkabısı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tüyü bitmemiş yetim",
+            "hint": "Siyasetçilerin hakkını yedirmemeye söz verdiği kimsesiz bebek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dış güçler",
+            "hint": "Ülkede ters giden her şeyin faturasının kesildiği yabancı odaklar.",
+            "difficulty": 2
+        },
+        {
+            "term": "Uyku ilacı",
+            "hint": "Gece gözünü kırpamayanlara doktorun yazdığı hap.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yutan eleman",
+            "hint": "Çarpma işleminde sonucu hep sıfır yapan sayı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Evlatlık",
+            "hint": "Biyolojik ailesi dışında bir ailenin yasal olarak büyüttüğü çocuk.",
+            "difficulty": 1
+        },
+        {
+            "term": "Pervane olmak",
+            "hint": "Birinin etrafında dönüp her isteğini yerine getirmek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tüy dikmek",
+            "hint": "Kötü giden bir işi büsbütün berbat eden son hareketi yapmak.",
+            "difficulty": 3
+        },
+        {
+            "term": "Bulaşık süngeri",
+            "hint": "Tabak çanak yıkarken kullanılan, bir yüzü yeşil ve sert temizlik malzemesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Karga tulumba",
+            "hint": "Birini kollarından ve bacaklarından tutup zorla taşımak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Çift kaşarlı",
+            "hint": "Tostunun içi bol peynirli olsun isteyenin siparişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Terlik fırlatmak",
+            "hint": "Kızan annenin uzak mesafeden, şaşmaz isabetle yaptığı hamle.",
+            "difficulty": 1
+        },
+        {
+            "term": "Gebelik testi",
+            "hint": "İki çizgi çıkınca hayat değiştiren eczane ürünü.",
+            "difficulty": 1
+        },
+        {
+            "term": "Boynu bükük",
+            "hint": "Kimsesiz, çaresiz ve üzgün duran kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Küçük Prens",
+            "hint": "Gezegenleri dolaşan, gülüne aşık sarışın çocuk kahraman.",
+            "difficulty": 1
+        },
+        {
+            "term": "Oyuncak",
+            "hint": "Çocukların odasını dolduran bebek, araba, lego gibi eşyalar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Can suyu",
+            "hint": "Fidan dikilir dikilmez verilen ilk sıvı, mecazen zordakine maddi destek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kafadan kontak",
+            "hint": "Aklından zoru olan, tahtası eksik kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gecelik",
+            "hint": "Kadınların yatarken giydiği ince, uzun kıyafet.",
+            "difficulty": 1
+        },
+        {
+            "term": "Polisiye",
+            "hint": "Cinayetlerin çözüldüğü, katilin sonda bulunduğu roman türü.",
+            "difficulty": 2
+        },
+        {
+            "term": "İnek Şaban",
+            "hint": "Hababam Sınıfı'nda Kemal Sunal'ın oynadığı saf öğrenci.",
+            "difficulty": 1
+        },
+        {
+            "term": "Üvey baba",
+            "hint": "Annenin ikinci eşi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Gazman",
+            "hint": "Reyting Hamdi'de kuru fasulyeden güç alan Süpermen parodisi.",
+            "difficulty": 3
+        },
+        {
+            "term": "Kedi merdiveni",
+            "hint": "Renkli kağıtlar katlanarak yapılan, sınıfları süsleyen zikzak şerit.",
+            "difficulty": 2
+        },
+        {
+            "term": "Nur topu",
+            "hint": "Yeni doğan sağlıklı ve güzel bebekler için kullanılan benzetme.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gofret",
+            "hint": "Kat kat ince, kremalı, çıtır bakkal atıştırmalığı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Otobüs",
+            "hint": "Durakta beklenen, kart basıp arkaya doğru ilerlenen toplu taşıma aracı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Bangır bangır",
+            "hint": "Müziğin camları titretecek kadar yüksek sesle çalması.",
+            "difficulty": 1
+        },
+        {
+            "term": "Muhabbet kuşu",
+            "hint": "Kafeste beslenen, konuşmayı öğrenebilen minik evcil hayvan.",
+            "difficulty": 1
+        },
+        {
+            "term": "Limon tuzu",
+            "hint": "Çaydanlığın kirecini sökmekte de kullanılan ekşi kristal.",
+            "difficulty": 1
+        },
+        {
+            "term": "Önerge",
+            "hint": "Milletvekillerinin görüşülsün diye Meclis başkanlığına sunduğu yazılı teklif.",
+            "difficulty": 3
+        },
+        {
+            "term": "Kaymakam",
+            "hint": "İlçenin en yüksek mülki amiri.",
+            "difficulty": 2
+        },
+        {
+            "term": "Milattan önce",
+            "hint": "İsa'nın doğumundan evvelki tarihler için kullanılan ifade.",
+            "difficulty": 2
+        },
+        {
+            "term": "Evcimen",
+            "hint": "Dışarı çıkmak yerine yuvasında vakit geçirmeyi seven kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Bacanak",
+            "hint": "Karısı, senin karınla kardeş olan adam.",
+            "difficulty": 1
+        },
+        {
+            "term": "Madeni para",
+            "hint": "Yazı tura atarken kullanılan şey.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yevmiye",
+            "hint": "Çalışana her günün sonunda ödenen ücret.",
+            "difficulty": 2
+        },
+        {
+            "term": "Palaska",
+            "hint": "Askerin beline taktığı geniş ve kalın kemer.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dilber dudağı",
+            "hint": "Güzel bir kadının ağzına benzetilen, şerbetli hamur işi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Zeki Müren de bizi görecek mi?",
+            "hint": "Vizontele'de televizyonla ilk kez tanışan kasabalının sorduğu unutulmaz soru.",
+            "difficulty": 3
+        },
+        {
+            "term": "Göğüs kafesi",
+            "hint": "Kaburgalardan oluşan, kalbi ve akciğerleri koruyan yapı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Tuvalet terliği",
+            "hint": "Banyo kapısında duran, salona onunla girilirse kıyamet kopan plastik ayaklık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sıradan çinko karbon pil",
+            "hint": "Duracell reklamlarında pembe tavşanın rakiplerini yolda bırakan ucuz enerji kaynağı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Barut",
+            "hint": "Mermi ve havai fişeklerin içinde patlayan siyah toz.",
+            "difficulty": 1
+        },
+        {
+            "term": "Fes",
+            "hint": "Şapka Devrimi'yle yasaklanan, püsküllü kırmızı başlık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Cinsel ilişki",
+            "hint": "İki kişinin yatakta yaşadığı en mahrem yakınlaşma.",
+            "difficulty": 1
+        },
+        {
+            "term": "Şarap fıçısı",
+            "hint": "Mahzende üzüm içkisinin yıllandığı büyük meşe kap.",
+            "difficulty": 1
+        },
+        {
+            "term": "Süngü",
+            "hint": "Tüfeğin ucuna takılan sivri bıçak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Beyin cerrahı",
+            "hint": "Kafatasını açıp ameliyat yapan doktor.",
+            "difficulty": 1
+        },
+        {
+            "term": "Göz kararı",
+            "hint": "Annelerin yemek tarifi verirken kullandığı, gramı belli olmayan ölçü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Peştemal",
+            "hint": "Hamamda bele sarılan ince dokuma.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kefenin cebi yok",
+            "hint": "Ölürken malını yanında götüremeyeceğini hatırlatan söz.",
+            "difficulty": 2
+        },
+        {
+            "term": "Takoz",
+            "hint": "Yokuşta park eden kamyonun tekerleğine konan tahta parça.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sınav gözetmeni",
+            "hint": "Kopya çekilmesin diye sıraların arasında dolaşan görevli.",
+            "difficulty": 1
+        },
+        {
+            "term": "Aldatmak",
+            "hint": "Eşini başka biriyle gizlice görüşerek kandırmak.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dibek",
+            "hint": "İçinde tokmakla kahve ya da buğday dövülen, taştan ya da ağaçtan oyma büyük kap.",
+            "difficulty": 3
+        },
+        {
+            "term": "Minare",
+            "hint": "Müezzinin şerefesinden ezan okuduğu ince, uzun kule.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yeniçeri",
+            "hint": "Osmanlı'da devşirmelerden seçilen, isyan ederken kazan kaldıran asker.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dernek",
+            "hint": "Ortak bir amaç için kurulan, üyelerinden aidat toplayan sivil kuruluş.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sabit telefon",
+            "hint": "Eve kabloyla bağlı, çalınca artık kimsenin açmadığı ahizeli cihaz.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kuyruk sokumu",
+            "hint": "Omurganın en altında, üstüne düşünce insanı oturtmayan kemik.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kara kuşak",
+            "hint": "Karate ve judoda ustalığı gösteren bel bağı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Leblebi tozu",
+            "hint": "Yerken konuşunca boğaza kaçan, kavrulmuş nohuttan yapılan eski bakkal şekerlemesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Bayrağı yarıya indirmek",
+            "hint": "Ulusal yas ilan edildiğinde gönderde yapılan işlem.",
+            "difficulty": 2
+        },
+        {
+            "term": "Melek",
+            "hint": "Kanatlı ve haleli tasvir edilen, iyiliğin simgesi göksel varlık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Taharet musluğu",
+            "hint": "Türk klozetlerinin içinde bulunan, turistleri şaşırtan minik su fıskiyesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Yağmur duası",
+            "hint": "Kuraklıkta köylülerin toplanıp gökten su dilemesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Mehdi",
+            "hint": "Kıyamete yakın gelip dünyayı adaletle dolduracağına inanılan kurtarıcı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Ünlü düşmesi",
+            "hint": "\"Burun\" kelimesinin \"burnu\" olmasındaki ses olayı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şaha kalkmak",
+            "hint": "Atın arka ayakları üzerinde dikilmesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ayran gönüllü",
+            "hint": "Her gördüğüne aşık olan ama hevesi çabuk geçen kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Timsah",
+            "hint": "Nil'de pusuya yatan, güçlü çeneli, derisinden çanta yapılan sürüngen.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yalan makinesi",
+            "hint": "Sorguda nabız ve terlemeye bakıp doğru söylenip söylenmediğini ölçen cihaz.",
+            "difficulty": 1
+        },
+        {
+            "term": "Don lastiği",
+            "hint": "Külotun belden düşmesini engelleyen esnek şerit.",
+            "difficulty": 1
+        },
+        {
+            "term": "Gübre",
+            "hint": "Ürün bol olsun diye toprağa atılan, çoğu zaman kötü kokan madde.",
+            "difficulty": 1
+        },
+        {
+            "term": "Buruşuk",
+            "hint": "Ütü görmemiş gömleğin hali.",
+            "difficulty": 1
+        },
+        {
+            "term": "Hamam anası",
+            "hint": "Göbek taşında natırların başında duran, iri yarı kadınlara da benzetme olan kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mazhar Osman",
+            "hint": "Bakırköy'deki akıl hastanesini kuran ünlü ruh hekimi.",
+            "difficulty": 3
+        },
+        {
+            "term": "Paragöz",
+            "hint": "Her işte önce kazancını düşünen, maddiyata düşkün kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Gemici düğümü",
+            "hint": "Denizcilerin halatla attığı, sağlam ama kolay çözülen bağ.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kuru soğan edebiyatı",
+            "hint": "Fakirlik ve geçim sıkıntısı üzerinden yapılan siyaseti küçümseyen söz.",
+            "difficulty": 3
+        },
+        {
+            "term": "Bakkal",
+            "hint": "Mahallede veresiye defteri tutan, ekmek ve süt alınan küçük dükkan.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sazan gibi atlamak",
+            "hint": "Her şakaya ve tuzağa düşünmeden hemen kanmak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Devre mülk",
+            "hint": "Yılın yalnızca belirli haftalarında kullanılabilen ortak tatil evi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Narkotik",
+            "hint": "Polisin uyuşturucuyla mücadele eden birimi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Romatizmaları azmak",
+            "hint": "Havalar nemlenince yaşlıların eklemlerinin sızlamaya başlaması.",
+            "difficulty": 2
+        },
+        {
+            "term": "Saat kulesi",
+            "hint": "İzmir Konak Meydanı'nın simgesi olan, zamanı gösteren yapı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Obez",
+            "hint": "Aşırı kilosu sağlığını tehdit eden kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Mühür",
+            "hint": "Osmanlı'da padişahın sadrazama verdiği, imza yerine basılan damga.",
+            "difficulty": 2
+        },
+        {
+            "term": "Enişte",
+            "hint": "Ablanın ya da halanın kocası.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kılıbık",
+            "hint": "Karısının sözünden çıkamayan koca.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sofra bezi",
+            "hint": "Yerde yemek yerken kırıntılar halıya dökülmesin diye serilen örtü.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dokunulmazlık",
+            "hint": "Milletvekillerinin yargılanmasını engelleyen ayrıcalık.",
+            "difficulty": 2
+        },
+        {
+            "term": "Far görmüş tavşan",
+            "hint": "Şaşkınlıktan donup kalan kişiyi, gece yoldaki hayvana benzeten söz.",
+            "difficulty": 1
+        },
+        {
+            "term": "Perde arkası",
+            "hint": "Bir olayın herkesten saklanan, gizli yönü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Zurna",
+            "hint": "Davulun yanında çalınan, sesi tiz nefesli halk çalgısı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Seçmeli ders",
+            "hint": "Öğrencinin zorunlu olanlar dışında kendi isteğiyle aldığı, genelde kolay geçilen konu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Galoş",
+            "hint": "Hastanede ayakkabının üstüne geçirilen mavi naylon.",
+            "difficulty": 1
+        },
+        {
+            "term": "Biley",
+            "hint": "Bıçak ve orağın körelen ağzını keskinleştirmeye yarayan taş.",
+            "difficulty": 3
+        },
+        {
+            "term": "Salto atmak",
+            "hint": "Havada ters dönüp yeniden ayakların üzerine düşmek.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dirsek çürütmek",
+            "hint": "Uzun yıllar masa başında okuyup eğitim için emek vermek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tebeşir",
+            "hint": "Kara tahtaya yazı yazarken elleri beyaza bulayan çubuk.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kuş sütü",
+            "hint": "Her şeyin bulunduğu zengin bir sofrada eksik olan tek şey.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tyler Durden",
+            "hint": "Dövüş Kulübü'nde Brad Pitt'in oynadığı sabun satıcısı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Gelinbaşı",
+            "hint": "Düğün günü kuaförde saatler süren, spreyle taş gibi olan topuz.",
+            "difficulty": 2
+        },
+        {
+            "term": "Karabaş",
+            "hint": "Köpeklere sık verilen bir ad, aynı zamanda mor çiçekli şifalı bir ot.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sorti",
+            "hint": "Savaş uçağının bir görev için yaptığı her bir uçuş.",
+            "difficulty": 3
+        },
+        {
+            "term": "Gaga",
+            "hint": "Kuşların ağız yerine kullandığı sert çıkıntı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Üç korner bir penaltı",
+            "hint": "Mahalle maçlarında köşe vuruşlarını biriktirene atış hakkı veren kural.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tellak",
+            "hint": "Hamamda erkekleri göbek taşına yatırıp keseleyen kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Bulutsuzluk Özlemi",
+            "hint": "\"Sözlerimi Geri Alamam\" şarkısıyla tanınan rock grubu.",
+            "difficulty": 3
+        },
+        {
+            "term": "Dipçik",
+            "hint": "Tüfeğin ateş ederken omza dayanan arka kısmı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Karınca duası",
+            "hint": "Esnafın bereket için dükkanına astığı, minicik yazılara da benzetilen dini metin.",
+            "difficulty": 3
+        },
+        {
+            "term": "Cinayet süsü",
+            "hint": "Ali Atay'ın yönettiği, adı bir ölümü birisi öldürmüş gibi göstermekten gelen kara komedi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Bijon anahtarı",
+            "hint": "Lastik değiştirirken tekerleğin somunlarını söken alet.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gölge etme başka ihsan istemem",
+            "hint": "Diyojen'in, \"Dile benden ne dilersen\" diyen Büyük İskender'e verdiği cevap.",
+            "difficulty": 3
+        },
+        {
+            "term": "Pelesenk",
+            "hint": "Hep aynı lafı tekrarlayanların diline olduğu söylenen, aslında kokulu bir reçine olan şey.",
+            "difficulty": 3
+        },
+        {
+            "term": "Nöbetçi öğrenci",
+            "hint": "Okulda o gün derse girmeyip kapıda bekleyen ve müdürün işlerine koşan çocuk.",
+            "difficulty": 1
+        },
+        {
+            "term": "Seri katil",
+            "hint": "Benzer yöntemlerle art arda birçok kişiyi öldüren, filmlere konu olan suçlu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yakı",
+            "hint": "Ağrıyan bele yapıştırılan, sıcaklık veren ilaçlı bez.",
+            "difficulty": 3
+        },
+        {
+            "term": "Firari",
+            "hint": "Cezaevinden kaçmış, polisin aradığı kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mirasyedi",
+            "hint": "Ailesinden kalan serveti hesapsızca harcayıp bitiren kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kaytan bıyık",
+            "hint": "Eski jönlerin burnunun altında ince ve uzun bir şerit gibi duran tüyler.",
+            "difficulty": 2
+        },
+        {
+            "term": "Elmacık kemiği",
+            "hint": "Yanakların üstünde çıkıntı yapan, allıkla belirginleştirilen yer.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dert küpü",
+            "hint": "Sıkıntısı bitmeyen, içi kederle dolu kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Zart zurt",
+            "hint": "Bağırıp çağırarak üstünlük taslayanların boş gürültüsü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Güdük Necmi",
+            "hint": "Hababam Sınıfı'nda Halit Akçatepe'nin oynadığı kısa boylu haylaz.",
+            "difficulty": 2
+        },
+        {
+            "term": "Yalak",
+            "hint": "Köy çeşmesinin önünde hayvanların su içtiği taş tekne.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tatlı dil",
+            "hint": "Atasözüne göre yılanı deliğinden çıkaran şey.",
+            "difficulty": 1
+        },
+        {
+            "term": "Soluk borusu",
+            "hint": "Havayı gırtlaktan akciğerlere taşıyan kanal.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kroşe",
+            "hint": "Boksta dirsek bükülerek yandan atılan yumruk.",
+            "difficulty": 2
+        },
+        {
+            "term": "Renk körü",
+            "hint": "Kırmızıyla yeşili birbirinden ayıramayan kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Serpme kahvaltı",
+            "hint": "Pazar sabahı masayı küçük tabaklarla dolduran, bal kaymaklı uzun öğün.",
+            "difficulty": 1
+        },
+        {
+            "term": "On parmağında on marifet",
+            "hint": "Elinden her iş gelen, çok becerikli kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Boşanma",
+            "hint": "Evliliğin mahkeme kararıyla bitmesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Filama",
+            "hint": "Geminin direğinde dalgalanan ya da takım kaptanlarının değiş tokuş ettiği küçük bayrak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şom ağızlı",
+            "hint": "Hep kötü şeyler söyleyip felaketi çağırdığına inanılan kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mahya",
+            "hint": "Ramazanda iki minare arasına ışıklarla yazılan yazı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Desibel",
+            "hint": "Sesin şiddetini ölçen birim.",
+            "difficulty": 2
+        },
+        {
+            "term": "Uçuk",
+            "hint": "Dudak kenarında çıkan, bulaşıcı ve sulu kabarcık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Mola",
+            "hint": "Şehirlerarası yolculukta çay ve tuvalet için verilen ara.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dolma biber",
+            "hint": "Kapağı kesilip içine pirinçli harç konan tombul yeşil sebze.",
+            "difficulty": 1
+        },
+        {
+            "term": "Latin alfabesi",
+            "hint": "Türkiye'nin 1928'deki Harf Devrimi'yle kullanmaya başladığı yazı sistemi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Baskın yapmak",
+            "hint": "Polisin bir mekana ansızın, kapıyı kırarak girmesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Robinson Crusoe",
+            "hint": "Gemisi batınca ıssız adada yıllarca yaşayan, Cuma'nın arkadaşı roman kahramanı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Danışıklı dövüş",
+            "hint": "Tarafların önceden gizlice anlaşıp kavga ediyormuş gibi yapması.",
+            "difficulty": 2
+        },
+        {
+            "term": "Maden ocağı",
+            "hint": "Baretli işçilerin yerin altından kömür çıkardığı yer.",
+            "difficulty": 1
+        },
+        {
+            "term": "Patso",
+            "hint": "Ekmek arasına ketçaplı kızartma doldurulan ucuz öğrenci sandviçi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sözleşmeli er",
+            "hint": "Askerliği maaş karşılığında, belirli bir süre meslek olarak yapan rütbesiz kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Geç kağıdı",
+            "hint": "Zili kaçıran öğrencinin sınıfa girebilmek için idareden aldığı izin.",
+            "difficulty": 1
+        },
+        {
+            "term": "Lokavt",
+            "hint": "Greve karşılık patronun fabrikayı kapatıp işçiyi çalıştırmaması.",
+            "difficulty": 3
+        },
+        {
+            "term": "Sertleşme bozukluğu",
+            "hint": "Mavi hapın çare olduğu, erkeklerin konuşmaktan çekindiği yatak sorunu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dişlek",
+            "hint": "Gülünce ön kesicileri tavşan gibi dışarı fırlayan kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Mobese",
+            "hint": "Polisin sokakları ve kavşakları izlediği kamera sistemi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Olta",
+            "hint": "Galata Köprüsü'nden denize sarkıtılan, ucunda iğne ve yem bulunan balık avlama aracı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ağda",
+            "hint": "Tüyleri kökünden çekip alan, yapışkan ve can yakan madde.",
+            "difficulty": 1
+        },
+        {
+            "term": "Basın özgürlüğü",
+            "hint": "Gazetecilerin sansürsüz ve korkusuzca haber yapabilmesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "T9",
+            "hint": "Tuşlu telefonlarda mesaj yazarken kelimeyi tahmin eden sistem.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sifon",
+            "hint": "Tuvaletten çıkmadan önce çekilen şey.",
+            "difficulty": 1
+        },
+        {
+            "term": "Yarmagül",
+            "hint": "Reyting Hamdi'de Hamdi Alkan'ın canlandırdığı, kelebek tokalı iri kıyım kadın minibüs şoförü.",
+            "difficulty": 3
+        },
+        {
+            "term": "Bıyık altından gülmek",
+            "hint": "Belli etmemeye çalışarak alaycı biçimde sırıtmak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Uzay istasyonu",
+            "hint": "Dünya'nın yörüngesinde dönen, astronotların aylarca yaşadığı araç.",
+            "difficulty": 1
+        },
+        {
+            "term": "Duş başlığı",
+            "hint": "Banyoda suyu delikli ucundan üstümüze püskürten parça.",
+            "difficulty": 1
+        },
+        {
+            "term": "Biblo",
+            "hint": "Vitrinde ya da dantelin üstünde duran, toz toplayan küçük süs heykeli.",
+            "difficulty": 1
+        },
+        {
+            "term": "Zıpkın",
+            "hint": "Dalgıçların balığa fırlattığı ucu sivri av aleti.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kız kaçıran",
+            "hint": "Çocukların bayramda yakıp sokağa attığı, yerde fırıl fırıl dönen fişek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şeytan",
+            "hint": "Kötülüğe kışkırtan, boynuzlu ve kuyruklu tasvir edilen varlık.",
+            "difficulty": 1
+        },
+        {
+            "term": "Donanma",
+            "hint": "Bir ülkenin savaş gemilerinin tümü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sanat filmi",
+            "hint": "Gişede tutmayan, uzun sessiz sahneleriyle festivallerde ödül alan yapım.",
+            "difficulty": 2
+        },
+        {
+            "term": "Nafaka",
+            "hint": "Mahkeme kararıyla eski eşe her ay ödenen para.",
+            "difficulty": 2
+        },
+        {
+            "term": "Piç",
+            "hint": "Babası belli olmayan çocuk için söylenen küfür.",
+            "difficulty": 2
+        },
+        {
+            "term": "Eşek sudan gelinceye kadar",
+            "hint": "Birine uzun uzun ve çok fena dayak atmayı anlatan, hayvanlı süre ifadesi.",
+            "difficulty": 3
+        },
+        {
+            "term": "Doktora",
+            "hint": "Yüksek lisanstan sonra tez yazarak tamamlanan akademik derece.",
+            "difficulty": 2
+        },
+        {
+            "term": "Ölü helvası",
+            "hint": "Cenaze evinde un ya da irmik kavrularak yapılıp dağıtılan tatlı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gregor Samsa",
+            "hint": "Kafka'nın bir sabah böceğe dönüşmüş olarak uyanan kahramanı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Mizanpaj",
+            "hint": "Gazete ve dergide yazılarla görsellerin sayfaya yerleştirilme düzeni.",
+            "difficulty": 3
+        },
+        {
+            "term": "Kara tren",
+            "hint": "Türküde gecikip belki hiç gelmeyen, kömürle çalışan taşıt.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gülle atma",
+            "hint": "Ağır metal topu omuzdan iterek en uzağa göndermeye dayalı atletizm dalı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Menzil",
+            "hint": "Bir silahın ya da füzenin ulaşabildiği en uzak mesafe.",
+            "difficulty": 2
+        },
+        {
+            "term": "Facia",
+            "hint": "Çok sayıda insanın öldüğü, büyük üzüntü yaratan olay.",
+            "difficulty": 1
+        },
+        {
+            "term": "Oynaş",
+            "hint": "Evli birinin gizli sevgilisi için kullanılan eski kelime.",
+            "difficulty": 3
+        },
+        {
+            "term": "Tanrı misafiri",
+            "hint": "Kapıyı beklenmedik anda çalan, geri çevrilmeyen davetsiz konuk.",
+            "difficulty": 2
+        },
+        {
+            "term": "Celp",
+            "hint": "Gençlerin askere çağrılma dönemi ya da mahkemenin çağrı yazısı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Kafatasçı",
+            "hint": "İnsanları ırkına ve baş ölçülerine göre ayıran kişi.",
+            "difficulty": 3
+        },
+        {
+            "term": "Güreş",
+            "hint": "Kırkpınar'da yağlanarak yapılan ata sporu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Melez",
+            "hint": "Anne ve babası farklı ırktan olan canlı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Yaprak döner",
+            "hint": "Dikey şişten incecik kesilen etle yapılan, kıymalısından pahalı olan kebap.",
+            "difficulty": 1
+        },
+        {
+            "term": "Vezir parmağı",
+            "hint": "Osmanlı devlet adamının uzvuna benzetilen, uzun ve şerbetli hamur tatlısı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şaplak",
+            "hint": "Popoya açık elle vurulan tokat.",
+            "difficulty": 1
+        },
+        {
+            "term": "Baz istasyonu",
+            "hint": "Cep telefonuna sinyal veren, mahallelinin kanser korkusuyla istemediği kule.",
+            "difficulty": 2
+        },
+        {
+            "term": "Fahri doktora",
+            "hint": "Üniversitelerin tez yazmamış ünlülere onur için verdiği akademik unvan.",
+            "difficulty": 3
+        },
+        {
+            "term": "Celse",
+            "hint": "Mahkemede davanın görüldüğü her bir oturum.",
+            "difficulty": 3
+        },
+        {
+            "term": "Yüzgeç",
+            "hint": "Köpekbalığı yaklaşırken suyun üstünde ilk beliren organ.",
+            "difficulty": 1
+        },
+        {
+            "term": "Edepsiz",
+            "hint": "Ahlak kurallarını takmayan, utanmaz kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kriko",
+            "hint": "Lastik değiştirirken arabayı havaya kaldıran alet.",
+            "difficulty": 1
+        },
+        {
+            "term": "Tabana kuvvet",
+            "hint": "Yolu yürüyerek ya da koşarak gitmek gerektiğinde söylenen söz.",
+            "difficulty": 2
+        },
+        {
+            "term": "Fırkateyn",
+            "hint": "Muhripten küçük, korvetten büyük savaş gemisi.",
+            "difficulty": 3
+        },
+        {
+            "term": "Müshil ilacı",
+            "hint": "Kabızlık çekeni tuvalete koşturan hap ya da şurup.",
+            "difficulty": 2
+        },
+        {
+            "term": "Zımpara",
+            "hint": "Tahtayı pürüzsüz yapmak için sürtülen kumlu kağıt.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sosyete pazarı",
+            "hint": "Zenginlerin de gidip tezgahlardan ihraç fazlası marka kıyafet seçtiği yer.",
+            "difficulty": 2
+        },
+        {
+            "term": "Boston Çay Partisi",
+            "hint": "1773'te Amerikalı kolonicilerin vergiyi protesto için İngiliz gemilerinin yükünü denize döktüğü olay.",
+            "difficulty": 3
+        },
+        {
+            "term": "Hülle",
+            "hint": "Üç kez \"Boş ol\" denen kadının eski kocasına dönebilmek için başkasıyla yaptığı göstermelik nikah.",
+            "difficulty": 3
+        },
+        {
+            "term": "Amele yanığı",
+            "hint": "Tişörtle güneşte kalınca kolda ve boyunda oluşan iki renkli ten.",
+            "difficulty": 2
+        },
+        {
+            "term": "Deli Dumrul",
+            "hint": "Kuru çayın üstüne köprü kurup geçenden de geçmeyenden de akçe alan Dede Korkut kahramanı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gargamel",
+            "hint": "Kedisi Azman'la birlikte Şirinler'in peşine düşen kötü büyücü.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kolbastı",
+            "hint": "Trabzon'la özdeşleşen, gençlerin düğünlerde hızla tepinerek oynadığı dans.",
+            "difficulty": 2
+        },
+        {
+            "term": "Blok ders",
+            "hint": "Arada teneffüs olmadan iki saat üst üste işlenen konu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Rahibe",
+            "hint": "Manastırda yaşayan, kendini dine adamış Hristiyan kadın.",
+            "difficulty": 1
+        },
+        {
+            "term": "Dev aynası",
+            "hint": "Kibirli kişinin kendini olduğundan büyük gördüğü yer.",
+            "difficulty": 3
+        },
+        {
+            "term": "Üfürükçü",
+            "hint": "Okuyup nefesiyle hastalık iyileştirdiğini söyleyen sahte hoca.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sirius Black",
+            "hint": "Harry Potter'ın Azkaban'dan kaçan, köpeğe dönüşebilen vaftiz babası.",
+            "difficulty": 3
+        },
+        {
+            "term": "Tüfek omza",
+            "hint": "Askere silahını taşıma pozisyonuna getirten komut.",
+            "difficulty": 2
+        },
+        {
+            "term": "Onbaşı",
+            "hint": "Erden yüksek, çavuştan düşük askeri rütbe.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dolduruşa gelmek",
+            "hint": "Başkalarının kışkırtmasına kapılıp düşünmeden harekete geçmek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Görgü kuralı",
+            "hint": "Yemekte ağzını şapırdatmamak gibi, toplum içinde uyulması beklenen nezaket ilkesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Porsiyon",
+            "hint": "Lokantada bir kişilik yemek miktarı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sütyen kopçası",
+            "hint": "Kadın iç çamaşırının sırtında bulunan, erkeklerin tek elle açmakta zorlandığı minik kanca.",
+            "difficulty": 1
+        },
+        {
+            "term": "Liman",
+            "hint": "Gemilerin yanaşıp yük ve yolcu indirdiği yer.",
+            "difficulty": 1
+        },
+        {
+            "term": "Bıngıldak",
+            "hint": "Bebeğin başının tepesinde, zamanla kapanan yumuşak bölge.",
+            "difficulty": 2
+        },
+        {
+            "term": "Taciz ateşi",
+            "hint": "Düşmanı huzursuz etmek için aralıklarla yapılan silah atışı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Paravan şirket",
+            "hint": "Yasa dışı işleri gizlemek için kağıt üstünde kurulan firma.",
+            "difficulty": 2
+        },
+        {
+            "term": "Sınıf başkanı",
+            "hint": "Öğretmen yokken konuşanları tahtaya yazan öğrenci.",
+            "difficulty": 1
+        },
+        {
+            "term": "Göz hakkı",
+            "hint": "Yediğin şeye bakan kişiye vermen gereken küçük pay.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mahşer",
+            "hint": "Kıyametten sonra bütün ölülerin dirilip toplanacağına inanılan yer.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kokoreç",
+            "hint": "Şişte pişirilip ekmek arasında yenen kuzu bağırsağı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Saman kağıdı",
+            "hint": "Eskiden defterlerde kullanılan, sarımtırak ve kalitesiz yaprak.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dil sürçmesi",
+            "hint": "Konuşurken istemeden yanlış kelime çıkıvermesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kumanya",
+            "hint": "Askere ya da yolcuya verilen paketlenmiş yiyecek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Cicim ayı",
+            "hint": "Yeni evlilerin henüz kavga etmediği ilk dönem.",
+            "difficulty": 2
+        },
+        {
+            "term": "Bayat ekmek",
+            "hint": "Köfte harcına konan ya da kuşlara ufalanan, günü geçmiş fırın ürünü.",
+            "difficulty": 1
+        },
+        {
+            "term": "Derz",
+            "hint": "Fayansların arasındaki, dolgu yapılan ince boşluk.",
+            "difficulty": 3
+        },
+        {
+            "term": "Nanik yapmak",
+            "hint": "Başparmağını burnuna dayayıp elini sallayarak dalga geçmek.",
+            "difficulty": 1
+        },
+        {
+            "term": "Battal boy",
+            "hint": "En büyük çöp torbalarının ölçüsü.",
+            "difficulty": 2
+        },
+        {
+            "term": "Yasak aşk",
+            "hint": "Bihter ile Behlül'ün yaşadığı gizli ilişki.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ense tokadı",
+            "hint": "Yeni tıraş olana arkadan vurulan şakalı el darbesi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Günebakan",
+            "hint": "Yüzünü hep ışığa çeviren, çekirdekli sarı çiçek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Laktoz",
+            "hint": "Sütün içindeki, kimi insanın sindiremediği şeker.",
+            "difficulty": 2
+        },
+        {
+            "term": "Siber saldırı",
+            "hint": "Hackerların bir siteyi ya da sistemi internet üzerinden çökertmesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Guguk kuşu",
+            "hint": "Duvar saatinden çıkıp öten, yumurtasını başkasının yuvasına bırakan hayvan.",
+            "difficulty": 1
+        },
+        {
+            "term": "Destur almak",
+            "hint": "Girmeden ya da başlamadan önce büyüğünden izin istemek.",
+            "difficulty": 3
+        },
+        {
+            "term": "Ayşe Kadın",
+            "hint": "İsmi bir hanımdan gelen, kılçıksız taze fasulye çeşidi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Pıhtılaşma",
+            "hint": "Kanın koyulaşıp yarayı kapatması.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kıl dönmesi",
+            "hint": "Çok oturanların kuyruk sokumunda çıkan, ameliyatlık dert.",
+            "difficulty": 2
+        },
+        {
+            "term": "Saç ektirmek",
+            "hint": "Kel turistleri İstanbul'a getiren işlem.",
+            "difficulty": 1
+        },
+        {
+            "term": "Balya",
+            "hint": "Tarlada sıkıştırılıp iple bağlanmış ot ya da saman yığını.",
+            "difficulty": 2
+        },
+        {
+            "term": "Raskolnikov",
+            "hint": "Suç ve Ceza'da tefeci kadını baltayla öldüren öğrenci.",
+            "difficulty": 3
+        },
+        {
+            "term": "Define",
+            "hint": "Haritayla aranıp toprak kazılarak bulunan gömülü altınlar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sandık görevlisi",
+            "hint": "Seçim günü oy pusulası dağıtıp imza attıran kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Mural",
+            "hint": "Binaların dış duvarına yapılan dev resim.",
+            "difficulty": 3
+        },
+        {
+            "term": "Kundaklama",
+            "hint": "Bir yeri bilerek ateşe verme suçu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Pot kırmak",
+            "hint": "Yanlış yerde yanlış söz söyleyip ortamı buz kestirmek.",
+            "difficulty": 2
+        },
+        {
+            "term": "Gırnata",
+            "hint": "Roman havalarının vazgeçilmezi klarnetin halk arasındaki adı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Yatırım tavsiyesi değildir",
+            "hint": "Borsa ve kripto yorumcularının her cümlenin sonuna eklediği sorumluluk reddi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Barışçıl gösteri",
+            "hint": "Şiddete başvurmadan pankart ve sloganla yapılan yürüyüş.",
+            "difficulty": 2
+        },
+        {
+            "term": "Orak çekiç",
+            "hint": "Köylüyle işçinin birliğini anlatan komünizm simgesi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Fi tarihi",
+            "hint": "Ne zaman olduğu hatırlanmayacak kadar eski zaman.",
+            "difficulty": 3
+        },
+        {
+            "term": "Trafik canavarı",
+            "hint": "Hız yapıp kural tanımayan sürücülere takılan ad.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kuyruklu yalan",
+            "hint": "İnanması imkansız, kocaman uydurma.",
+            "difficulty": 2
+        },
+        {
+            "term": "Hacı yağı",
+            "hint": "Cuma namazı çıkışında satılan, alkolsüz ve ağır kokulu esans.",
+            "difficulty": 2
+        },
+        {
+            "term": "Tek kaş",
+            "hint": "Gözlerinin üstündeki tüyler ortada birleşmiş kişi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Muhtar kellesi",
+            "hint": "Ankara havasında \"Kaldır kaldır vur yere\" sözünden sonra gelen benzetme.",
+            "difficulty": 3
+        },
+        {
+            "term": "Sivil savunma kolu",
+            "hint": "Okulda deprem ve yangın tatbikatıyla ilgilenen öğrenci grubu.",
+            "difficulty": 2
+        },
+        {
+            "term": "Emanetçi",
+            "hint": "Otogarda bavulları ücret karşılığı saklayan kişi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Merdiven altı",
+            "hint": "Denetimsiz, sağlıksız ve kaçak üretim yapılan yer.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dil bilgisi",
+            "hint": "Özne, yüklem ve yazım kurallarını öğreten ders konusu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Zülfikar",
+            "hint": "Hz. Ali'nin ucu çatallı kılıcı.",
+            "difficulty": 3
+        },
+        {
+            "term": "Şair",
+            "hint": "Duygularını dizelere döken edebiyatçı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Mum duruşu",
+            "hint": "Beden dersinde sırtüstü yatıp bacakları dimdik havaya kaldırma hareketi.",
+            "difficulty": 1
+        },
+        {
+            "term": "Fıçı",
+            "hint": "Turşu ya da bira konan, karnı şişkin tahta kap.",
+            "difficulty": 1
+        },
+        {
+            "term": "Seneye görüşürüz",
+            "hint": "Aralık'ın son gecesi vedalaşırken aslında birkaç saat sonrasını kastederek yapılan klasik espri.",
+            "difficulty": 2
+        },
+        {
+            "term": "Nimet abla",
+            "hint": "Eminönü'ndeki gişesinden pek çok kişiyi zengin ettiğiyle ün salmış efsanevi piyango bayisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kestane",
+            "hint": "Soğuk kış günlerinde sokak tezgâhlarında közde pişirilerek satılan kabuklu yemiş.",
+            "difficulty": 1
+        },
+        {
+            "term": "Tombala",
+            "hint": "Torbadan çekilen numaraların kartta işaretlendiği, yılbaşı gecelerinin aile oyunu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Şampanya",
+            "hint": "Mantarı gürültüyle patlatılarak açılan, kutlama gecelerinin köpüklü içeceği.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kokina",
+            "hint": "Kırmızı meyveli yeşil dallarıyla evlere uğur ve şans getirmesi için alınan geleneksel kış bitkisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Dansöz",
+            "hint": "Eski yılbaşı programlarının vazgeçilmezi, oryantal gösterisiyle göbek atan sanatçı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Büyük ikramiye",
+            "hint": "Yılbaşı çekilişinde en yüksek parayı kazandıran talihli numara.",
+            "difficulty": 2
+        },
+        {
+            "term": "Hindi",
+            "hint": "Özel kutlama sofralarının başköşesinde genellikle içi doldurulup fırınlanarak sunulan iri kümes hayvanı.",
+            "difficulty": 1
+        },
+        {
+            "term": "Geri sayım",
+            "hint": "Saat gece yarısına yaklaşırken rakamları ondan sıfıra doğru eksilterek yapılan heyecanlı bekleyiş.",
+            "difficulty": 1
+        },
+        {
+            "term": "Vals",
+            "hint": "Viyana konserleriyle özdeşleşen, üç zamanlı ritmiyle çiftlerin dönerek icra ettiği zarif salon dansı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şerefe",
+            "hint": "Kadehler tokuşturulurken iyi dilek niyetiyle hep bir ağızdan söylenen kutlama sözü.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kartpostal",
+            "hint": "Eskiden uzaktaki sevdiklere iyi dilekler iletmek için üzerine pul yapıştırılarak gönderilen resimli tebrik kâğıdı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kar küresi",
+            "hint": "Sallandığında içindeki minyatür manzaranın üzerine beyaz taneciklerin yağdığı yuvarlak cam süs eşyası.",
+            "difficulty": 1
+        },
+        {
+            "term": "Akşamdan kalma",
+            "hint": "Gece boyu fazla alkol tükettikten sonra ertesi sabah baş ağrısı ve yorgunlukla uyanma hâli.",
+            "difficulty": 2
+        },
+        {
+            "term": "Noel Baba",
+            "hint": "Kırmızı kıyafetli, beyaz sakallı, çocuklara armağan dağıtan tombul ihtiyar.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kırmızı don",
+            "hint": "Yeni yıla şans getirsin diye giyilen al renkli iç çamaşırı.",
+            "difficulty": 2
+        },
+        {
+            "term": "Şişe çevirmece",
+            "hint": "Ortada dönen cam kabın ağzının gösterdiği kişinin bir soru ya da göreve maruz kaldığı oyun.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ren geyiği",
+            "hint": "Noel Baba'nın kızağını çektiğine inanılan, kutup ikliminde yaşayan boynuzlu hayvan.",
+            "difficulty": 1
+        },
+        {
+            "term": "Çeyrek bilet",
+            "hint": "Piyangoda tam talihin dörtte birine ortak olmanızı sağlayan kâğıt parçası.",
+            "difficulty": 2
+        },
+        {
+            "term": "Maytap",
+            "hint": "Elde tutulan, yanarken etrafa kıvılcımlar saçan ince çubuk şeklindeki fişek.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kar tanesi",
+            "hint": "Gökten süzülen, altıgen yapılı ve her biri benzersiz olan buz kristali.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kartopu",
+            "hint": "Avuçla sıkıştırılıp kış oyunlarında birbirine fırlatılan beyaz yuvarlak.",
+            "difficulty": 1
+        },
+        {
+            "term": "Çam ağacı",
+            "hint": "Yeni yılda ışıklar ve süslerle donatılan iğne yapraklı yeşil bitki.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kayak",
+            "hint": "Karla kaplı yamaçlardan ayaklara bağlı iki uzun tahta ve batonlarla inilen kış sporu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Ökse otu",
+            "hint": "Altında karşılaşan çiftlerin öpüşmesi gelenek olan, kapıya asılan beyaz meyveli yarı asalak bitki.",
+            "difficulty": 3
+        },
+        {
+            "term": "Yeni yıl kararı",
+            "hint": "Spora başlamak, sigarayı bırakmak gibi ocakta verilip genelde şubatı görmeyen niyetler.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kurdele",
+            "hint": "Armağan paketlerinin üzerine fiyonk yapılarak bağlanan parlak şerit.",
+            "difficulty": 1
+        },
+        {
+            "term": "Kızak",
+            "hint": "Karlı yokuşlardan kaymak için kullanılan, altı ray gibi uzun parçalardan oluşan araç.",
+            "difficulty": 1
+        },
+        {
+            "term": "Sıcak şarap",
+            "hint": "Tarçın ve karanfille kaynatılan, kış pazarlarında içilen baharatlı üzüm içkisi.",
+            "difficulty": 2
+        },
+        {
+            "term": "Nar",
+            "hint": "Yeni yılda bereket getirsin diye kapı önünde kırılan, taneli kırmızı meyve.",
+            "difficulty": 1
+        },
+        {
+            "term": "Hediye paketi",
+            "hint": "Renkli kâğıda sarılıp ağacın altına bırakılan sürpriz kutu.",
+            "difficulty": 1
+        },
+        {
+            "term": "Victoria's Secret",
+            "hint": "Kanatlı mankenlerin podyuma çıktığı ışıltılı defileleriyle ünlü iç çamaşırı markası.",
+            "difficulty": 2
+        },
+        {
+            "term": "Kucak dansı",
+            "hint": "Striptiz kulüplerinde oturan müşterinin üzerinde yapılan baştan çıkarıcı gösteri.",
+            "difficulty": 1
+        },
+        {
+            "term": "Damsız girilmez",
+            "hint": "Yılbaşı partilerinde yalnız gelen erkeklerin mekâna alınmamasını anlatan kapı kuralı.",
             "difficulty": 2
         }
     ]

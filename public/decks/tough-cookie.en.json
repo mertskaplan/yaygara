@@ -1,0 +1,188 @@
+{
+  "id": "tough-cookie.en",
+  "name": "Tough cookie",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Sleeping bag",
+      "hint": "A zip-up bed for camping.",
+      "difficulty": 1
+    },
+    {
+      "term": "Foosball",
+      "hint": "Bar soccer with little men on rods.",
+      "difficulty": 2
+    },
+    {
+      "term": "Drill sergeant",
+      "hint": "He screams in recruits' faces at boot camp.",
+      "difficulty": 2
+    },
+    {
+      "term": "Roller skates",
+      "hint": "Shoes with four wheels for disco nights.",
+      "difficulty": 1
+    },
+    {
+      "term": "Farewell tour",
+      "hint": "What aging rock bands do five times in a row.",
+      "difficulty": 3
+    },
+    {
+      "term": "Dream catcher",
+      "hint": "A feathered hoop hung above the bed to stop nightmares.",
+      "difficulty": 2
+    },
+    {
+      "term": "Auction",
+      "hint": "Going once, going twice, sold!",
+      "difficulty": 2
+    },
+    {
+      "term": "Fire hydrant",
+      "hint": "A dog's favorite thing on the sidewalk.",
+      "difficulty": 1
+    },
+    {
+      "term": "Notary",
+      "hint": "The person who stamps your documents to make them official.",
+      "difficulty": 2
+    },
+    {
+      "term": "Waterfall",
+      "hint": "Niagara is the most famous one in North America.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mosquito net",
+      "hint": "A see-through curtain that saves you from bites in the tropics.",
+      "difficulty": 2
+    },
+    {
+      "term": "Trivet",
+      "hint": "A stand that protects the table from a hot pot.",
+      "difficulty": 3
+    },
+    {
+      "term": "Hopscotch",
+      "hint": "A chalk game where you jump on one foot.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fable",
+      "hint": "The tortoise and the hare star in one.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lightsaber",
+      "hint": "A Jedi's glowing weapon.",
+      "difficulty": 2
+    },
+    {
+      "term": "Doormat",
+      "hint": "It says \"Welcome\" and you wipe your feet on it.",
+      "difficulty": 1
+    },
+    {
+      "term": "Mailbox",
+      "hint": "The flag goes up when there is something inside.",
+      "difficulty": 1
+    },
+    {
+      "term": "Rooftop bar",
+      "hint": "Expensive cocktails with a skyline view.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fully furnished",
+      "hint": "A rental that already comes with a sofa and a bed.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sleepwalking",
+      "hint": "Wandering around the house with your eyes shut at 3 a.m.",
+      "difficulty": 2
+    },
+    {
+      "term": "Plaid",
+      "hint": "The pattern of kilts and lumberjack shirts.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kicked to the curb",
+      "hint": "Dumped or thrown out without ceremony.",
+      "difficulty": 3
+    },
+    {
+      "term": "Overtime",
+      "hint": "Staying late at the office for extra pay.",
+      "difficulty": 2
+    },
+    {
+      "term": "Crane",
+      "hint": "The tallest machine on a construction site.",
+      "difficulty": 1
+    },
+    {
+      "term": "Dimple",
+      "hint": "A cute little dent that appears when you smile.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rabies",
+      "hint": "Old Yeller caught this disease.",
+      "difficulty": 2
+    },
+    {
+      "term": "Astral projection",
+      "hint": "Leaving your body to float around, as Doctor Strange does.",
+      "difficulty": 3
+    },
+    {
+      "term": "Bikini wax",
+      "hint": "A painful beauty appointment before beach season.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mesopotamia",
+      "hint": "The land between the Tigris and Euphrates.",
+      "difficulty": 3
+    },
+    {
+      "term": "Floppy disk",
+      "hint": "The save icon used to be a real object.",
+      "difficulty": 2
+    },
+    {
+      "term": "Anagram",
+      "hint": "\"Listen\" and \"silent\" are one of each other.",
+      "difficulty": 3
+    },
+    {
+      "term": "Live broadcast",
+      "hint": "TV with no second takes.",
+      "difficulty": 2
+    },
+    {
+      "term": "Spider web",
+      "hint": "A sticky trap spun in the corner of your room.",
+      "difficulty": 1
+    },
+    {
+      "term": "Crosswalk",
+      "hint": "The Beatles made one famous on Abbey Road.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pencil sharpener",
+      "hint": "It turns a dull tip into a point.",
+      "difficulty": 1
+    },
+    {
+      "term": "Typo",
+      "hint": "A small mistake made by fast fingers.",
+      "difficulty": 3
+    }
+  ]
+}

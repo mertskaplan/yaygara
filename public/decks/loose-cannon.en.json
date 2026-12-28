@@ -1,6 +1,6 @@
 {
     "id": "loose-cannon.en",
-    "name": "Loose Cannon",
+    "name": "Loose cannon",
     "language": "en",
     "difficulty": "medium",
     "words": [
@@ -60,7 +60,7 @@
             "difficulty": 1
         },
         {
-            "term": "Ozone Layer",
+            "term": "Ozone layer",
             "hint": "The thin shield in the atmosphere that blocks harmful sun beams",
             "difficulty": 2
         },
@@ -70,12 +70,12 @@
             "difficulty": 1
         },
         {
-            "term": "French Kiss",
+            "term": "French kiss",
             "hint": "An intimate act involving more than just the outer part of the mouth",
             "difficulty": 3
         },
         {
-            "term": "Ice Cream",
+            "term": "Ice cream",
             "hint": "A frozen dairy treat often served in a cone with sprinkles",
             "difficulty": 1
         },

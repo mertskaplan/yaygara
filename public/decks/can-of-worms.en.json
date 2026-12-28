@@ -1,0 +1,188 @@
+{
+  "id": "can-of-worms.en",
+  "name": "Can of worms",
+  "language": "en",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Flowerpot",
+      "hint": "A clay container where your basil dies.",
+      "difficulty": 1
+    },
+    {
+      "term": "Trash can",
+      "hint": "Oscar the Grouch lives in one.",
+      "difficulty": 1
+    },
+    {
+      "term": "Camouflage",
+      "hint": "A pattern that lets soldiers and hunters blend in.",
+      "difficulty": 2
+    },
+    {
+      "term": "Flip-flops",
+      "hint": "Cheap beach shoes named after the sound they make.",
+      "difficulty": 1
+    },
+    {
+      "term": "Trailer park",
+      "hint": "A neighborhood where homes have wheels.",
+      "difficulty": 2
+    },
+    {
+      "term": "Going out of business sale",
+      "hint": "The store has been advertising this for ten years.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fight fire with fire",
+      "hint": "Using your opponent's own methods against them.",
+      "difficulty": 3
+    },
+    {
+      "term": "Moonshine",
+      "hint": "Illegal homemade whiskey.",
+      "difficulty": 2
+    },
+    {
+      "term": "Opening pickle jars",
+      "hint": "The kitchen task that proves how strong your grip is.",
+      "difficulty": 2
+    },
+    {
+      "term": "Whistleblower",
+      "hint": "Edward Snowden is a famous one.",
+      "difficulty": 3
+    },
+    {
+      "term": "Social distancing",
+      "hint": "Staying six feet apart during the pandemic.",
+      "difficulty": 2
+    },
+    {
+      "term": "Labrador",
+      "hint": "A friendly retriever that also comes in chocolate.",
+      "difficulty": 1
+    },
+    {
+      "term": "Cookies",
+      "hint": "Santa expects them with milk.",
+      "difficulty": 1
+    },
+    {
+      "term": "Piggy bank",
+      "hint": "You have to smash it to get your savings.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hand-me-downs",
+      "hint": "Clothes you inherit from your older brother.",
+      "difficulty": 2
+    },
+    {
+      "term": "Thrift store",
+      "hint": "Macklemore had twenty dollars to spend here.",
+      "difficulty": 2
+    },
+    {
+      "term": "Country music",
+      "hint": "Songs about trucks, beer and heartbreak.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sauna",
+      "hint": "Finnish people sit here naked and sweat.",
+      "difficulty": 2
+    },
+    {
+      "term": "Lynch mob",
+      "hint": "An angry crowd that skips the trial and goes straight to the rope.",
+      "difficulty": 3
+    },
+    {
+      "term": "Night owl",
+      "hint": "A person who gets lively after dark.",
+      "difficulty": 2
+    },
+    {
+      "term": "Garlic breath",
+      "hint": "It ruins a first kiss after Italian food.",
+      "difficulty": 2
+    },
+    {
+      "term": "Facebook stalking",
+      "hint": "Secretly scrolling through your ex's photos from 2012.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pyramid scheme",
+      "hint": "Recruit five friends and they will recruit five more.",
+      "difficulty": 3
+    },
+    {
+      "term": "Minimalism",
+      "hint": "A lifestyle of owning almost nothing.",
+      "difficulty": 2
+    },
+    {
+      "term": "Chicken coop",
+      "hint": "Where hens live and lay eggs.",
+      "difficulty": 1
+    },
+    {
+      "term": "Red tape",
+      "hint": "The endless paperwork that slows everything down.",
+      "difficulty": 3
+    },
+    {
+      "term": "Band-Aid",
+      "hint": "A sticky strip for scraped knees.",
+      "difficulty": 1
+    },
+    {
+      "term": "Tank top",
+      "hint": "A sleeveless shirt for showing off your arms.",
+      "difficulty": 2
+    },
+    {
+      "term": "Gerrymandering",
+      "hint": "Drawing voting districts in odd shapes to win elections.",
+      "difficulty": 3
+    },
+    {
+      "term": "Footprint",
+      "hint": "Neil Armstrong left a famous one on the moon.",
+      "difficulty": 1
+    },
+    {
+      "term": "Overdose",
+      "hint": "Taking a fatal amount of a drug.",
+      "difficulty": 2
+    },
+    {
+      "term": "Skeleton in the closet",
+      "hint": "A shameful secret that every family has.",
+      "difficulty": 3
+    },
+    {
+      "term": "Brat",
+      "hint": "A spoiled, badly behaved child.",
+      "difficulty": 1
+    },
+    {
+      "term": "Metro card",
+      "hint": "You swipe it to ride the New York subway.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pajama party",
+      "hint": "Girls, pillows, snacks and no sleep.",
+      "difficulty": 1
+    },
+    {
+      "term": "Leaning Tower of Pisa",
+      "hint": "Tourists pretend to hold it up in photos.",
+      "difficulty": 2
+    }
+  ]
+}
